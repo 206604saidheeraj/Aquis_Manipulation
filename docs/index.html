@@ -138,6 +138,9 @@ table.arts tr.detail td{background:var(--surface-2);font-size:13px;color:var(--t
 .notes{grid-template-columns:repeat(2,minmax(0,1fr))}
 .notes ul{margin:8px 0 0;padding-left:18px;color:var(--text-2);font-size:13px}
 .notes li{margin:4px 0}
+.zchart img{width:100%;height:auto;display:block;border-radius:10px;background:#fff}
+tr.row.current td{background:var(--accent-soft)}
+.kpis.zk .value{font-size:26px}
 blockquote{margin:10px 0 0;padding:8px 12px;border-left:3px solid var(--border);color:var(--text-2);font-size:13px}
 footer{border-top:1px solid var(--border);color:var(--text-3);font-size:12px;padding:18px 0 30px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -372,21 +375,113 @@ footer .fine{flex:1;min-width:260px;font-size:12.5px;line-height:1.6}
 
 <div id="view-lobster" hidden>
 <div class="wrap hero">
-  <span class="eyebrow">Order book surveillance</span>
-  <h1>LOBSTER Order Book Analysis</h1>
-  <p>Every order event (submissions, cancellations, executions) for the five stocks, from the LOBSTER limit order book data. It looks for activity often linked with <b>spoofing and layering</b>: orders cancelled very quickly, high order-to-trade ratios and sudden spikes in cancellations.</p>
-  <div class="notice"><span>ⓘ</span><span><b>Flags show unusual activity, not manipulation.</b> High cancellation rates are normal for market makers and high-frequency traders. This historical data is from a different year to the news data, so the two are shown as separate analyses. <span id="lobDateNote"></span></span></div>
+  <span class="eyebrow">LOBSTER order book · Level 1</span>
+  <h1>Amazon Price Return Anomalies</h1>
+  <p>Every order event for <b>Amazon (AMZN)</b> on <b>21 June 2012</b>, 09:30 to 16:00, grouped into one-minute intervals. Each minute's mid-price return is compared with the ten minutes before it using a <b>rolling Z-score</b>. Minutes at least 3 standard deviations away from that recent baseline are flagged for review.</p>
+  <div class="notice"><span>ⓘ</span><span><b>A flag is a statistical anomaly, not proof of manipulation.</b> This is an exploratory baseline on one stock and one trading day. The order-book data is from 2012 and the news data is from 2026, so the two cannot be lined up and are shown as separate analyses.</span></div>
 </div>
 <div class="filters">
   <div class="wrap">
     <span class="flabel">Stock</span>
-    <div class="seg" id="lobTickSeg"></div>
+    <div class="seg" id="lobTickSeg"><button aria-pressed="true">AMZN</button></div>
+    <span class="flabel">Day</span>
+    <div class="seg"><button aria-pressed="true">21 Jun 2012</button></div>
     <span class="spacer"></span>
     <span class="datasrc"><i class="dot" id="lobDot"></i><span id="lobSrc">Loading…</span></span>
   </div>
 </div>
-<main class="wrap" id="lobMain">
-  <section style="margin-top:8px"><div class="grid kpis lobkpis" id="lobKpis"></div></section>
+<main class="wrap" id="zMain" hidden>
+  <section style="margin-top:8px"><div class="grid kpis lobkpis" id="zKpis"></div></section>
+
+  <section>
+    <h2>The trading day</h2>
+    <p class="sub">Minute-end mid-price (halfway between the best bid and best ask) and its minute-to-minute return.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Mid-price through the day</h3>
+        <p class="cap">Last recorded mid-price in each one-minute interval (USD)</p>
+        <div id="zPrice" class="zchart"></div>
+      </div>
+      <div class="card">
+        <h3>Minute returns and flagged anomalies</h3>
+        <p class="cap">Percentage change of the minute-end mid-price · orange = |z| ≥ <span class="zthr">3</span> against the previous <span class="zwin">10</span> returns</p>
+        <div class="legend"><span><i style="background:var(--accent)"></i>Historical returns</span><span><i style="background:var(--disagree);border-radius:50%"></i>Unusual observation</span></div>
+        <div id="zReturns" class="zchart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Flagged minutes</h2>
+    <p class="sub" id="zFlagSub"></p>
+    <div class="grid two">
+      <div class="card">
+        <h3>How far past the threshold</h3>
+        <p class="cap">Z-score of each flagged return · dashed lines at ±<span class="zthr">3</span></p>
+        <div class="legend"><span><i style="background:var(--pos)"></i>Price jumped up</span><span><i style="background:var(--neg)"></i>Price dropped</span></div>
+        <div id="zBars"></div>
+      </div>
+      <div class="card">
+        <h3>Flagged returns</h3>
+        <p class="cap">Click a row to mark it on the charts above</p>
+        <div class="tablewrap"><table class="arts" style="min-width:0">
+          <thead><tr><th>Minute</th><th>Move</th><th class="num">Return</th><th class="num">Z-score</th><th class="num">× threshold</th></tr></thead>
+          <tbody id="zFlags"></tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Does the detector catch a planted anomaly?</h2>
+    <p class="sub">The historical data has no confirmed manipulation labels, so artificial changes are added to single returns and scored against the same, unchanged baseline. The real returns are never modified.</p>
+    <div class="grid two">
+      <div class="card">
+        <h3>One large test: +<span id="zSynAdd">1.0</span> percentage point at <span id="zSynTime">10:15</span></h3>
+        <p class="cap">Z-score before and after the change</p>
+        <div id="zSyn"></div>
+      </div>
+      <div class="card">
+        <h3>Eight smaller tests</h3>
+        <p class="cap" id="zSensCap">±0.10 and ±0.25 percentage points at two unflagged minutes</p>
+        <div class="legend"><span><i style="background:transparent;border:2px solid var(--text-3);border-radius:50%"></i>Original Z</span><span><i style="background:var(--pos);border-radius:50%"></i>Detected</span><span><i style="background:var(--neu);border-radius:50%"></i>Missed</span><span><i style="background:var(--surface-2);border:1px dashed var(--text-3)"></i>Not flagged zone</span></div>
+        <div id="zSens"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="grid pipeline">
+      <div class="card step"><div class="n">STEP 1</div><h4>Load</h4><p>The cleaned AMZN Level 1 file: one row per order event with the best bid and ask after it. Only 09:30 to 16:00 is kept.</p></div>
+      <div class="card step"><div class="n">STEP 2</div><h4>Group by minute</h4><p>Last mid-price, average spread, order removals (types 2 and 3) and executed shares (types 4 and 5) for each minute.</p></div>
+      <div class="card step"><div class="n">STEP 3</div><h4>Returns</h4><p>Percentage change of the minute-end mid-price, so rises and falls can be compared on the same scale.</p></div>
+      <div class="card step"><div class="n">STEP 4</div><h4>Rolling Z-score</h4><p>(return − mean of the previous <span class="zwin">10</span>) ÷ their standard deviation. The current minute never affects its own baseline.</p></div>
+      <div class="card step"><div class="n">STEP 5</div><h4>Flag &amp; test</h4><p>|z| ≥ <span class="zthr">3</span> is flagged. Planted changes check how big a move has to be before it is caught.</p></div>
+    </div>
+    <div class="grid notes" style="margin-top:14px">
+      <div class="card">
+        <h3>What this shows</h3>
+        <blockquote>A simple, explainable way to highlight unusual mid-price moves in historical Amazon Level 1 data.</blockquote>
+        <blockquote id="zShows1"></blockquote>
+        <blockquote id="zShows2"></blockquote>
+      </div>
+      <div class="card">
+        <h3>Known limitations</h3>
+        <ul>
+          <li>One stock on one trading day, not a representative sample of markets.</li>
+          <li>One-minute intervals can hide very short-lived events.</li>
+          <li>The 10-minute window and threshold of 3 are exploratory settings, not proven optimal.</li>
+          <li>The flag rate is not an accuracy or false-positive rate, because there are no confirmed labels.</li>
+          <li>Planted tests change one derived return only; they do not simulate real order-book manipulation.</li>
+          <li>The 2012 market data cannot be matched with the 2026 news data.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<main class="wrap" id="lobMain" hidden>
+  <section><h2>Order cancellation patterns</h2><p class="sub">Cancellations, fast cancels and order-to-trade ratios per stock.</p><div class="seg" id="lobCancelSeg" style="margin-bottom:12px"></div><div class="grid kpis lobkpis" id="lobKpis"></div></section>
   <section>
     <h2 id="lobDayTitle">Trading day</h2>
     <p class="sub">One-minute periods from 09:30 to 16:00. Flagged minutes are highlighted on both charts.</p>
@@ -431,9 +526,7 @@ footer .fine{flex:1;min-width:260px;font-size:12.5px;line-height:1.6}
     </div>
   </section>
 </main>
-<div class="wrap" id="lobEmpty" hidden><div class="banner" style="margin:20px 0 60px"><b>No LOBSTER results yet.</b><br>
-  Put the LOBSTER CSV files (for example <code>AMZN_2012-06-21_34200000_57600000_message_1.csv</code> and <code>..._orderbook_1.csv</code>) in <code>data/lobster/</code>,
-  then run <code>python -m backend.lobster</code>. This writes <code>docs/data/lobster.json</code>, which this page reads.</div></div>
+
 </div>
 
 <footer><div class="wrap">
@@ -815,30 +908,176 @@ const fmtInt = n => n==null ? "—" : Number(n).toLocaleString();
 const fmtNum = (n,d=2) => n==null ? "—" : Number(n).toFixed(d);
 const fmtPct = n => n==null ? "—" : (n*100).toFixed(1)+"%";
 
+const ZURL = "data/lobster_amzn.json";
+let Z = null, zHighlight = null;
+
 async function loadLobster(){
   if(lobLoaded) return; lobLoaded = true;
-  let src = "static";
+  // 1) Amazon Level 1 rolling Z-score analysis (main content of this tab)
+  let zsrc = "static";
   try{
-    try{ LOB = await fetchJSON(API_BASE+"/api/lobster",{},5000); src="live"; }
+    try{ Z = await fetchJSON(API_BASE+"/api/lobster_amzn",{},5000); zsrc="live"; }
+    catch(e){ Z = await fetchJSON(ZURL+"?t="+Date.now()); }
+  }catch(e){ Z = null; }
+  // 2) optional five-stock cancellation analysis (only shown if its results exist)
+  try{
+    try{ LOB = await fetchJSON(API_BASE+"/api/lobster",{},5000); }
     catch(e){ LOB = await fetchJSON(LOB_URL+"?t="+Date.now()); }
   }catch(e){ LOB = null; }
+
+  const zok = Z && Z.meta && Z.flags;
+  $("#zMain").hidden = !zok;
+  if(zok){
+    const m = Z.meta;
+    $("#lobDot").className = "dot "+zsrc;
+    $("#lobSrc").textContent = `${zsrc==="live"?"Live API":"Published data"} · ${m.name} ${fmtDay(m.date)} · ${fmtInt(m.events)} order events`;
+    renderZ();
+  }else{
+    $("#lobDot").className="dot off"; $("#lobSrc").textContent="No LOBSTER results found";
+  }
   const ok = LOB && LOB.stocks && Object.keys(LOB.stocks).length;
-  $("#lobMain").hidden = !ok; $("#lobEmpty").hidden = !!ok;
-  if(!ok){ $("#lobDot").className="dot off"; $("#lobSrc").textContent="No LOBSTER results found"; return; }
+  $("#lobMain").hidden = !ok;
+  if(!ok) return;
   const m = LOB.meta||{};
-  $("#lobDot").className = "dot "+src;
-  $("#lobSrc").textContent = `${src==="live"?"Live API":"Published data"} · trading day ${ (m.dates||[]).join(", ") } · book level ${(m.levels||[]).join(", ")}`;
-  $("#lobDateNote").textContent = m.dates && m.dates.length ? `LOBSTER trading day: ${m.dates.join(", ")}.` : "";
   document.querySelectorAll(".fcs").forEach(e=>e.textContent=m.fast_cancel_seconds ?? 1);
   document.querySelectorAll(".zt").forEach(e=>e.textContent=m.z_threshold ?? 3);
   lobTicker = lobTicker && LOB.stocks[lobTicker] ? lobTicker : Object.keys(LOB.stocks)[0];
   renderLobster();
 }
 
+function fmtDay(iso){ const d=new Date(iso+"T12:00:00Z"); return d.toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}); }
+const minIdx = t => { const [h,mm]=t.split(":").map(Number); return h*60+mm-570; };
+const sgn = (v,d) => (v>0?"+":"")+Number(v).toFixed(d);
+
+function renderZ(){
+  const m = Z.meta, flags = Z.flags, mins = Z.minutes||[], has = mins.length>0;
+  document.querySelectorAll(".zthr").forEach(e=>e.textContent=m.threshold);
+  document.querySelectorAll(".zwin").forEach(e=>e.textContent=m.window);
+  const top = flags.reduce((a,f)=>Math.abs(f.z)>Math.abs(a.z)?f:a, flags[0]||{z:0});
+  const tiles = [
+    ["Order events", fmtInt(m.events), `${m.session} · book level ${m.book_level}`],
+    ["One-minute intervals", fmtInt(m.minutes), "grouped from the raw events"],
+    ["Evaluable returns", fmtInt(m.evaluable), `first ${m.minutes-m.evaluable} lack ${m.window} minutes of history`],
+    ["Flagged minutes", fmtInt(m.flagged), `${m.up_flags} up · ${m.down_flags} down`],
+    ["Flag rate", m.flag_rate_pct==null?"—":m.flag_rate_pct.toFixed(2)+"%", "of evaluable returns"],
+    ["Largest move", top.time? `z ${sgn(top.z,2)}`:"—", top.time? `${top.time} · ${sgn(top.return_pct,3)}%`:""],
+  ];
+  $("#zKpis").innerHTML = tiles.map(([l,v,f])=>`<div class="card kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="foot">${esc(f)}</div></div>`).join("");
+
+  renderZPrice(); renderZReturns();
+  $("#zFlagSub").textContent = `${flags.length} of ${fmtInt(m.evaluable)} evaluable minutes had a return at least ${m.threshold} standard deviations from the previous ${m.window} minutes.`;
+  renderZBars();
+  $("#zFlags").innerHTML = flags.map(f=>`<tr class="row ${zHighlight===f.time?"current":""}" data-t="${f.time}"><td class="tick">${f.time}</td>
+    <td>${f.return_pct>0?'<span class="pill positive">Up</span>':'<span class="pill negative">Down</span>'}</td>
+    <td class="num">${sgn(f.return_pct,3)}%</td><td class="num">${sgn(f.z,2)}</td><td class="num">${(Math.abs(f.z)/m.threshold).toFixed(2)}×</td></tr>`).join("");
+  $("#zFlags").closest(".card").querySelector(".cap").textContent = has ? "Click a row to mark it on the charts above" : "Sorted by time of day";
+  if(has) $("#zFlags").querySelectorAll("tr.row").forEach(tr=>tr.onclick=()=>{ zHighlight = zHighlight===tr.dataset.t?null:tr.dataset.t; renderZ(); });
+
+  renderZSyn(); renderZSens();
+  const s = Z.synthetic, sens = Z.sensitivity||[], caught = sens.filter(x=>x.detected).length;
+  const small = sens.filter(x=>Math.abs(x.added_pp)<0.2), smallMissed = small.length && small.every(x=>!x.detected);
+  $("#zShows1").textContent = `${m.flagged} of ${fmtInt(m.evaluable)} evaluable minutes (${m.flag_rate_pct}%) were flagged: ${m.up_flags} sharp rises and ${m.down_flags} sharp falls. The largest was at ${top.time} (z ${sgn(top.z,2)}).`;
+  $("#zShows2").textContent = `A planted +${s.added_pp.toFixed(1)} pp change moved the Z-score from ${s.original_z.toFixed(2)} to ${s.synthetic_z.toFixed(2)} and was ${s.detected?"caught":"missed"}. ${caught} of the ${sens.length} smaller changes were caught${smallMissed?"; the ±0.10 pp changes were missed every time, so small moves can slip under the threshold":""}.`;
+}
+
+function zImg(el, src, alt){ el.innerHTML = `<img src="${src}" alt="${esc(alt)}">`; }
+
+function renderZPrice(){
+  const el=$("#zPrice"), mins=Z.minutes||[];
+  if(!mins.length){ zImg(el, Z.meta.charts.mid_price, "Amazon mid-price through 21 June 2012"); return; }
+  const H=240,T=10,B=24, pts=mins.map((d,i)=>[i,d.mid]).filter(p=>p[1]!=null);
+  let lo=Math.min(...pts.map(p=>p[1])), hi=Math.max(...pts.map(p=>p[1])); const pad=(hi-lo)*0.08||0.5; lo-=pad; hi+=pad;
+  const y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+  let svg=`<svg viewBox="0 0 ${W2} ${H}" width="100%" role="img" aria-label="Mid-price through the day">`+lobAxisX(H,B);
+  niceTicks(lo,hi).forEach(v=>{ svg+=`<line x1="${L2}" x2="${W2-R2}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L2-8}" y="${y(v)+4}" text-anchor="end">$${v.toFixed(2)}</text>`; });
+  svg+=`<path d="${pts.map((p,k)=>(k?"L":"M")+xScale(p[0]).toFixed(1)+","+y(p[1]).toFixed(1)).join("")}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>`;
+  mins.forEach((d,i)=>{ if(d.flag&&d.mid!=null) svg+=`<circle cx="${xScale(i)}" cy="${y(d.mid)}" r="4.5" fill="var(--disagree)" stroke="var(--surface)" stroke-width="1.5"/>`; });
+  svg+=zMark(T,H-B)+zHover(T,H-B)+`</svg>`;
+  el.innerHTML=svg; bindZHover(el, mins, i=>y(mins[i].mid));
+}
+
+function renderZReturns(){
+  const el=$("#zReturns"), mins=Z.minutes||[];
+  if(!mins.length){ zImg(el, Z.meta.charts.returns, "Amazon minute returns with flagged anomalies"); return; }
+  const H=260,T=10,B=24, pts=mins.map((d,i)=>[i,d.ret]).filter(p=>p[1]!=null);
+  let ext=Math.max(...pts.map(p=>Math.abs(p[1])))*1.1||0.1, lo=-ext, hi=ext;
+  const y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+  let svg=`<svg viewBox="0 0 ${W2} ${H}" width="100%" role="img" aria-label="Minute returns">`+lobAxisX(H,B);
+  niceTicks(lo,hi).forEach(v=>{ svg+=`<line x1="${L2}" x2="${W2-R2}" y1="${y(v)}" y2="${y(v)}" stroke="${v===0?"var(--text-3)":"var(--grid)"}"/><text x="${L2-8}" y="${y(v)+4}" text-anchor="end">${v.toFixed(2)}%</text>`; });
+  svg+=`<path d="${pts.map((p,k)=>(k?"L":"M")+xScale(p[0]).toFixed(1)+","+y(p[1]).toFixed(1)).join("")}" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/>`;
+  mins.forEach((d,i)=>{ if(d.flag) svg+=`<circle cx="${xScale(i)}" cy="${y(d.ret)}" r="5.5" fill="var(--disagree)" stroke="var(--surface)" stroke-width="1.5"/>`; });
+  svg+=zMark(T,H-B)+zHover(T,H-B)+`</svg>`;
+  el.innerHTML=svg; bindZHover(el, mins, i=>mins[i].ret==null?null:y(mins[i].ret));
+}
+function zMark(t,b){ if(!zHighlight) return ""; const x=xScale(minIdx(zHighlight)); return `<line x1="${x}" x2="${x}" y1="${t}" y2="${b}" stroke="var(--disagree)" stroke-width="2" stroke-dasharray="4 3"/>`; }
+function zHover(t,b){ return `<line class="zx" y1="${t}" y2="${b}" stroke="var(--text-3)" visibility="hidden"/><circle class="zd" r="5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2" visibility="hidden"/><rect class="zh" x="${L2}" y="${t}" width="${W2-L2-R2}" height="${b-t}" fill="transparent"/>`; }
+function bindZHover(el, mins, yOf){
+  const svg=el.querySelector("svg"), hit=el.querySelector(".zh"), lx=el.querySelector(".zx"), dot=el.querySelector(".zd");
+  hit.addEventListener("mousemove",e=>{
+    const r=svg.getBoundingClientRect(), sx=(e.clientX-r.left)/r.width*W2;
+    const i=Math.max(0,Math.min(mins.length-1,Math.round((sx-L2)/(W2-L2-R2)*389))), d=mins[i]; if(!d) return;
+    lx.setAttribute("x1",xScale(i)); lx.setAttribute("x2",xScale(i)); lx.setAttribute("visibility","visible");
+    const yy=yOf(i); if(yy!=null){ dot.setAttribute("cx",xScale(i)); dot.setAttribute("cy",yy); dot.setAttribute("visibility","visible"); }
+    showTip(e,`<b>${d.time}</b>${d.flag?' · <span style="color:var(--disagree)">● flagged</span>':""}<br>Mid-price $${fmtNum(d.mid,3)}<br>Return ${d.ret==null?"—":sgn(d.ret,3)+"%"} · z ${d.z==null?"—":sgn(d.z,2)}<br>Spread $${fmtNum(d.spread,3)}<br>Removals ${fmtInt(d.removals)} · volume ${fmtInt(d.volume)}`);
+  });
+  hit.addEventListener("mouseleave",()=>{ hideTip(); lx.setAttribute("visibility","hidden"); dot.setAttribute("visibility","hidden"); });
+}
+
+function renderZBars(){
+  const f=Z.flags, thr=Z.meta.threshold, W=520, L=56, R=46, rowH=24, T=8, B=26, H=T+B+f.length*rowH;
+  const ext=Math.ceil(Math.max(thr+1,...f.map(d=>Math.abs(d.z)))), x=v=>L+(v+ext)/(2*ext)*(W-L-R);
+  let svg=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Z-scores of flagged minutes">`;
+  for(let v=-ext; v<=ext; v+=ext>6?2:1){ svg+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-B}" stroke="${v===0?"var(--text-3)":"var(--grid)"}"/><text x="${x(v)}" y="${H-8}" text-anchor="middle">${v}</text>`; }
+  [-thr,thr].forEach(v=>svg+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-B}" stroke="var(--disagree)" stroke-width="1.5" stroke-dasharray="4 3"/>`);
+  f.forEach((d,i)=>{
+    const yy=T+i*rowH+4, h=rowH-8, x0=x(0), x1=x(d.z), up=d.z>0, hl=zHighlight===d.time;
+    svg+=`<text x="${L-8}" y="${yy+h/2+4}" text-anchor="end" ${hl?'style="font-weight:600;fill:var(--text)"':""}>${d.time}</text>`;
+    svg+=`<rect x="${Math.min(x0,x1)}" y="${yy}" width="${Math.abs(x1-x0)}" height="${h}" rx="4" fill="var(${up?"--pos":"--neg"})" ${hl?'stroke="var(--text)" stroke-width="1.5"':""} data-tip="<b>${d.time}</b><br>Return ${sgn(d.return_pct,3)}%<br>Z-score ${sgn(d.z,2)} (${(Math.abs(d.z)/thr).toFixed(2)}× threshold)"/>`;
+    svg+=`<text x="${up?x1+5:x1-5}" y="${yy+h/2+4}" text-anchor="${up?"start":"end"}">${sgn(d.z,1)}</text>`;
+  });
+  $("#zBars").innerHTML=svg+`</svg>`; bindTips($("#zBars"));
+}
+
+function renderZSyn(){
+  const s=Z.synthetic, thr=Z.meta.threshold;
+  $("#zSynAdd").textContent=s.added_pp.toFixed(1); $("#zSynTime").textContent=s.time;
+  const W=520,L=110,R=56,T=10,B=26,rowH=46,H=T+B+2*rowH, max=Math.ceil(Math.max(Math.abs(s.synthetic_z),thr)*1.1), x=v=>L+v/max*(W-L-R);
+  let svg=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Z-score before and after the planted change">`;
+  niceTicks(0,max).forEach(v=>{ if(v<=max) svg+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-B}" stroke="var(--grid)"/><text x="${x(v)}" y="${H-8}" text-anchor="middle">${v}</text>`; });
+  svg+=`<rect x="${x(thr)}" y="${T}" width="${x(max)-x(thr)}" height="${H-T-B}" fill="var(--disagree)" opacity=".08"/><line x1="${x(thr)}" x2="${x(thr)}" y1="${T}" y2="${H-B}" stroke="var(--disagree)" stroke-width="1.5" stroke-dasharray="4 3"/><text x="${x(thr)+6}" y="${T+12}" style="fill:var(--disagree)">flag zone (|z| ≥ ${thr})</text>`;
+  [["Original", s.original_z, "var(--neu)"],["With +"+s.added_pp.toFixed(1)+" pp", s.synthetic_z, s.detected?"var(--pos)":"var(--neu)"]].forEach(([lab,v,c],i)=>{
+    const yy=T+i*rowH+12, h=rowH-20, w=Math.max(3,x(Math.abs(v))-x(0));
+    svg+=`<text x="${L-10}" y="${yy+h/2+4}" text-anchor="end">${lab}</text><rect x="${x(0)}" y="${yy}" width="${w}" height="${h}" rx="5" fill="${c}"/><text x="${x(0)+w+6}" y="${yy+h/2+4}" style="font-weight:600;fill:var(--text)">${v.toFixed(2)}</text>`;
+  });
+  $("#zSyn").innerHTML = svg+`</svg><p class="cap" style="margin:10px 0 0">${s.detected?"✓ Caught":"✕ Missed"}: the score went from ${s.original_z.toFixed(2)} to ${s.synthetic_z.toFixed(2)}, about ${(Math.abs(s.synthetic_z)/thr).toFixed(1)}× the threshold. One large change is a demonstration, not proof of accuracy.</p>`;
+}
+
+function renderZSens(){
+  const d=Z.sensitivity||[], thr=Z.meta.threshold;
+  if(!d.length){ $("#zSens").innerHTML=`<div class="empty">No sensitivity tests in this data</div>`; return; }
+  const W=520,L=118,R=58,T=8,B=26,rowH=28,H=T+B+d.length*rowH;
+  const ext=Math.ceil(Math.max(thr+1,...d.map(r=>Math.abs(r.synthetic_z)),...d.map(r=>Math.abs(r.original_z)))), x=v=>L+(v+ext)/(2*ext)*(W-L-R);
+  let svg=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Sensitivity tests">`;
+  svg+=`<rect x="${x(-thr)}" y="${T}" width="${x(thr)-x(-thr)}" height="${H-T-B}" fill="var(--surface-2)"/>`;
+  for(let v=-ext; v<=ext; v+=ext>6?2:1) svg+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-B}" stroke="${v===0?"var(--text-3)":"var(--grid)"}" ${v===0?'stroke-dasharray="2 3"':""}/><text x="${x(v)}" y="${H-8}" text-anchor="middle">${v}</text>`;
+  [-thr,thr].forEach(v=>svg+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-B}" stroke="var(--disagree)" stroke-width="1.5" stroke-dasharray="4 3"/>`);
+  d.forEach((r,i)=>{
+    const cy=T+i*rowH+rowH/2, xo=x(r.original_z), xs=x(r.synthetic_z), c=r.detected?"var(--pos)":"var(--neu)";
+    if(i && r.time!==d[i-1].time) svg+=`<line x1="8" x2="${W-8}" y1="${cy-rowH/2}" y2="${cy-rowH/2}" stroke="var(--border)"/>`;
+    svg+=`<text x="${L-10}" y="${cy+4}" text-anchor="end">${r.time} · ${sgn(r.added_pp,2)} pp</text>`;
+    svg+=`<line x1="${xo}" x2="${xs}" y1="${cy}" y2="${cy}" stroke="${c}" stroke-width="2"/><circle cx="${xo}" cy="${cy}" r="4.5" fill="var(--surface)" stroke="var(--text-3)" stroke-width="2"/>`;
+    svg+=`<circle cx="${xs}" cy="${cy}" r="6.5" fill="${c}" stroke="var(--surface)" stroke-width="1.5" data-tip="<b>${r.time} · ${sgn(r.added_pp,2)} pp</b><br>Return ${sgn(r.original_return_pct,4)}% → ${sgn(r.synthetic_return_pct,4)}%<br>Z ${sgn(r.original_z,2)} → ${sgn(r.synthetic_z,2)}<br>${r.detected?"✓ Detected":"✕ Not detected"}"/>`;
+    svg+=`<text x="${W-R+8}" y="${cy+4}" style="font-weight:600;fill:var(${r.detected?"--pos-ink":"--text-2"})">${sgn(r.synthetic_z,2)} ${r.detected?"✓":"✕"}</text>`;
+  });
+  $("#zSens").innerHTML=svg+`</svg>`; bindTips($("#zSens"));
+  const caught=d.filter(r=>r.detected).length, times=[...new Set(d.map(r=>r.time))];
+  $("#zSensCap").textContent = `${caught} of ${d.length} caught · ±0.10 and ±0.25 pp at ${times.join(" and ")}, each tested on its own`;
+}
+
 function renderLobster(){
   if(!LOB || !LOB.stocks) return;
   const tickers = Object.keys(LOB.stocks);
-  seg($("#lobTickSeg"), tickers.map(t=>[t,t]), lobTicker, v=>{ lobTicker=v; renderLobster(); });
+  seg($("#lobCancelSeg"), tickers.map(t=>[t,t]), lobTicker, v=>{ lobTicker=v; renderLobster(); });
   const st = LOB.stocks[lobTicker], s = st.summary, flags = st.flags||[];
   const name = {GOOG:"Alphabet",...NAMES}[lobTicker] || lobTicker;
   $("#lobDayTitle").textContent = `${name} (${lobTicker}) · ${st.date}`;
@@ -925,6 +1164,7 @@ document.querySelectorAll("nav.views button").forEach(b=>b.onclick=()=>showView(
 
 boot();
 showView(location.hash==="#lobster" ? "lobster" : "news");
+addEventListener("hashchange",()=>showView(location.hash==="#lobster" ? "lobster" : "news"));
 </script>
 </body>
 </html>

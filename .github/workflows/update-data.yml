@@ -50,6 +50,14 @@ jobs:
             echo "No LOBSTER files in data/lobster, skipping."
           fi
 
+      - name: Run the AMZN rolling Z-score analysis (only if the cleaned CSV is in data/lobster)
+        run: |
+          if [ -f data/lobster/AMZN_2012-06-21_L1_cleaned.csv ]; then
+            python -m backend.lobster_zscore
+          else
+            echo "No cleaned AMZN CSV, keeping the published docs/data/lobster_amzn.json."
+          fi
+
       - name: Commit new data
         run: |
           git config user.name "github-actions[bot]"

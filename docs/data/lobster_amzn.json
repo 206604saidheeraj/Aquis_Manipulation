@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "generated_at": "2026-12-09T16:01:51+00:00",
+  "source": "notebook",
+  "ticker": "AMZN",
+  "name": "Amazon",
+  "date": "2012-06-21",
+  "session": "09:30\u201316:00",
+  "book_level": 1,
+  "interval": "1 minute",
+  "window": 10,
+  "threshold": 3,
+  "events": 57515,
+  "minutes": 390,
+  "evaluable": 379,
+  "flagged": 12,
+  "flag_rate_pct": 3.17,
+  "up_flags": 8,
+  "down_flags": 4,
+  "charts": {
+   "mid_price": "assets/lobster/amzn_mid_price.png",
+   "returns": "assets/lobster/amzn_return_anomalies.png"
+  }
+ },
+ "minutes": [],
+ "flags": [
+  {
+   "time": "09:52",
+   "return_pct": 0.234474,
+   "z": 3.869027
+  },
+  {
+   "time": "10:00",
+   "return_pct": -0.35227,
+   "z": -4.265871
+  },
+  {
+   "time": "10:51",
+   "return_pct": 0.249632,
+   "z": 5.701106
+  },
+  {
+   "time": "10:52",
+   "return_pct": 0.351283,
+   "z": 3.785343
+  },
+  {
+   "time": "11:28",
+   "return_pct": 0.207914,
+   "z": 3.403378
+  },
+  {
+   "time": "12:24",
+   "return_pct": -0.246267,
+   "z": -3.39982
+  },
+  {
+   "time": "13:15",
+   "return_pct": 0.080877,
+   "z": 3.573637
+  },
+  {
+   "time": "13:42",
+   "return_pct": 0.221114,
+   "z": 4.15303
+  },
+  {
+   "time": "14:17",
+   "return_pct": 0.11992,
+   "z": 4.107061
+  },
+  {
+   "time": "14:41",
+   "return_pct": 0.121816,
+   "z": 6.200411
+  },
+  {
+   "time": "15:47",
+   "return_pct": -0.108519,
+   "z": -3.768957
+  },
+  {
+   "time": "15:52",
+   "return_pct": -0.151628,
+   "z": -3.1031
+  }
+ ],
+ "synthetic": {
+  "time": "10:15",
+  "added_pp": 1.0,
+  "original_z": 0.027101236489609975,
+  "synthetic_z": 13.677071278906476,
+  "detected": true
+ },
+ "sensitivity": [
+  {
+   "time": "10:15",
+   "added_pp": 0.1,
+   "original_return_pct": 0.0089,
+   "original_z": 0.0271,
+   "synthetic_return_pct": 0.1089,
+   "synthetic_z": 1.3921,
+   "detected": false
+  },
+  {
+   "time": "10:15",
+   "added_pp": -0.1,
+   "original_return_pct": 0.0089,
+   "original_z": 0.0271,
+   "synthetic_return_pct": -0.0911,
+   "synthetic_z": -1.3379,
+   "detected": false
+  },
+  {
+   "time": "10:15",
+   "added_pp": 0.25,
+   "original_return_pct": 0.0089,
+   "original_z": 0.0271,
+   "synthetic_return_pct": 0.2589,
+   "synthetic_z": 3.4396,
+   "detected": true
+  },
+  {
+   "time": "10:15",
+   "added_pp": -0.25,
+   "original_return_pct": 0.0089,
+   "original_z": 0.0271,
+   "synthetic_return_pct": -0.2411,
+   "synthetic_z": -3.3854,
+   "detected": true
+  },
+  {
+   "time": "15:15",
+   "added_pp": 0.1,
+   "original_return_pct": -0.0542,
+   "original_z": -0.9754,
+   "synthetic_return_pct": 0.0458,
+   "synthetic_z": 0.5496,
+   "detected": false
+  },
+  {
+   "time": "15:15",
+   "added_pp": -0.1,
+   "original_return_pct": -0.0542,
+   "original_z": -0.9754,
+   "synthetic_return_pct": -0.1542,
+   "synthetic_z": -2.5003,
+   "detected": false
+  },
+  {
+   "time": "15:15",
+   "added_pp": 0.25,
+   "original_return_pct": -0.0542,
+   "original_z": -0.9754,
+   "synthetic_return_pct": 0.1958,
+   "synthetic_z": 2.837,
+   "detected": false
+  },
+  {
+   "time": "15:15",
+   "added_pp": -0.25,
+   "original_return_pct": -0.0542,
+   "original_z": -0.9754,
+   "synthetic_return_pct": -0.3042,
+   "synthetic_z": -4.7878,
+   "detected": true
+  }
+ ]
+}

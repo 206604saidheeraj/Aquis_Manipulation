@@ -4,13 +4,14 @@ Dashboard for the **Web-Based Market Manipulation Intelligence PoC** (Aquis Exch
 
 - **News sentiment (live):** collects Finnhub company news for AMZN, AAPL, GOOGL, MSFT and INTC, scores every
   summary with **VADER** and **FinBERT**, and stores the results in SQLite/CSV.
-- **LOBSTER order book (historical):** analyses LOBSTER message and order-book files for AMZN, AAPL, GOOG, MSFT
-  and INTC. It looks for cancellation patterns often linked with spoofing and layering.
+- **LOBSTER order book (historical):** a rolling Z-score of one-minute mid-price returns for Amazon (AMZN) Level 1 data
+  on 21 June 2012, with planted-anomaly tests. An optional extra analysis looks for cancellation patterns across five stocks.
 
 > News sentiment is supporting intelligence only. It does not detect or prove market manipulation.
 
 The news pipeline logic comes from `notebooks/Full3final_PoC_Aquis_HB-Copy1-2.ipynb` and is unchanged.
-The LOBSTER analysis is in `notebooks/LOBSTER_Analysis_PoC.ipynb` and `backend/lobster.py`. Both give the same results.
+The AMZN Z-score analysis is in `notebooks/FullLOBSTER_AMZN_L1_Full.ipynb` and `backend/lobster_zscore.py`.
+The optional five-stock cancellation analysis is in `notebooks/LOBSTER_Analysis_PoC.ipynb` and `backend/lobster.py`.
 
 ## How it fits together
 
@@ -30,7 +31,36 @@ The dashboard works out which source is available by itself:
 | `uvicorn backend.server:app` (your laptop or a host) | `/api/news`, read live from SQLite | Polls every 30 s. The **Refresh now** button runs the pipeline on demand. |
 | GitHub Pages | `docs/data/news.json` | GitHub Actions runs the pipeline every 6 h and commits new data. The page checks every 5 min. |
 
-## LOBSTER order book analysis
+## LOBSTER: Amazon rolling Z-score (shown on the LOBSTER tab)
+
+Same steps as `notebooks/FullLOBSTER_AMZN_L1_Full.ipynb`:
+
+| Step | What happens |
+|---|---|
+| Load | `AMZN_2012-06-21_L1_cleaned.csv`, 09:30 to 16:00 (end excluded): 57,515 events |
+| Group | One-minute intervals: last mid-price, mean spread, order removals (types 2, 3), executed shares (types 4, 5) |
+| Returns | Percentage change of the minute-end mid-price |
+| Z-score | (return − mean of the previous 10 returns) ÷ their standard deviation; flagged when abs(z) ≥ 3 |
+| Tests | +1.0 pp at 10:15, then ±0.10 and ±0.25 pp at 10:15 and 15:15, each against the unchanged baseline |
+
+Result for 21 June 2012: 379 evaluable minutes, 12 flagged (3.17%): 8 up and 4 down. The +1.0 pp test moved the score
+from 0.03 to 13.68. 3 of the 8 smaller tests were caught.
+
+```bash
+python -m backend.lobster_zscore
+```
+
+This writes `docs/data/lobster_amzn.json`, which the dashboard reads.
+
+- If `data/lobster/AMZN_2012-06-21_L1_cleaned.csv` is present, everything is recalculated from the CSV. The script also
+  saves the three result CSVs to `data/lobster_results/`, and the dashboard draws interactive charts for all 390 minutes.
+- If the CSV is not present, the numbers are read from the saved outputs of the notebook. The dashboard then shows the
+  notebook's two chart images (`docs/assets/lobster/`) instead of interactive charts.
+
+The GitHub Actions workflow re-runs it whenever the cleaned CSV is in `data/lobster/`.
+Change `WINDOW`, `THRESHOLD` and the test settings at the top of `backend/lobster_zscore.py`.
+
+## LOBSTER: five-stock cancellation patterns (optional)
 
 1. Download the LOBSTER sample files for the five stocks (lobsterdata.com → Data samples). Use the **level 1** files:
    the level 10 order-book files can be bigger than GitHub's 100 MB file limit.
@@ -117,7 +147,8 @@ The GitHub Actions copy in `data/` is the permanent record.
 |---|---|---|
 | GET | `/api/health` | `{"ok": true}` |
 | GET | `/api/news` | `{"meta": {...}, "articles": [...]}` |
-| GET | `/api/lobster` | LOBSTER results (from `docs/data/lobster.json`) |
+| GET | `/api/lobster_amzn` | AMZN rolling Z-score results (from `docs/data/lobster_amzn.json`) |
+| GET | `/api/lobster` | Five-stock cancellation results (from `docs/data/lobster.json`) |
 | GET | `/api/status` | Whether a refresh is running, plus the last result or error |
 | POST | `/api/refresh` | Starts the pipeline (header `X-Refresh-Token` if `REFRESH_TOKEN` is set) |
 
@@ -125,13 +156,16 @@ The GitHub Actions copy in `data/` is the permanent record.
 
 ```
 backend/pipeline.py            notebook pipeline as a script (python -m backend.pipeline)
-backend/lobster.py             LOBSTER order-book analysis (python -m backend.lobster)
+backend/lobster_zscore.py      AMZN rolling Z-score analysis (python -m backend.lobster_zscore)
+backend/lobster.py             five-stock cancellation analysis (python -m backend.lobster)
 backend/server.py              FastAPI live API, also serves the dashboard
 docs/index.html                dashboard (no build step, no external libraries)
 docs/data/news.json            news data published for GitHub Pages
-docs/data/lobster.json         LOBSTER results (created when you run the analysis)
+docs/data/lobster_amzn.json    AMZN Z-score results shown on the LOBSTER tab
+docs/assets/lobster/           the notebook's two AMZN charts
+docs/data/lobster.json         five-stock cancellation results (created when you run that analysis)
 data/                          SQLite + CSV history (created by the first run)
 data/lobster/                  put the LOBSTER CSV files here
-notebooks/                     the news notebook and the LOBSTER notebook
+notebooks/                     the news notebook and the two LOBSTER notebooks
 .github/workflows/update-data.yml   scheduled pipeline
 ```

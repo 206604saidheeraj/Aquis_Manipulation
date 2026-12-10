@@ -5,6 +5,7 @@ Serves the front end (docs/) and a small JSON API on the same address:
 
     GET  /api/health    -> {"ok": true}
     GET  /api/news      -> {"meta": {...}, "articles": [...]}   (read live from SQLite)
+    GET  /api/lobster_amzn -> Amazon Level 1 rolling Z-score results
     GET  /api/status    -> whether a refresh is running, last result / error
     POST /api/refresh   -> run the pipeline now (Finnhub -> VADER -> FinBERT -> SQLite)
 
@@ -97,6 +98,19 @@ def lobster():
         raise HTTPException(404, "No LOBSTER results yet. Run: python -m backend.lobster")
     return JSONResponse(
         json.loads(lobster_analysis.WEB_JSON.read_text(encoding="utf-8")),
+        headers={"Cache-Control": "no-store"},
+    )
+
+
+@app.get("/api/lobster_amzn")
+def lobster_amzn():
+    # Amazon Level 1 rolling Z-score results (python -m backend.lobster_zscore).
+    from . import lobster_zscore
+
+    if not lobster_zscore.WEB_JSON.exists():
+        raise HTTPException(404, "No AMZN Z-score results yet. Run: python -m backend.lobster_zscore")
+    return JSONResponse(
+        json.loads(lobster_zscore.WEB_JSON.read_text(encoding="utf-8")),
         headers={"Cache-Control": "no-store"},
     )
 
