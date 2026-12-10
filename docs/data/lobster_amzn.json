@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T17:57:06+00:00",
+  "generated_at": "2026-12-10T18:46:04+00:00",
   "source": "csv",
   "ticker": "AMZN",
   "name": "Amazon",
@@ -636,7 +636,7 @@
   {
    "time": "10:31",
    "mid": 224.035,
-   "spread": 0.1509,
+   "spread": 0.1508,
    "removals": 54,
    "volume": 4627,
    "ret": 0.082645,
@@ -736,7 +736,7 @@
   {
    "time": "10:41",
    "mid": 224.255,
-   "spread": 0.1109,
+   "spread": 0.1108,
    "removals": 55,
    "volume": 3239,
    "ret": 0.075864,
