@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T16:01:51+00:00",
-  "source": "notebook",
+  "generated_at": "2026-12-10T17:57:06+00:00",
+  "source": "csv",
   "ticker": "AMZN",
   "name": "Amazon",
   "date": "2012-06-21",
@@ -22,147 +22,4096 @@
    "returns": "assets/lobster/amzn_return_anomalies.png"
   }
  },
- "minutes": [],
+ "minutes": [
+  {
+   "time": "09:30",
+   "mid": 224.105,
+   "spread": 0.3007,
+   "removals": 93,
+   "volume": 10821,
+   "ret": null,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:31",
+   "mid": 223.6,
+   "spread": 0.2734,
+   "removals": 20,
+   "volume": 2257,
+   "ret": -0.225341,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:32",
+   "mid": 223.66,
+   "spread": 0.3964,
+   "removals": 24,
+   "volume": 2550,
+   "ret": 0.026834,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:33",
+   "mid": 224.1,
+   "spread": 0.3287,
+   "removals": 17,
+   "volume": 2083,
+   "ret": 0.196727,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:34",
+   "mid": 224.22,
+   "spread": 0.2621,
+   "removals": 57,
+   "volume": 4414,
+   "ret": 0.053548,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:35",
+   "mid": 224.005,
+   "spread": 0.2491,
+   "removals": 42,
+   "volume": 1945,
+   "ret": -0.095888,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:36",
+   "mid": 224.105,
+   "spread": 0.2888,
+   "removals": 17,
+   "volume": 1245,
+   "ret": 0.044642,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:37",
+   "mid": 224.14,
+   "spread": 0.1446,
+   "removals": 14,
+   "volume": 1534,
+   "ret": 0.015618,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:38",
+   "mid": 223.79,
+   "spread": 0.2442,
+   "removals": 32,
+   "volume": 1928,
+   "ret": -0.156152,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:39",
+   "mid": 223.965,
+   "spread": 0.2736,
+   "removals": 32,
+   "volume": 651,
+   "ret": 0.078198,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:40",
+   "mid": 224.31,
+   "spread": 0.3319,
+   "removals": 38,
+   "volume": 4824,
+   "ret": 0.154042,
+   "z": null,
+   "flag": false
+  },
+  {
+   "time": "09:41",
+   "mid": 224.02,
+   "spread": 0.2217,
+   "removals": 72,
+   "volume": 743,
+   "ret": -0.129285,
+   "z": -1.0458,
+   "flag": false
+  },
+  {
+   "time": "09:42",
+   "mid": 223.925,
+   "spread": 0.2708,
+   "removals": 110,
+   "volume": 1391,
+   "ret": -0.042407,
+   "z": -0.5279,
+   "flag": false
+  },
+  {
+   "time": "09:43",
+   "mid": 223.85,
+   "spread": 0.315,
+   "removals": 75,
+   "volume": 634,
+   "ret": -0.033493,
+   "z": -0.3863,
+   "flag": false
+  },
+  {
+   "time": "09:44",
+   "mid": 223.785,
+   "spread": 0.3265,
+   "removals": 91,
+   "volume": 718,
+   "ret": -0.029037,
+   "z": -0.1823,
+   "flag": false
+  },
+  {
+   "time": "09:45",
+   "mid": 223.6,
+   "spread": 0.1808,
+   "removals": 38,
+   "volume": 1926,
+   "ret": -0.082669,
+   "z": -0.6615,
+   "flag": false
+  },
+  {
+   "time": "09:46",
+   "mid": 223.695,
+   "spread": 0.1462,
+   "removals": 29,
+   "volume": 335,
+   "ret": 0.042487,
+   "z": 0.6401,
+   "flag": false
+  },
+  {
+   "time": "09:47",
+   "mid": 223.735,
+   "spread": 0.1039,
+   "removals": 26,
+   "volume": 2522,
+   "ret": 0.017881,
+   "z": 0.3828,
+   "flag": false
+  },
+  {
+   "time": "09:48",
+   "mid": 224.03,
+   "spread": 0.1543,
+   "removals": 21,
+   "volume": 669,
+   "ret": 0.131852,
+   "z": 1.5858,
+   "flag": false
+  },
+  {
+   "time": "09:49",
+   "mid": 223.88,
+   "spread": 0.2156,
+   "removals": 42,
+   "volume": 817,
+   "ret": -0.066955,
+   "z": -0.8484,
+   "flag": false
+  },
+  {
+   "time": "09:50",
+   "mid": 223.91,
+   "spread": 0.1849,
+   "removals": 74,
+   "volume": 852,
+   "ret": 0.0134,
+   "z": 0.1881,
+   "flag": false
+  },
+  {
+   "time": "09:51",
+   "mid": 223.905,
+   "spread": 0.1759,
+   "removals": 40,
+   "volume": 1334,
+   "ret": -0.002233,
+   "z": 0.2128,
+   "flag": false
+  },
+  {
+   "time": "09:52",
+   "mid": 224.43,
+   "spread": 0.1931,
+   "removals": 70,
+   "volume": 5771,
+   "ret": 0.234474,
+   "z": 3.869,
+   "flag": true
+  },
+  {
+   "time": "09:53",
+   "mid": 224.395,
+   "spread": 0.1669,
+   "removals": 68,
+   "volume": 1721,
+   "ret": -0.015595,
+   "z": -0.3978,
+   "flag": false
+  },
+  {
+   "time": "09:54",
+   "mid": 224.225,
+   "spread": 0.1712,
+   "removals": 88,
+   "volume": 3816,
+   "ret": -0.075759,
+   "z": -1.0544,
+   "flag": false
+  },
+  {
+   "time": "09:55",
+   "mid": 224.285,
+   "spread": 0.1972,
+   "removals": 156,
+   "volume": 2198,
+   "ret": 0.026759,
+   "z": 0.0715,
+   "flag": false
+  },
+  {
+   "time": "09:56",
+   "mid": 224.3,
+   "spread": 0.1309,
+   "removals": 60,
+   "volume": 2648,
+   "ret": 0.006688,
+   "z": -0.2597,
+   "flag": false
+  },
+  {
+   "time": "09:57",
+   "mid": 224.38,
+   "spread": 0.1689,
+   "removals": 45,
+   "volume": 2255,
+   "ret": 0.035667,
+   "z": 0.0933,
+   "flag": false
+  },
+  {
+   "time": "09:58",
+   "mid": 224.44,
+   "spread": 0.1809,
+   "removals": 26,
+   "volume": 1149,
+   "ret": 0.02674,
+   "z": -0.0226,
+   "flag": false
+  },
+  {
+   "time": "09:59",
+   "mid": 224.26,
+   "spread": 0.1803,
+   "removals": 24,
+   "volume": 2558,
+   "ret": -0.0802,
+   "z": -1.1591,
+   "flag": false
+  },
+  {
+   "time": "10:00",
+   "mid": 223.47,
+   "spread": 0.1933,
+   "removals": 156,
+   "volume": 5045,
+   "ret": -0.35227,
+   "z": -4.2659,
+   "flag": true
+  },
+  {
+   "time": "10:01",
+   "mid": 223.74,
+   "spread": 0.1933,
+   "removals": 73,
+   "volume": 1435,
+   "ret": 0.120822,
+   "z": 0.9652,
+   "flag": false
+  },
+  {
+   "time": "10:02",
+   "mid": 223.64,
+   "spread": 0.1859,
+   "removals": 51,
+   "volume": 611,
+   "ret": -0.044695,
+   "z": -0.246,
+   "flag": false
+  },
+  {
+   "time": "10:03",
+   "mid": 223.635,
+   "spread": 0.184,
+   "removals": 99,
+   "volume": 4345,
+   "ret": -0.002236,
+   "z": 0.261,
+   "flag": false
+  },
+  {
+   "time": "10:04",
+   "mid": 223.475,
+   "spread": 0.1436,
+   "removals": 56,
+   "volume": 3219,
+   "ret": -0.071545,
+   "z": -0.2979,
+   "flag": false
+  },
+  {
+   "time": "10:05",
+   "mid": 223.355,
+   "spread": 0.1383,
+   "removals": 76,
+   "volume": 9707,
+   "ret": -0.053697,
+   "z": -0.1604,
+   "flag": false
+  },
+  {
+   "time": "10:06",
+   "mid": 223.455,
+   "spread": 0.1671,
+   "removals": 80,
+   "volume": 4053,
+   "ret": 0.044772,
+   "z": 0.6916,
+   "flag": false
+  },
+  {
+   "time": "10:07",
+   "mid": 223.08,
+   "spread": 0.1134,
+   "removals": 53,
+   "volume": 1627,
+   "ret": -0.167819,
+   "z": -1.0256,
+   "flag": false
+  },
+  {
+   "time": "10:08",
+   "mid": 223.08,
+   "spread": 0.2045,
+   "removals": 92,
+   "volume": 4469,
+   "ret": 0.0,
+   "z": 0.4459,
+   "flag": false
+  },
+  {
+   "time": "10:09",
+   "mid": 223.21,
+   "spread": 0.193,
+   "removals": 96,
+   "volume": 257,
+   "ret": 0.058275,
+   "z": 0.9262,
+   "flag": false
+  },
+  {
+   "time": "10:10",
+   "mid": 223.36,
+   "spread": 0.1994,
+   "removals": 57,
+   "volume": 645,
+   "ret": 0.067201,
+   "z": 0.8544,
+   "flag": false
+  },
+  {
+   "time": "10:11",
+   "mid": 223.535,
+   "spread": 0.1867,
+   "removals": 66,
+   "volume": 954,
+   "ret": 0.078349,
+   "z": 0.9993,
+   "flag": false
+  },
+  {
+   "time": "10:12",
+   "mid": 223.55,
+   "spread": 0.0882,
+   "removals": 31,
+   "volume": 1609,
+   "ret": 0.00671,
+   "z": 0.2058,
+   "flag": false
+  },
+  {
+   "time": "10:13",
+   "mid": 223.54,
+   "spread": 0.1167,
+   "removals": 18,
+   "volume": 1422,
+   "ret": -0.004473,
+   "z": -0.0062,
+   "flag": false
+  },
+  {
+   "time": "10:14",
+   "mid": 223.63,
+   "spread": 0.172,
+   "removals": 110,
+   "volume": 1340,
+   "ret": 0.040261,
+   "z": 0.5846,
+   "flag": false
+  },
+  {
+   "time": "10:15",
+   "mid": 223.65,
+   "spread": 0.1425,
+   "removals": 38,
+   "volume": 1034,
+   "ret": 0.008943,
+   "z": 0.0271,
+   "flag": false
+  },
+  {
+   "time": "10:16",
+   "mid": 223.88,
+   "spread": 0.1392,
+   "removals": 89,
+   "volume": 2374,
+   "ret": 0.102839,
+   "z": 1.2783,
+   "flag": false
+  },
+  {
+   "time": "10:17",
+   "mid": 223.915,
+   "spread": 0.1069,
+   "removals": 38,
+   "volume": 1059,
+   "ret": 0.015633,
+   "z": -0.0451,
+   "flag": false
+  },
+  {
+   "time": "10:18",
+   "mid": 223.815,
+   "spread": 0.1493,
+   "removals": 59,
+   "volume": 1226,
+   "ret": -0.04466,
+   "z": -2.1865,
+   "flag": false
+  },
+  {
+   "time": "10:19",
+   "mid": 223.76,
+   "spread": 0.1492,
+   "removals": 92,
+   "volume": 827,
+   "ret": -0.024574,
+   "z": -1.2925,
+   "flag": false
+  },
+  {
+   "time": "10:20",
+   "mid": 224.07,
+   "spread": 0.1498,
+   "removals": 46,
+   "volume": 2150,
+   "ret": 0.138541,
+   "z": 2.4302,
+   "flag": false
+  },
+  {
+   "time": "10:21",
+   "mid": 224.125,
+   "spread": 0.1595,
+   "removals": 58,
+   "volume": 1364,
+   "ret": 0.024546,
+   "z": -0.124,
+   "flag": false
+  },
+  {
+   "time": "10:22",
+   "mid": 223.92,
+   "spread": 0.139,
+   "removals": 56,
+   "volume": 2319,
+   "ret": -0.091467,
+   "z": -2.1119,
+   "flag": false
+  },
+  {
+   "time": "10:23",
+   "mid": 223.88,
+   "spread": 0.0709,
+   "removals": 70,
+   "volume": 4762,
+   "ret": -0.017864,
+   "z": -0.5128,
+   "flag": false
+  },
+  {
+   "time": "10:24",
+   "mid": 223.865,
+   "spread": 0.0933,
+   "removals": 110,
+   "volume": 2604,
+   "ret": -0.0067,
+   "z": -0.3236,
+   "flag": false
+  },
+  {
+   "time": "10:25",
+   "mid": 223.63,
+   "spread": 0.1664,
+   "removals": 43,
+   "volume": 1220,
+   "ret": -0.104974,
+   "z": -1.7129,
+   "flag": false
+  },
+  {
+   "time": "10:26",
+   "mid": 223.57,
+   "spread": 0.134,
+   "removals": 52,
+   "volume": 1632,
+   "ret": -0.02683,
+   "z": -0.3385,
+   "flag": false
+  },
+  {
+   "time": "10:27",
+   "mid": 223.78,
+   "spread": 0.1464,
+   "removals": 38,
+   "volume": 1300,
+   "ret": 0.09393,
+   "z": 1.5929,
+   "flag": false
+  },
+  {
+   "time": "10:28",
+   "mid": 223.775,
+   "spread": 0.0929,
+   "removals": 72,
+   "volume": 825,
+   "ret": -0.002234,
+   "z": 0.0499,
+   "flag": false
+  },
+  {
+   "time": "10:29",
+   "mid": 223.93,
+   "spread": 0.1182,
+   "removals": 98,
+   "volume": 3013,
+   "ret": 0.069266,
+   "z": 0.9561,
+   "flag": false
+  },
+  {
+   "time": "10:30",
+   "mid": 223.85,
+   "spread": 0.0783,
+   "removals": 132,
+   "volume": 7734,
+   "ret": -0.035725,
+   "z": -0.5632,
+   "flag": false
+  },
+  {
+   "time": "10:31",
+   "mid": 224.035,
+   "spread": 0.1509,
+   "removals": 54,
+   "volume": 4627,
+   "ret": 0.082645,
+   "z": 1.4822,
+   "flag": false
+  },
+  {
+   "time": "10:32",
+   "mid": 223.965,
+   "spread": 0.1618,
+   "removals": 29,
+   "volume": 1758,
+   "ret": -0.031245,
+   "z": -0.3987,
+   "flag": false
+  },
+  {
+   "time": "10:33",
+   "mid": 223.93,
+   "spread": 0.0817,
+   "removals": 20,
+   "volume": 891,
+   "ret": -0.015627,
+   "z": -0.284,
+   "flag": false
+  },
+  {
+   "time": "10:34",
+   "mid": 224.225,
+   "spread": 0.1459,
+   "removals": 43,
+   "volume": 1602,
+   "ret": 0.131738,
+   "z": 2.0858,
+   "flag": false
+  },
+  {
+   "time": "10:35",
+   "mid": 224.355,
+   "spread": 0.1538,
+   "removals": 50,
+   "volume": 1100,
+   "ret": 0.057977,
+   "z": 0.565,
+   "flag": false
+  },
+  {
+   "time": "10:36",
+   "mid": 224.21,
+   "spread": 0.136,
+   "removals": 55,
+   "volume": 2584,
+   "ret": -0.06463,
+   "z": -1.5809,
+   "flag": false
+  },
+  {
+   "time": "10:37",
+   "mid": 224.13,
+   "spread": 0.116,
+   "removals": 51,
+   "volume": 8521,
+   "ret": -0.035681,
+   "z": -0.9685,
+   "flag": false
+  },
+  {
+   "time": "10:38",
+   "mid": 224.165,
+   "spread": 0.15,
+   "removals": 39,
+   "volume": 980,
+   "ret": 0.015616,
+   "z": -0.0005,
+   "flag": false
+  },
+  {
+   "time": "10:39",
+   "mid": 224.095,
+   "spread": 0.1295,
+   "removals": 33,
+   "volume": 1021,
+   "ret": -0.031227,
+   "z": -0.7539,
+   "flag": false
+  },
+  {
+   "time": "10:40",
+   "mid": 224.085,
+   "spread": 0.0983,
+   "removals": 111,
+   "volume": 2476,
+   "ret": -0.004462,
+   "z": -0.1869,
+   "flag": false
+  },
+  {
+   "time": "10:41",
+   "mid": 224.255,
+   "spread": 0.1109,
+   "removals": 55,
+   "volume": 3239,
+   "ret": 0.075864,
+   "z": 1.0578,
+   "flag": false
+  },
+  {
+   "time": "10:42",
+   "mid": 224.32,
+   "spread": 0.1298,
+   "removals": 37,
+   "volume": 575,
+   "ret": 0.028985,
+   "z": 0.3143,
+   "flag": false
+  },
+  {
+   "time": "10:43",
+   "mid": 224.225,
+   "spread": 0.0874,
+   "removals": 27,
+   "volume": 3027,
+   "ret": -0.04235,
+   "z": -0.9803,
+   "flag": false
+  },
+  {
+   "time": "10:44",
+   "mid": 224.255,
+   "spread": 0.1156,
+   "removals": 35,
+   "volume": 2428,
+   "ret": 0.013379,
+   "z": 0.0032,
+   "flag": false
+  },
+  {
+   "time": "10:45",
+   "mid": 224.4,
+   "spread": 0.149,
+   "removals": 32,
+   "volume": 1085,
+   "ret": 0.064659,
+   "z": 1.3927,
+   "flag": false
+  },
+  {
+   "time": "10:46",
+   "mid": 224.375,
+   "spread": 0.0998,
+   "removals": 91,
+   "volume": 3498,
+   "ret": -0.011141,
+   "z": -0.2834,
+   "flag": false
+  },
+  {
+   "time": "10:47",
+   "mid": 224.335,
+   "spread": 0.1261,
+   "removals": 18,
+   "volume": 903,
+   "ret": -0.017827,
+   "z": -0.6203,
+   "flag": false
+  },
+  {
+   "time": "10:48",
+   "mid": 224.335,
+   "spread": 0.0511,
+   "removals": 2,
+   "volume": 226,
+   "ret": 0.0,
+   "z": -0.2354,
+   "flag": false
+  },
+  {
+   "time": "10:49",
+   "mid": 224.235,
+   "spread": 0.131,
+   "removals": 56,
+   "volume": 1041,
+   "ret": -0.044576,
+   "z": -1.3414,
+   "flag": false
+  },
+  {
+   "time": "10:50",
+   "mid": 224.33,
+   "spread": 0.1284,
+   "removals": 44,
+   "volume": 704,
+   "ret": 0.042366,
+   "z": 0.8903,
+   "flag": false
+  },
+  {
+   "time": "10:51",
+   "mid": 224.89,
+   "spread": 0.0823,
+   "removals": 41,
+   "volume": 8934,
+   "ret": 0.249632,
+   "z": 5.7011,
+   "flag": true
+  },
+  {
+   "time": "10:52",
+   "mid": 225.68,
+   "spread": 0.1099,
+   "removals": 86,
+   "volume": 22603,
+   "ret": 0.351283,
+   "z": 3.7853,
+   "flag": true
+  },
+  {
+   "time": "10:53",
+   "mid": 225.935,
+   "spread": 0.1029,
+   "removals": 53,
+   "volume": 11511,
+   "ret": 0.112992,
+   "z": 0.3941,
+   "flag": false
+  },
+  {
+   "time": "10:54",
+   "mid": 225.76,
+   "spread": 0.1065,
+   "removals": 37,
+   "volume": 3082,
+   "ret": -0.077456,
+   "z": -1.1925,
+   "flag": false
+  },
+  {
+   "time": "10:55",
+   "mid": 225.5,
+   "spread": 0.093,
+   "removals": 30,
+   "volume": 1669,
+   "ret": -0.115167,
+   "z": -1.3332,
+   "flag": false
+  },
+  {
+   "time": "10:56",
+   "mid": 225.19,
+   "spread": 0.0874,
+   "removals": 20,
+   "volume": 2070,
+   "ret": -0.137472,
+   "z": -1.2574,
+   "flag": false
+  },
+  {
+   "time": "10:57",
+   "mid": 225.19,
+   "spread": 0.1131,
+   "removals": 37,
+   "volume": 1597,
+   "ret": 0.0,
+   "z": -0.2288,
+   "flag": false
+  },
+  {
+   "time": "10:58",
+   "mid": 225.105,
+   "spread": 0.1217,
+   "removals": 50,
+   "volume": 1128,
+   "ret": -0.037746,
+   "z": -0.4792,
+   "flag": false
+  },
+  {
+   "time": "10:59",
+   "mid": 225.155,
+   "spread": 0.1475,
+   "removals": 29,
+   "volume": 738,
+   "ret": 0.022212,
+   "z": -0.0761,
+   "flag": false
+  },
+  {
+   "time": "11:00",
+   "mid": 225.03,
+   "spread": 0.1109,
+   "removals": 34,
+   "volume": 3854,
+   "ret": -0.055517,
+   "z": -0.6129,
+   "flag": false
+  },
+  {
+   "time": "11:01",
+   "mid": 225.13,
+   "spread": 0.145,
+   "removals": 54,
+   "volume": 562,
+   "ret": 0.044439,
+   "z": 0.082,
+   "flag": false
+  },
+  {
+   "time": "11:02",
+   "mid": 224.695,
+   "spread": 0.1252,
+   "removals": 26,
+   "volume": 1314,
+   "ret": -0.193222,
+   "z": -1.4418,
+   "flag": false
+  },
+  {
+   "time": "11:03",
+   "mid": 224.63,
+   "spread": 0.1298,
+   "removals": 51,
+   "volume": 2893,
+   "ret": -0.028928,
+   "z": 0.1605,
+   "flag": false
+  },
+  {
+   "time": "11:04",
+   "mid": 224.44,
+   "spread": 0.1518,
+   "removals": 46,
+   "volume": 638,
+   "ret": -0.084584,
+   "z": -0.3589,
+   "flag": false
+  },
+  {
+   "time": "11:05",
+   "mid": 224.72,
+   "spread": 0.1306,
+   "removals": 37,
+   "volume": 1612,
+   "ret": 0.124755,
+   "z": 2.4569,
+   "flag": false
+  },
+  {
+   "time": "11:06",
+   "mid": 224.62,
+   "spread": 0.1414,
+   "removals": 55,
+   "volume": 1156,
+   "ret": -0.0445,
+   "z": -0.1085,
+   "flag": false
+  },
+  {
+   "time": "11:07",
+   "mid": 224.7,
+   "spread": 0.1314,
+   "removals": 40,
+   "volume": 3507,
+   "ret": 0.035616,
+   "z": 0.7257,
+   "flag": false
+  },
+  {
+   "time": "11:08",
+   "mid": 224.775,
+   "spread": 0.1239,
+   "removals": 32,
+   "volume": 1904,
+   "ret": 0.033378,
+   "z": 0.6419,
+   "flag": false
+  },
+  {
+   "time": "11:09",
+   "mid": 224.595,
+   "spread": 0.1292,
+   "removals": 47,
+   "volume": 1106,
+   "ret": -0.08008,
+   "z": -0.7493,
+   "flag": false
+  },
+  {
+   "time": "11:10",
+   "mid": 224.68,
+   "spread": 0.1209,
+   "removals": 39,
+   "volume": 2959,
+   "ret": 0.037846,
+   "z": 0.7083,
+   "flag": false
+  },
+  {
+   "time": "11:11",
+   "mid": 224.59,
+   "spread": 0.1159,
+   "removals": 22,
+   "volume": 700,
+   "ret": -0.040057,
+   "z": -0.273,
+   "flag": false
+  },
+  {
+   "time": "11:12",
+   "mid": 224.64,
+   "spread": 0.1294,
+   "removals": 26,
+   "volume": 1335,
+   "ret": 0.022263,
+   "z": 0.5283,
+   "flag": false
+  },
+  {
+   "time": "11:13",
+   "mid": 224.335,
+   "spread": 0.1325,
+   "removals": 45,
+   "volume": 3687,
+   "ret": -0.135773,
+   "z": -2.0574,
+   "flag": false
+  },
+  {
+   "time": "11:14",
+   "mid": 224.275,
+   "spread": 0.1446,
+   "removals": 28,
+   "volume": 1500,
+   "ret": -0.026746,
+   "z": -0.1764,
+   "flag": false
+  },
+  {
+   "time": "11:15",
+   "mid": 224.355,
+   "spread": 0.1024,
+   "removals": 40,
+   "volume": 1654,
+   "ret": 0.03567,
+   "z": 0.5859,
+   "flag": false
+  },
+  {
+   "time": "11:16",
+   "mid": 224.61,
+   "spread": 0.1704,
+   "removals": 61,
+   "volume": 4114,
+   "ret": 0.113659,
+   "z": 2.1753,
+   "flag": false
+  },
+  {
+   "time": "11:17",
+   "mid": 224.495,
+   "spread": 0.0779,
+   "removals": 22,
+   "volume": 1541,
+   "ret": -0.0512,
+   "z": -0.7128,
+   "flag": false
+  },
+  {
+   "time": "11:18",
+   "mid": 224.595,
+   "spread": 0.0974,
+   "removals": 25,
+   "volume": 1891,
+   "ret": 0.044544,
+   "z": 0.7488,
+   "flag": false
+  },
+  {
+   "time": "11:19",
+   "mid": 224.58,
+   "spread": 0.1217,
+   "removals": 33,
+   "volume": 100,
+   "ret": -0.006679,
+   "z": 0.0181,
+   "flag": false
+  },
+  {
+   "time": "11:20",
+   "mid": 224.735,
+   "spread": 0.1227,
+   "removals": 42,
+   "volume": 3599,
+   "ret": 0.069018,
+   "z": 1.0257,
+   "flag": false
+  },
+  {
+   "time": "11:21",
+   "mid": 224.73,
+   "spread": 0.1328,
+   "removals": 57,
+   "volume": 1748,
+   "ret": -0.002225,
+   "z": -0.0665,
+   "flag": false
+  },
+  {
+   "time": "11:22",
+   "mid": 224.695,
+   "spread": 0.1765,
+   "removals": 69,
+   "volume": 745,
+   "ret": -0.015574,
+   "z": -0.3163,
+   "flag": false
+  },
+  {
+   "time": "11:23",
+   "mid": 224.565,
+   "spread": 0.1447,
+   "removals": 21,
+   "volume": 1137,
+   "ret": -0.057856,
+   "z": -0.8734,
+   "flag": false
+  },
+  {
+   "time": "11:24",
+   "mid": 224.47,
+   "spread": 0.1703,
+   "removals": 29,
+   "volume": 1220,
+   "ret": -0.042304,
+   "z": -0.9622,
+   "flag": false
+  },
+  {
+   "time": "11:25",
+   "mid": 224.23,
+   "spread": 0.1515,
+   "removals": 48,
+   "volume": 4405,
+   "ret": -0.106919,
+   "z": -2.0645,
+   "flag": false
+  },
+  {
+   "time": "11:26",
+   "mid": 223.84,
+   "spread": 0.1585,
+   "removals": 26,
+   "volume": 9773,
+   "ret": -0.173929,
+   "z": -2.5631,
+   "flag": false
+  },
+  {
+   "time": "11:27",
+   "mid": 223.65,
+   "spread": 0.1333,
+   "removals": 25,
+   "volume": 2148,
+   "ret": -0.084882,
+   "z": -0.7175,
+   "flag": false
+  },
+  {
+   "time": "11:28",
+   "mid": 224.115,
+   "spread": 0.1232,
+   "removals": 53,
+   "volume": 3874,
+   "ret": 0.207914,
+   "z": 3.4034,
+   "flag": true
+  },
+  {
+   "time": "11:29",
+   "mid": 223.875,
+   "spread": 0.19,
+   "removals": 37,
+   "volume": 1637,
+   "ret": -0.107088,
+   "z": -0.8227,
+   "flag": false
+  },
+  {
+   "time": "11:30",
+   "mid": 223.76,
+   "spread": 0.1465,
+   "removals": 90,
+   "volume": 2558,
+   "ret": -0.051368,
+   "z": -0.186,
+   "flag": false
+  },
+  {
+   "time": "11:31",
+   "mid": 223.75,
+   "spread": 0.193,
+   "removals": 19,
+   "volume": 200,
+   "ret": -0.004469,
+   "z": 0.3837,
+   "flag": false
+  },
+  {
+   "time": "11:32",
+   "mid": 223.96,
+   "spread": 0.1363,
+   "removals": 28,
+   "volume": 411,
+   "ret": 0.093855,
+   "z": 1.3558,
+   "flag": false
+  },
+  {
+   "time": "11:33",
+   "mid": 223.935,
+   "spread": 0.1186,
+   "removals": 10,
+   "volume": 1005,
+   "ret": -0.011163,
+   "z": 0.1953,
+   "flag": false
+  },
+  {
+   "time": "11:34",
+   "mid": 223.94,
+   "spread": 0.0848,
+   "removals": 8,
+   "volume": 395,
+   "ret": 0.002233,
+   "z": 0.2749,
+   "flag": false
+  },
+  {
+   "time": "11:35",
+   "mid": 223.71,
+   "spread": 0.111,
+   "removals": 37,
+   "volume": 2467,
+   "ret": -0.102706,
+   "z": -0.7169,
+   "flag": false
+  },
+  {
+   "time": "11:36",
+   "mid": 223.59,
+   "spread": 0.127,
+   "removals": 76,
+   "volume": 1076,
+   "ret": -0.053641,
+   "z": -0.2771,
+   "flag": false
+  },
+  {
+   "time": "11:37",
+   "mid": 223.475,
+   "spread": 0.1442,
+   "removals": 16,
+   "volume": 2653,
+   "ret": -0.051433,
+   "z": -0.413,
+   "flag": false
+  },
+  {
+   "time": "11:38",
+   "mid": 223.435,
+   "spread": 0.1486,
+   "removals": 9,
+   "volume": 20,
+   "ret": -0.017899,
+   "z": -0.1061,
+   "flag": false
+  },
+  {
+   "time": "11:39",
+   "mid": 223.57,
+   "spread": 0.1713,
+   "removals": 17,
+   "volume": 1038,
+   "ret": 0.06042,
+   "z": 1.5664,
+   "flag": false
+  },
+  {
+   "time": "11:40",
+   "mid": 223.4,
+   "spread": 0.1552,
+   "removals": 60,
+   "volume": 2904,
+   "ret": -0.076039,
+   "z": -1.0851,
+   "flag": false
+  },
+  {
+   "time": "11:41",
+   "mid": 223.505,
+   "spread": 0.1673,
+   "removals": 33,
+   "volume": 423,
+   "ret": 0.047001,
+   "z": 1.0548,
+   "flag": false
+  },
+  {
+   "time": "11:42",
+   "mid": 223.57,
+   "spread": 0.1712,
+   "removals": 42,
+   "volume": 875,
+   "ret": 0.029082,
+   "z": 0.6347,
+   "flag": false
+  },
+  {
+   "time": "11:43",
+   "mid": 223.41,
+   "spread": 0.1956,
+   "removals": 24,
+   "volume": 553,
+   "ret": -0.071566,
+   "z": -1.008,
+   "flag": false
+  },
+  {
+   "time": "11:44",
+   "mid": 223.465,
+   "spread": 0.1558,
+   "removals": 35,
+   "volume": 1717,
+   "ret": 0.024618,
+   "z": 0.8542,
+   "flag": false
+  },
+  {
+   "time": "11:45",
+   "mid": 223.43,
+   "spread": 0.1693,
+   "removals": 46,
+   "volume": 1050,
+   "ret": -0.015662,
+   "z": 0.096,
+   "flag": false
+  },
+  {
+   "time": "11:46",
+   "mid": 223.325,
+   "spread": 0.1603,
+   "removals": 33,
+   "volume": 104,
+   "ret": -0.046995,
+   "z": -0.686,
+   "flag": false
+  },
+  {
+   "time": "11:47",
+   "mid": 223.465,
+   "spread": 0.1595,
+   "removals": 79,
+   "volume": 989,
+   "ret": 0.062689,
+   "z": 1.4997,
+   "flag": false
+  },
+  {
+   "time": "11:48",
+   "mid": 223.415,
+   "spread": 0.1457,
+   "removals": 48,
+   "volume": 700,
+   "ret": -0.022375,
+   "z": -0.417,
+   "flag": false
+  },
+  {
+   "time": "11:49",
+   "mid": 223.505,
+   "spread": 0.1673,
+   "removals": 30,
+   "volume": 393,
+   "ret": 0.040284,
+   "z": 0.7796,
+   "flag": false
+  },
+  {
+   "time": "11:50",
+   "mid": 223.5,
+   "spread": 0.1389,
+   "removals": 42,
+   "volume": 416,
+   "ret": -0.002237,
+   "z": 0.013,
+   "flag": false
+  },
+  {
+   "time": "11:51",
+   "mid": 223.6,
+   "spread": 0.1173,
+   "removals": 19,
+   "volume": 870,
+   "ret": 0.044743,
+   "z": 0.9238,
+   "flag": false
+  },
+  {
+   "time": "11:52",
+   "mid": 223.59,
+   "spread": 0.1303,
+   "removals": 50,
+   "volume": 905,
+   "ret": -0.004472,
+   "z": -0.2014,
+   "flag": false
+  },
+  {
+   "time": "11:53",
+   "mid": 223.845,
+   "spread": 0.1697,
+   "removals": 48,
+   "volume": 1125,
+   "ret": 0.114048,
+   "z": 2.6625,
+   "flag": false
+  },
+  {
+   "time": "11:54",
+   "mid": 223.91,
+   "spread": 0.1491,
+   "removals": 50,
+   "volume": 730,
+   "ret": 0.029038,
+   "z": 0.2013,
+   "flag": false
+  },
+  {
+   "time": "11:55",
+   "mid": 223.76,
+   "spread": 0.1283,
+   "removals": 56,
+   "volume": 1171,
+   "ret": -0.066991,
+   "z": -1.8242,
+   "flag": false
+  },
+  {
+   "time": "11:56",
+   "mid": 223.87,
+   "spread": 0.1557,
+   "removals": 61,
+   "volume": 1017,
+   "ret": 0.04916,
+   "z": 0.6344,
+   "flag": false
+  },
+  {
+   "time": "11:57",
+   "mid": 223.88,
+   "spread": 0.1149,
+   "removals": 16,
+   "volume": 646,
+   "ret": 0.004467,
+   "z": -0.3951,
+   "flag": false
+  },
+  {
+   "time": "11:58",
+   "mid": 223.945,
+   "spread": 0.1437,
+   "removals": 38,
+   "volume": 600,
+   "ret": 0.029033,
+   "z": 0.2143,
+   "flag": false
+  },
+  {
+   "time": "11:59",
+   "mid": 223.82,
+   "spread": 0.0953,
+   "removals": 17,
+   "volume": 1041,
+   "ret": -0.055817,
+   "z": -1.7021,
+   "flag": false
+  },
+  {
+   "time": "12:00",
+   "mid": 223.89,
+   "spread": 0.0968,
+   "removals": 18,
+   "volume": 1108,
+   "ret": 0.031275,
+   "z": 0.3274,
+   "flag": false
+  },
+  {
+   "time": "12:01",
+   "mid": 223.83,
+   "spread": 0.1384,
+   "removals": 31,
+   "volume": 677,
+   "ret": -0.026799,
+   "z": -0.8448,
+   "flag": false
+  },
+  {
+   "time": "12:02",
+   "mid": 223.795,
+   "spread": 0.1434,
+   "removals": 16,
+   "volume": 501,
+   "ret": -0.015637,
+   "z": -0.4882,
+   "flag": false
+  },
+  {
+   "time": "12:03",
+   "mid": 223.58,
+   "spread": 0.1567,
+   "removals": 49,
+   "volume": 1354,
+   "ret": -0.09607,
+   "z": -1.9645,
+   "flag": false
+  },
+  {
+   "time": "12:04",
+   "mid": 223.64,
+   "spread": 0.1539,
+   "removals": 83,
+   "volume": 382,
+   "ret": 0.026836,
+   "z": 0.7913,
+   "flag": false
+  },
+  {
+   "time": "12:05",
+   "mid": 223.425,
+   "spread": 0.1555,
+   "removals": 56,
+   "volume": 1714,
+   "ret": -0.096137,
+   "z": -1.7275,
+   "flag": false
+  },
+  {
+   "time": "12:06",
+   "mid": 223.43,
+   "spread": 0.1641,
+   "removals": 63,
+   "volume": 768,
+   "ret": 0.002238,
+   "z": 0.3246,
+   "flag": false
+  },
+  {
+   "time": "12:07",
+   "mid": 223.5,
+   "spread": 0.1671,
+   "removals": 45,
+   "volume": 227,
+   "ret": 0.03133,
+   "z": 1.0494,
+   "flag": false
+  },
+  {
+   "time": "12:08",
+   "mid": 223.575,
+   "spread": 0.1761,
+   "removals": 46,
+   "volume": 0,
+   "ret": 0.033557,
+   "z": 0.9954,
+   "flag": false
+  },
+  {
+   "time": "12:09",
+   "mid": 223.67,
+   "spread": 0.1553,
+   "removals": 55,
+   "volume": 850,
+   "ret": 0.042491,
+   "z": 1.1517,
+   "flag": false
+  },
+  {
+   "time": "12:10",
+   "mid": 223.79,
+   "spread": 0.1383,
+   "removals": 28,
+   "volume": 648,
+   "ret": 0.05365,
+   "z": 1.1541,
+   "flag": false
+  },
+  {
+   "time": "12:11",
+   "mid": 223.835,
+   "spread": 0.1368,
+   "removals": 84,
+   "volume": 42,
+   "ret": 0.020108,
+   "z": 0.4505,
+   "flag": false
+  },
+  {
+   "time": "12:12",
+   "mid": 223.785,
+   "spread": 0.1009,
+   "removals": 24,
+   "volume": 2,
+   "ret": -0.022338,
+   "z": -0.415,
+   "flag": false
+  },
+  {
+   "time": "12:13",
+   "mid": 223.75,
+   "spread": 0.1415,
+   "removals": 28,
+   "volume": 51,
+   "ret": -0.01564,
+   "z": -0.2782,
+   "flag": false
+  },
+  {
+   "time": "12:14",
+   "mid": 223.625,
+   "spread": 0.1363,
+   "removals": 59,
+   "volume": 1902,
+   "ret": -0.055866,
+   "z": -1.4466,
+   "flag": false
+  },
+  {
+   "time": "12:15",
+   "mid": 223.435,
+   "spread": 0.1597,
+   "removals": 56,
+   "volume": 310,
+   "ret": -0.084964,
+   "z": -1.7749,
+   "flag": false
+  },
+  {
+   "time": "12:16",
+   "mid": 223.38,
+   "spread": 0.1532,
+   "removals": 64,
+   "volume": 390,
+   "ret": -0.024616,
+   "z": -0.5563,
+   "flag": false
+  },
+  {
+   "time": "12:17",
+   "mid": 223.605,
+   "spread": 0.1545,
+   "removals": 31,
+   "volume": 120,
+   "ret": 0.100725,
+   "z": 2.2505,
+   "flag": false
+  },
+  {
+   "time": "12:18",
+   "mid": 223.5,
+   "spread": 0.1579,
+   "removals": 70,
+   "volume": 100,
+   "ret": -0.046958,
+   "z": -0.9292,
+   "flag": false
+  },
+  {
+   "time": "12:19",
+   "mid": 223.705,
+   "spread": 0.1208,
+   "removals": 20,
+   "volume": 770,
+   "ret": 0.091723,
+   "z": 1.6742,
+   "flag": false
+  },
+  {
+   "time": "12:20",
+   "mid": 223.675,
+   "spread": 0.1268,
+   "removals": 45,
+   "volume": 302,
+   "ret": -0.013411,
+   "z": -0.238,
+   "flag": false
+  },
+  {
+   "time": "12:21",
+   "mid": 223.455,
+   "spread": 0.1456,
+   "removals": 67,
+   "volume": 467,
+   "ret": -0.098357,
+   "z": -1.545,
+   "flag": false
+  },
+  {
+   "time": "12:22",
+   "mid": 223.44,
+   "spread": 0.1197,
+   "removals": 60,
+   "volume": 4391,
+   "ret": -0.006713,
+   "z": 0.155,
+   "flag": false
+  },
+  {
+   "time": "12:23",
+   "mid": 223.335,
+   "spread": 0.1266,
+   "removals": 38,
+   "volume": 854,
+   "ret": -0.046992,
+   "z": -0.4769,
+   "flag": false
+  },
+  {
+   "time": "12:24",
+   "mid": 222.785,
+   "spread": 0.1399,
+   "removals": 61,
+   "volume": 5511,
+   "ret": -0.246267,
+   "z": -3.3998,
+   "flag": true
+  },
+  {
+   "time": "12:25",
+   "mid": 222.33,
+   "spread": 0.1875,
+   "removals": 86,
+   "volume": 7498,
+   "ret": -0.204233,
+   "z": -1.6929,
+   "flag": false
+  },
+  {
+   "time": "12:26",
+   "mid": 222.195,
+   "spread": 0.114,
+   "removals": 62,
+   "volume": 4385,
+   "ret": -0.060721,
+   "z": -0.1008,
+   "flag": false
+  },
+  {
+   "time": "12:27",
+   "mid": 222.2,
+   "spread": 0.1226,
+   "removals": 40,
+   "volume": 1149,
+   "ret": 0.00225,
+   "z": 0.4993,
+   "flag": false
+  },
+  {
+   "time": "12:28",
+   "mid": 222.08,
+   "spread": 0.1372,
+   "removals": 24,
+   "volume": 400,
+   "ret": -0.054005,
+   "z": 0.0901,
+   "flag": false
+  },
+  {
+   "time": "12:29",
+   "mid": 222.01,
+   "spread": 0.1566,
+   "removals": 87,
+   "volume": 2541,
+   "ret": -0.03152,
+   "z": 0.3234,
+   "flag": false
+  },
+  {
+   "time": "12:30",
+   "mid": 222.115,
+   "spread": 0.1784,
+   "removals": 26,
+   "volume": 2828,
+   "ret": 0.047295,
+   "z": 1.4585,
+   "flag": false
+  },
+  {
+   "time": "12:31",
+   "mid": 222.535,
+   "spread": 0.1661,
+   "removals": 64,
+   "volume": 6954,
+   "ret": 0.189091,
+   "z": 2.8331,
+   "flag": false
+  },
+  {
+   "time": "12:32",
+   "mid": 222.46,
+   "spread": 0.1177,
+   "removals": 20,
+   "volume": 2751,
+   "ret": -0.033703,
+   "z": 0.0615,
+   "flag": false
+  },
+  {
+   "time": "12:33",
+   "mid": 222.4,
+   "spread": 0.1327,
+   "removals": 12,
+   "volume": 242,
+   "ret": -0.026971,
+   "z": 0.1396,
+   "flag": false
+  },
+  {
+   "time": "12:34",
+   "mid": 222.58,
+   "spread": 0.142,
+   "removals": 37,
+   "volume": 1472,
+   "ret": 0.080935,
+   "z": 1.013,
+   "flag": false
+  },
+  {
+   "time": "12:35",
+   "mid": 222.57,
+   "spread": 0.167,
+   "removals": 73,
+   "volume": 404,
+   "ret": -0.004493,
+   "z": 0.0454,
+   "flag": false
+  },
+  {
+   "time": "12:36",
+   "mid": 222.55,
+   "spread": 0.1234,
+   "removals": 45,
+   "volume": 1307,
+   "ret": -0.008986,
+   "z": -0.2584,
+   "flag": false
+  },
+  {
+   "time": "12:37",
+   "mid": 222.555,
+   "spread": 0.1536,
+   "removals": 59,
+   "volume": 212,
+   "ret": 0.002247,
+   "z": -0.1884,
+   "flag": false
+  },
+  {
+   "time": "12:38",
+   "mid": 222.43,
+   "spread": 0.096,
+   "removals": 33,
+   "volume": 901,
+   "ret": -0.056166,
+   "z": -0.9894,
+   "flag": false
+  },
+  {
+   "time": "12:39",
+   "mid": 222.465,
+   "spread": 0.1287,
+   "removals": 91,
+   "volume": 992,
+   "ret": 0.015735,
+   "z": -0.0005,
+   "flag": false
+  },
+  {
+   "time": "12:40",
+   "mid": 222.45,
+   "spread": 0.1369,
+   "removals": 228,
+   "volume": 18,
+   "ret": -0.006743,
+   "z": -0.3822,
+   "flag": false
+  },
+  {
+   "time": "12:41",
+   "mid": 222.375,
+   "spread": 0.1487,
+   "removals": 70,
+   "volume": 114,
+   "ret": -0.033715,
+   "z": -0.6869,
+   "flag": false
+  },
+  {
+   "time": "12:42",
+   "mid": 222.57,
+   "spread": 0.1461,
+   "removals": 41,
+   "volume": 594,
+   "ret": 0.08769,
+   "z": 2.5369,
+   "flag": false
+  },
+  {
+   "time": "12:43",
+   "mid": 222.465,
+   "spread": 0.1289,
+   "removals": 120,
+   "volume": 1470,
+   "ret": -0.047176,
+   "z": -1.1224,
+   "flag": false
+  },
+  {
+   "time": "12:44",
+   "mid": 222.355,
+   "spread": 0.1323,
+   "removals": 47,
+   "volume": 887,
+   "ret": -0.049446,
+   "z": -1.0825,
+   "flag": false
+  },
+  {
+   "time": "12:45",
+   "mid": 222.465,
+   "spread": 0.1193,
+   "removals": 48,
+   "volume": 796,
+   "ret": 0.04947,
+   "z": 1.4117,
+   "flag": false
+  },
+  {
+   "time": "12:46",
+   "mid": 222.615,
+   "spread": 0.1439,
+   "removals": 93,
+   "volume": 521,
+   "ret": 0.067426,
+   "z": 1.5595,
+   "flag": false
+  },
+  {
+   "time": "12:47",
+   "mid": 222.57,
+   "spread": 0.1437,
+   "removals": 41,
+   "volume": 800,
+   "ret": -0.020214,
+   "z": -0.4496,
+   "flag": false
+  },
+  {
+   "time": "12:48",
+   "mid": 222.255,
+   "spread": 0.1549,
+   "removals": 37,
+   "volume": 3219,
+   "ret": -0.141529,
+   "z": -2.7346,
+   "flag": false
+  },
+  {
+   "time": "12:49",
+   "mid": 222.335,
+   "spread": 0.1478,
+   "removals": 24,
+   "volume": 102,
+   "ret": 0.035995,
+   "z": 0.6527,
+   "flag": false
+  },
+  {
+   "time": "12:50",
+   "mid": 222.3,
+   "spread": 0.1088,
+   "removals": 31,
+   "volume": 744,
+   "ret": -0.015742,
+   "z": -0.1453,
+   "flag": false
+  },
+  {
+   "time": "12:51",
+   "mid": 222.455,
+   "spread": 0.1716,
+   "removals": 27,
+   "volume": 430,
+   "ret": 0.069726,
+   "z": 1.1188,
+   "flag": false
+  },
+  {
+   "time": "12:52",
+   "mid": 222.51,
+   "spread": 0.1827,
+   "removals": 16,
+   "volume": 487,
+   "ret": 0.024724,
+   "z": 0.295,
+   "flag": false
+  },
+  {
+   "time": "12:53",
+   "mid": 222.72,
+   "spread": 0.1556,
+   "removals": 78,
+   "volume": 710,
+   "ret": 0.094378,
+   "z": 1.4735,
+   "flag": false
+  },
+  {
+   "time": "12:54",
+   "mid": 222.58,
+   "spread": 0.1478,
+   "removals": 149,
+   "volume": 100,
+   "ret": -0.062859,
+   "z": -1.0574,
+   "flag": false
+  },
+  {
+   "time": "12:55",
+   "mid": 222.6,
+   "spread": 0.1194,
+   "removals": 50,
+   "volume": 204,
+   "ret": 0.008986,
+   "z": -0.0161,
+   "flag": false
+  },
+  {
+   "time": "12:56",
+   "mid": 222.58,
+   "spread": 0.0774,
+   "removals": 20,
+   "volume": 1019,
+   "ret": -0.008985,
+   "z": -0.2142,
+   "flag": false
+  },
+  {
+   "time": "12:57",
+   "mid": 222.59,
+   "spread": 0.0738,
+   "removals": 8,
+   "volume": 502,
+   "ret": 0.004493,
+   "z": 0.0902,
+   "flag": false
+  },
+  {
+   "time": "12:58",
+   "mid": 222.63,
+   "spread": 0.0653,
+   "removals": 19,
+   "volume": 2382,
+   "ret": 0.01797,
+   "z": 0.2555,
+   "flag": false
+  },
+  {
+   "time": "12:59",
+   "mid": 222.655,
+   "spread": 0.0761,
+   "removals": 14,
+   "volume": 966,
+   "ret": 0.011229,
+   "z": -0.1278,
+   "flag": false
+  },
+  {
+   "time": "13:00",
+   "mid": 222.6,
+   "spread": 0.1154,
+   "removals": 87,
+   "volume": 218,
+   "ret": -0.024702,
+   "z": -0.8959,
+   "flag": false
+  },
+  {
+   "time": "13:01",
+   "mid": 222.55,
+   "spread": 0.0676,
+   "removals": 11,
+   "volume": 969,
+   "ret": -0.022462,
+   "z": -0.8097,
+   "flag": false
+  },
+  {
+   "time": "13:02",
+   "mid": 222.67,
+   "spread": 0.128,
+   "removals": 83,
+   "volume": 51,
+   "ret": 0.05392,
+   "z": 1.2147,
+   "flag": false
+  },
+  {
+   "time": "13:03",
+   "mid": 222.65,
+   "spread": 0.1235,
+   "removals": 52,
+   "volume": 550,
+   "ret": -0.008982,
+   "z": -0.3723,
+   "flag": false
+  },
+  {
+   "time": "13:04",
+   "mid": 222.68,
+   "spread": 0.1062,
+   "removals": 69,
+   "volume": 1128,
+   "ret": 0.013474,
+   "z": 0.5379,
+   "flag": false
+  },
+  {
+   "time": "13:05",
+   "mid": 222.775,
+   "spread": 0.1425,
+   "removals": 54,
+   "volume": 147,
+   "ret": 0.042662,
+   "z": 1.6679,
+   "flag": false
+  },
+  {
+   "time": "13:06",
+   "mid": 222.72,
+   "spread": 0.0998,
+   "removals": 25,
+   "volume": 3127,
+   "ret": -0.024689,
+   "z": -1.2569,
+   "flag": false
+  },
+  {
+   "time": "13:07",
+   "mid": 222.71,
+   "spread": 0.0838,
+   "removals": 11,
+   "volume": 300,
+   "ret": -0.00449,
+   "z": -0.3926,
+   "flag": false
+  },
+  {
+   "time": "13:08",
+   "mid": 222.765,
+   "spread": 0.1104,
+   "removals": 20,
+   "volume": 352,
+   "ret": 0.024696,
+   "z": 0.6975,
+   "flag": false
+  },
+  {
+   "time": "13:09",
+   "mid": 222.78,
+   "spread": 0.1087,
+   "removals": 7,
+   "volume": 705,
+   "ret": 0.006734,
+   "z": 0.0238,
+   "flag": false
+  },
+  {
+   "time": "13:10",
+   "mid": 222.74,
+   "spread": 0.0879,
+   "removals": 17,
+   "volume": 854,
+   "ret": -0.017955,
+   "z": -0.8408,
+   "flag": false
+  },
+  {
+   "time": "13:11",
+   "mid": 222.7,
+   "spread": 0.076,
+   "removals": 22,
+   "volume": 3715,
+   "ret": -0.017958,
+   "z": -0.8884,
+   "flag": false
+  },
+  {
+   "time": "13:12",
+   "mid": 222.615,
+   "spread": 0.068,
+   "removals": 23,
+   "volume": 1249,
+   "ret": -0.038168,
+   "z": -1.6756,
+   "flag": false
+  },
+  {
+   "time": "13:13",
+   "mid": 222.58,
+   "spread": 0.1097,
+   "removals": 20,
+   "volume": 498,
+   "ret": -0.015722,
+   "z": -0.5407,
+   "flag": false
+  },
+  {
+   "time": "13:14",
+   "mid": 222.56,
+   "spread": 0.1113,
+   "removals": 24,
+   "volume": 2312,
+   "ret": -0.008986,
+   "z": -0.2356,
+   "flag": false
+  },
+  {
+   "time": "13:15",
+   "mid": 222.74,
+   "spread": 0.1143,
+   "removals": 33,
+   "volume": 802,
+   "ret": 0.080877,
+   "z": 3.5736,
+   "flag": true
+  },
+  {
+   "time": "13:16",
+   "mid": 222.705,
+   "spread": 0.1333,
+   "removals": 30,
+   "volume": 451,
+   "ret": -0.015713,
+   "z": -0.4196,
+   "flag": false
+  },
+  {
+   "time": "13:17",
+   "mid": 222.905,
+   "spread": 0.1293,
+   "removals": 18,
+   "volume": 2582,
+   "ret": 0.089805,
+   "z": 2.7295,
+   "flag": false
+  },
+  {
+   "time": "13:18",
+   "mid": 222.76,
+   "spread": 0.0969,
+   "removals": 43,
+   "volume": 4047,
+   "ret": -0.06505,
+   "z": -1.6899,
+   "flag": false
+  },
+  {
+   "time": "13:19",
+   "mid": 222.62,
+   "spread": 0.129,
+   "removals": 74,
+   "volume": 823,
+   "ret": -0.062848,
+   "z": -1.2797,
+   "flag": false
+  },
+  {
+   "time": "13:20",
+   "mid": 222.57,
+   "spread": 0.1146,
+   "removals": 48,
+   "volume": 3563,
+   "ret": -0.02246,
+   "z": -0.2904,
+   "flag": false
+  },
+  {
+   "time": "13:21",
+   "mid": 222.695,
+   "spread": 0.1218,
+   "removals": 19,
+   "volume": 200,
+   "ret": 0.056162,
+   "z": 1.2087,
+   "flag": false
+  },
+  {
+   "time": "13:22",
+   "mid": 222.99,
+   "spread": 0.1497,
+   "removals": 38,
+   "volume": 527,
+   "ret": 0.132468,
+   "z": 2.3587,
+   "flag": false
+  },
+  {
+   "time": "13:23",
+   "mid": 222.955,
+   "spread": 0.1155,
+   "removals": 11,
+   "volume": 648,
+   "ret": -0.015696,
+   "z": -0.478,
+   "flag": false
+  },
+  {
+   "time": "13:24",
+   "mid": 222.67,
+   "spread": 0.1413,
+   "removals": 26,
+   "volume": 962,
+   "ret": -0.127828,
+   "z": -2.1249,
+   "flag": false
+  },
+  {
+   "time": "13:25",
+   "mid": 222.67,
+   "spread": 0.0953,
+   "removals": 62,
+   "volume": 676,
+   "ret": 0.0,
+   "z": -0.0606,
+   "flag": false
+  },
+  {
+   "time": "13:26",
+   "mid": 222.655,
+   "spread": 0.0971,
+   "removals": 21,
+   "volume": 202,
+   "ret": -0.006736,
+   "z": -0.0467,
+   "flag": false
+  },
+  {
+   "time": "13:27",
+   "mid": 222.515,
+   "spread": 0.1236,
+   "removals": 67,
+   "volume": 2862,
+   "ret": -0.062878,
+   "z": -0.7829,
+   "flag": false
+  },
+  {
+   "time": "13:28",
+   "mid": 222.575,
+   "spread": 0.121,
+   "removals": 38,
+   "volume": 1610,
+   "ret": 0.026964,
+   "z": 0.6157,
+   "flag": false
+  },
+  {
+   "time": "13:29",
+   "mid": 222.535,
+   "spread": 0.1115,
+   "removals": 23,
+   "volume": 132,
+   "ret": -0.017971,
+   "z": -0.1358,
+   "flag": false
+  },
+  {
+   "time": "13:30",
+   "mid": 222.72,
+   "spread": 0.1408,
+   "removals": 94,
+   "volume": 600,
+   "ret": 0.083133,
+   "z": 1.2621,
+   "flag": false
+  },
+  {
+   "time": "13:31",
+   "mid": 222.64,
+   "spread": 0.1196,
+   "removals": 60,
+   "volume": 1147,
+   "ret": -0.03592,
+   "z": -0.5797,
+   "flag": false
+  },
+  {
+   "time": "13:32",
+   "mid": 222.65,
+   "spread": 0.1364,
+   "removals": 53,
+   "volume": 858,
+   "ret": 0.004492,
+   "z": 0.0957,
+   "flag": false
+  },
+  {
+   "time": "13:33",
+   "mid": 222.55,
+   "spread": 0.1441,
+   "removals": 76,
+   "volume": 608,
+   "ret": -0.044914,
+   "z": -0.5364,
+   "flag": false
+  },
+  {
+   "time": "13:34",
+   "mid": 222.52,
+   "spread": 0.1515,
+   "removals": 105,
+   "volume": 236,
+   "ret": -0.01348,
+   "z": 0.0835,
+   "flag": false
+  },
+  {
+   "time": "13:35",
+   "mid": 222.53,
+   "spread": 0.1414,
+   "removals": 59,
+   "volume": 350,
+   "ret": 0.004494,
+   "z": 0.2748,
+   "flag": false
+  },
+  {
+   "time": "13:36",
+   "mid": 222.35,
+   "spread": 0.1348,
+   "removals": 54,
+   "volume": 314,
+   "ret": -0.080888,
+   "z": -1.8217,
+   "flag": false
+  },
+  {
+   "time": "13:37",
+   "mid": 222.18,
+   "spread": 0.1013,
+   "removals": 52,
+   "volume": 1464,
+   "ret": -0.076456,
+   "z": -1.3276,
+   "flag": false
+  },
+  {
+   "time": "13:38",
+   "mid": 222.345,
+   "spread": 0.1383,
+   "removals": 28,
+   "volume": 564,
+   "ret": 0.074264,
+   "z": 1.8227,
+   "flag": false
+  },
+  {
+   "time": "13:39",
+   "mid": 222.15,
+   "spread": 0.1388,
+   "removals": 30,
+   "volume": 960,
+   "ret": -0.087702,
+   "z": -1.3972,
+   "flag": false
+  },
+  {
+   "time": "13:40",
+   "mid": 221.825,
+   "spread": 0.1573,
+   "removals": 61,
+   "volume": 8173,
+   "ret": -0.146298,
+   "z": -2.129,
+   "flag": false
+  },
+  {
+   "time": "13:41",
+   "mid": 221.605,
+   "spread": 0.1212,
+   "removals": 72,
+   "volume": 4518,
+   "ret": -0.099177,
+   "z": -0.9542,
+   "flag": false
+  },
+  {
+   "time": "13:42",
+   "mid": 222.095,
+   "spread": 0.1508,
+   "removals": 68,
+   "volume": 1625,
+   "ret": 0.221114,
+   "z": 4.153,
+   "flag": true
+  },
+  {
+   "time": "13:43",
+   "mid": 221.95,
+   "spread": 0.1473,
+   "removals": 125,
+   "volume": 833,
+   "ret": -0.065287,
+   "z": -0.3798,
+   "flag": false
+  },
+  {
+   "time": "13:44",
+   "mid": 221.92,
+   "spread": 0.1461,
+   "removals": 82,
+   "volume": 368,
+   "ret": -0.013517,
+   "z": 0.1255,
+   "flag": false
+  },
+  {
+   "time": "13:45",
+   "mid": 222.035,
+   "spread": 0.1373,
+   "removals": 49,
+   "volume": 482,
+   "ret": 0.05182,
+   "z": 0.7365,
+   "flag": false
+  },
+  {
+   "time": "13:46",
+   "mid": 222.01,
+   "spread": 0.1226,
+   "removals": 15,
+   "volume": 148,
+   "ret": -0.011259,
+   "z": 0.1,
+   "flag": false
+  },
+  {
+   "time": "13:47",
+   "mid": 222.065,
+   "spread": 0.1375,
+   "removals": 7,
+   "volume": 1099,
+   "ret": 0.024774,
+   "z": 0.3721,
+   "flag": false
+  },
+  {
+   "time": "13:48",
+   "mid": 221.845,
+   "spread": 0.1551,
+   "removals": 64,
+   "volume": 320,
+   "ret": -0.09907,
+   "z": -0.887,
+   "flag": false
+  },
+  {
+   "time": "13:49",
+   "mid": 221.715,
+   "spread": 0.1319,
+   "removals": 45,
+   "volume": 1035,
+   "ret": -0.058599,
+   "z": -0.3421,
+   "flag": false
+  },
+  {
+   "time": "13:50",
+   "mid": 221.635,
+   "spread": 0.1091,
+   "removals": 33,
+   "volume": 1164,
+   "ret": -0.036082,
+   "z": -0.1589,
+   "flag": false
+  },
+  {
+   "time": "13:51",
+   "mid": 221.85,
+   "spread": 0.0951,
+   "removals": 25,
+   "volume": 1111,
+   "ret": 0.097006,
+   "z": 1.1164,
+   "flag": false
+  },
+  {
+   "time": "13:52",
+   "mid": 221.83,
+   "spread": 0.1512,
+   "removals": 111,
+   "volume": 432,
+   "ret": -0.009015,
+   "z": -0.2139,
+   "flag": false
+  },
+  {
+   "time": "13:53",
+   "mid": 221.84,
+   "spread": 0.1292,
+   "removals": 52,
+   "volume": 903,
+   "ret": 0.004508,
+   "z": 0.2823,
+   "flag": false
+  },
+  {
+   "time": "13:54",
+   "mid": 221.985,
+   "spread": 0.1414,
+   "removals": 58,
+   "volume": 4160,
+   "ret": 0.065362,
+   "z": 1.2736,
+   "flag": false
+  },
+  {
+   "time": "13:55",
+   "mid": 221.89,
+   "spread": 0.0948,
+   "removals": 13,
+   "volume": 474,
+   "ret": -0.042796,
+   "z": -0.771,
+   "flag": false
+  },
+  {
+   "time": "13:56",
+   "mid": 221.92,
+   "spread": 0.1055,
+   "removals": 19,
+   "volume": 1101,
+   "ret": 0.01352,
+   "z": 0.3443,
+   "flag": false
+  },
+  {
+   "time": "13:57",
+   "mid": 221.975,
+   "spread": 0.1037,
+   "removals": 28,
+   "volume": 1722,
+   "ret": 0.024784,
+   "z": 0.4927,
+   "flag": false
+  },
+  {
+   "time": "13:58",
+   "mid": 221.895,
+   "spread": 0.1223,
+   "removals": 40,
+   "volume": 848,
+   "ret": -0.03604,
+   "z": -0.547,
+   "flag": false
+  },
+  {
+   "time": "13:59",
+   "mid": 221.855,
+   "spread": 0.1475,
+   "removals": 38,
+   "volume": 787,
+   "ret": -0.018027,
+   "z": -0.4068,
+   "flag": false
+  },
+  {
+   "time": "14:00",
+   "mid": 221.785,
+   "spread": 0.1331,
+   "removals": 22,
+   "volume": 202,
+   "ret": -0.031552,
+   "z": -0.8256,
+   "flag": false
+  },
+  {
+   "time": "14:01",
+   "mid": 221.775,
+   "spread": 0.1166,
+   "removals": 22,
+   "volume": 366,
+   "ret": -0.004509,
+   "z": -0.2484,
+   "flag": false
+  },
+  {
+   "time": "14:02",
+   "mid": 221.775,
+   "spread": 0.1604,
+   "removals": 10,
+   "volume": 0,
+   "ret": 0.0,
+   "z": 0.1038,
+   "flag": false
+  },
+  {
+   "time": "14:03",
+   "mid": 221.68,
+   "spread": 0.1485,
+   "removals": 28,
+   "volume": 643,
+   "ret": -0.042836,
+   "z": -1.2423,
+   "flag": false
+  },
+  {
+   "time": "14:04",
+   "mid": 221.555,
+   "spread": 0.1031,
+   "removals": 28,
+   "volume": 344,
+   "ret": -0.056388,
+   "z": -1.416,
+   "flag": false
+  },
+  {
+   "time": "14:05",
+   "mid": 221.56,
+   "spread": 0.1317,
+   "removals": 58,
+   "volume": 1665,
+   "ret": 0.002257,
+   "z": 0.8037,
+   "flag": false
+  },
+  {
+   "time": "14:06",
+   "mid": 221.47,
+   "spread": 0.109,
+   "removals": 12,
+   "volume": 633,
+   "ret": -0.040621,
+   "z": -0.9774,
+   "flag": false
+  },
+  {
+   "time": "14:07",
+   "mid": 221.335,
+   "spread": 0.1114,
+   "removals": 59,
+   "volume": 6927,
+   "ret": -0.060956,
+   "z": -1.601,
+   "flag": false
+  },
+  {
+   "time": "14:08",
+   "mid": 221.345,
+   "spread": 0.133,
+   "removals": 34,
+   "volume": 1517,
+   "ret": 0.004518,
+   "z": 1.4622,
+   "flag": false
+  },
+  {
+   "time": "14:09",
+   "mid": 221.3,
+   "spread": 0.1409,
+   "removals": 14,
+   "volume": 453,
+   "ret": -0.02033,
+   "z": 0.1798,
+   "flag": false
+  },
+  {
+   "time": "14:10",
+   "mid": 221.3,
+   "spread": 0.1045,
+   "removals": 15,
+   "volume": 100,
+   "ret": 0.0,
+   "z": 1.0071,
+   "flag": false
+  },
+  {
+   "time": "14:11",
+   "mid": 221.21,
+   "spread": 0.1234,
+   "removals": 32,
+   "volume": 782,
+   "ret": -0.040669,
+   "z": -0.7245,
+   "flag": false
+  },
+  {
+   "time": "14:12",
+   "mid": 221.17,
+   "spread": 0.1063,
+   "removals": 31,
+   "volume": 465,
+   "ret": -0.018082,
+   "z": 0.2881,
+   "flag": false
+  },
+  {
+   "time": "14:13",
+   "mid": 221.165,
+   "spread": 0.1099,
+   "removals": 29,
+   "volume": 836,
+   "ret": -0.002261,
+   "z": 1.0283,
+   "flag": false
+  },
+  {
+   "time": "14:14",
+   "mid": 220.975,
+   "spread": 0.127,
+   "removals": 43,
+   "volume": 2128,
+   "ret": -0.085909,
+   "z": -2.5201,
+   "flag": false
+  },
+  {
+   "time": "14:15",
+   "mid": 221.05,
+   "spread": 0.1401,
+   "removals": 56,
+   "volume": 2729,
+   "ret": 0.03394,
+   "z": 1.9801,
+   "flag": false
+  },
+  {
+   "time": "14:16",
+   "mid": 220.98,
+   "spread": 0.1462,
+   "removals": 35,
+   "volume": 620,
+   "ret": -0.031667,
+   "z": -0.2467,
+   "flag": false
+  },
+  {
+   "time": "14:17",
+   "mid": 221.245,
+   "spread": 0.1017,
+   "removals": 32,
+   "volume": 1757,
+   "ret": 0.11992,
+   "z": 4.1071,
+   "flag": true
+  },
+  {
+   "time": "14:18",
+   "mid": 221.155,
+   "spread": 0.1185,
+   "removals": 28,
+   "volume": 446,
+   "ret": -0.040679,
+   "z": -0.6792,
+   "flag": false
+  },
+  {
+   "time": "14:19",
+   "mid": 221.11,
+   "spread": 0.0947,
+   "removals": 36,
+   "volume": 2499,
+   "ret": -0.020348,
+   "z": -0.214,
+   "flag": false
+  },
+  {
+   "time": "14:20",
+   "mid": 221.14,
+   "spread": 0.1161,
+   "removals": 31,
+   "volume": 1262,
+   "ret": 0.013568,
+   "z": 0.4025,
+   "flag": false
+  },
+  {
+   "time": "14:21",
+   "mid": 221.24,
+   "spread": 0.1682,
+   "removals": 36,
+   "volume": 4707,
+   "ret": 0.04522,
+   "z": 0.9464,
+   "flag": false
+  },
+  {
+   "time": "14:22",
+   "mid": 221.27,
+   "spread": 0.1015,
+   "removals": 24,
+   "volume": 644,
+   "ret": 0.01356,
+   "z": 0.2165,
+   "flag": false
+  },
+  {
+   "time": "14:23",
+   "mid": 221.125,
+   "spread": 0.1046,
+   "removals": 40,
+   "volume": 1702,
+   "ret": -0.065531,
+   "z": -1.2518,
+   "flag": false
+  },
+  {
+   "time": "14:24",
+   "mid": 221.14,
+   "spread": 0.0823,
+   "removals": 11,
+   "volume": 285,
+   "ret": 0.006783,
+   "z": 0.1424,
+   "flag": false
+  },
+  {
+   "time": "14:25",
+   "mid": 220.93,
+   "spread": 0.1059,
+   "removals": 39,
+   "volume": 7173,
+   "ret": -0.094962,
+   "z": -1.9515,
+   "flag": false
+  },
+  {
+   "time": "14:26",
+   "mid": 220.77,
+   "spread": 0.1275,
+   "removals": 43,
+   "volume": 2441,
+   "ret": -0.072421,
+   "z": -1.1078,
+   "flag": false
+  },
+  {
+   "time": "14:27",
+   "mid": 220.91,
+   "spread": 0.1188,
+   "removals": 52,
+   "volume": 527,
+   "ret": 0.063414,
+   "z": 1.1438,
+   "flag": false
+  },
+  {
+   "time": "14:28",
+   "mid": 221.185,
+   "spread": 0.1471,
+   "removals": 49,
+   "volume": 2982,
+   "ret": 0.124485,
+   "z": 2.6591,
+   "flag": false
+  },
+  {
+   "time": "14:29",
+   "mid": 221.365,
+   "spread": 0.1192,
+   "removals": 35,
+   "volume": 1974,
+   "ret": 0.08138,
+   "z": 1.1863,
+   "flag": false
+  },
+  {
+   "time": "14:30",
+   "mid": 221.435,
+   "spread": 0.1629,
+   "removals": 18,
+   "volume": 665,
+   "ret": 0.031622,
+   "z": 0.2813,
+   "flag": false
+  },
+  {
+   "time": "14:31",
+   "mid": 221.43,
+   "spread": 0.072,
+   "removals": 14,
+   "volume": 664,
+   "ret": -0.002258,
+   "z": -0.2179,
+   "flag": false
+  },
+  {
+   "time": "14:32",
+   "mid": 221.4,
+   "spread": 0.0989,
+   "removals": 17,
+   "volume": 497,
+   "ret": -0.013548,
+   "z": -0.3127,
+   "flag": false
+  },
+  {
+   "time": "14:33",
+   "mid": 221.38,
+   "spread": 0.0776,
+   "removals": 12,
+   "volume": 136,
+   "ret": -0.009033,
+   "z": -0.2098,
+   "flag": false
+  },
+  {
+   "time": "14:34",
+   "mid": 221.4,
+   "spread": 0.1006,
+   "removals": 14,
+   "volume": 343,
+   "ret": 0.009034,
+   "z": -0.0375,
+   "flag": false
+  },
+  {
+   "time": "14:35",
+   "mid": 221.405,
+   "spread": 0.1114,
+   "removals": 6,
+   "volume": 240,
+   "ret": 0.002258,
+   "z": -0.142,
+   "flag": false
+  },
+  {
+   "time": "14:36",
+   "mid": 221.475,
+   "spread": 0.1147,
+   "removals": 23,
+   "volume": 2121,
+   "ret": 0.031616,
+   "z": 0.1811,
+   "flag": false
+  },
+  {
+   "time": "14:37",
+   "mid": 221.555,
+   "spread": 0.1355,
+   "removals": 21,
+   "volume": 1059,
+   "ret": 0.036121,
+   "z": 0.0936,
+   "flag": false
+  },
+  {
+   "time": "14:38",
+   "mid": 221.555,
+   "spread": 0.1053,
+   "removals": 7,
+   "volume": 335,
+   "ret": 0.0,
+   "z": -0.6658,
+   "flag": false
+  },
+  {
+   "time": "14:39",
+   "mid": 221.63,
+   "spread": 0.1091,
+   "removals": 16,
+   "volume": 937,
+   "ret": 0.033852,
+   "z": 0.5939,
+   "flag": false
+  },
+  {
+   "time": "14:40",
+   "mid": 221.645,
+   "spread": 0.128,
+   "removals": 19,
+   "volume": 583,
+   "ret": 0.006768,
+   "z": -0.2684,
+   "flag": false
+  },
+  {
+   "time": "14:41",
+   "mid": 221.915,
+   "spread": 0.1295,
+   "removals": 41,
+   "volume": 1975,
+   "ret": 0.121816,
+   "z": 6.2004,
+   "flag": true
+  },
+  {
+   "time": "14:42",
+   "mid": 221.82,
+   "spread": 0.1638,
+   "removals": 22,
+   "volume": 626,
+   "ret": -0.042809,
+   "z": -1.6465,
+   "flag": false
+  },
+  {
+   "time": "14:43",
+   "mid": 221.91,
+   "spread": 0.1386,
+   "removals": 12,
+   "volume": 0,
+   "ret": 0.040573,
+   "z": 0.5011,
+   "flag": false
+  },
+  {
+   "time": "14:44",
+   "mid": 221.84,
+   "spread": 0.0916,
+   "removals": 9,
+   "volume": 1434,
+   "ret": -0.031544,
+   "z": -1.3083,
+   "flag": false
+  },
+  {
+   "time": "14:45",
+   "mid": 221.795,
+   "spread": 0.109,
+   "removals": 23,
+   "volume": 594,
+   "ret": -0.020285,
+   "z": -0.8769,
+   "flag": false
+  },
+  {
+   "time": "14:46",
+   "mid": 221.72,
+   "spread": 0.1683,
+   "removals": 62,
+   "volume": 4703,
+   "ret": -0.033815,
+   "z": -1.0877,
+   "flag": false
+  },
+  {
+   "time": "14:47",
+   "mid": 221.87,
+   "spread": 0.1633,
+   "removals": 36,
+   "volume": 1943,
+   "ret": 0.067653,
+   "z": 1.1409,
+   "flag": false
+  },
+  {
+   "time": "14:48",
+   "mid": 221.635,
+   "spread": 0.0846,
+   "removals": 25,
+   "volume": 843,
+   "ret": -0.105918,
+   "z": -2.2973,
+   "flag": false
+  },
+  {
+   "time": "14:49",
+   "mid": 221.82,
+   "spread": 0.1658,
+   "removals": 40,
+   "volume": 129,
+   "ret": 0.083471,
+   "z": 1.2332,
+   "flag": false
+  },
+  {
+   "time": "14:50",
+   "mid": 221.81,
+   "spread": 0.1274,
+   "removals": 12,
+   "volume": 786,
+   "ret": -0.004508,
+   "z": -0.1896,
+   "flag": false
+  },
+  {
+   "time": "14:51",
+   "mid": 221.645,
+   "spread": 0.1265,
+   "removals": 43,
+   "volume": 782,
+   "ret": -0.074388,
+   "z": -1.1829,
+   "flag": false
+  },
+  {
+   "time": "14:52",
+   "mid": 221.625,
+   "spread": 0.1421,
+   "removals": 41,
+   "volume": 2040,
+   "ret": -0.009023,
+   "z": 0.0519,
+   "flag": false
+  },
+  {
+   "time": "14:53",
+   "mid": 221.48,
+   "spread": 0.1507,
+   "removals": 37,
+   "volume": 1740,
+   "ret": -0.065426,
+   "z": -0.9526,
+   "flag": false
+  },
+  {
+   "time": "14:54",
+   "mid": 221.56,
+   "spread": 0.1503,
+   "removals": 60,
+   "volume": 976,
+   "ret": 0.036121,
+   "z": 0.9385,
+   "flag": false
+  },
+  {
+   "time": "14:55",
+   "mid": 221.3,
+   "spread": 0.1691,
+   "removals": 52,
+   "volume": 2278,
+   "ret": -0.11735,
+   "z": -1.7054,
+   "flag": false
+  },
+  {
+   "time": "14:56",
+   "mid": 221.335,
+   "spread": 0.13,
+   "removals": 15,
+   "volume": 208,
+   "ret": 0.015816,
+   "z": 0.5459,
+   "flag": false
+  },
+  {
+   "time": "14:57",
+   "mid": 221.575,
+   "spread": 0.1269,
+   "removals": 104,
+   "volume": 1302,
+   "ret": 0.108433,
+   "z": 1.7791,
+   "flag": false
+  },
+  {
+   "time": "14:58",
+   "mid": 221.56,
+   "spread": 0.1606,
+   "removals": 6,
+   "volume": 195,
+   "ret": -0.00677,
+   "z": 0.0845,
+   "flag": false
+  },
+  {
+   "time": "14:59",
+   "mid": 221.455,
+   "spread": 0.135,
+   "removals": 15,
+   "volume": 109,
+   "ret": -0.047391,
+   "z": -0.6304,
+   "flag": false
+  },
+  {
+   "time": "15:00",
+   "mid": 221.415,
+   "spread": 0.1002,
+   "removals": 26,
+   "volume": 405,
+   "ret": -0.018062,
+   "z": -0.0253,
+   "flag": false
+  },
+  {
+   "time": "15:01",
+   "mid": 221.36,
+   "spread": 0.1327,
+   "removals": 34,
+   "volume": 507,
+   "ret": -0.02484,
+   "z": -0.1106,
+   "flag": false
+  },
+  {
+   "time": "15:02",
+   "mid": 221.31,
+   "spread": 0.1146,
+   "removals": 13,
+   "volume": 385,
+   "ret": -0.022588,
+   "z": -0.1608,
+   "flag": false
+  },
+  {
+   "time": "15:03",
+   "mid": 221.26,
+   "spread": 0.09,
+   "removals": 16,
+   "volume": 311,
+   "ret": -0.022593,
+   "z": -0.1383,
+   "flag": false
+  },
+  {
+   "time": "15:04",
+   "mid": 221.1,
+   "spread": 0.0894,
+   "removals": 129,
+   "volume": 628,
+   "ret": -0.072313,
+   "z": -1.0743,
+   "flag": false
+  },
+  {
+   "time": "15:05",
+   "mid": 220.895,
+   "spread": 0.0931,
+   "removals": 35,
+   "volume": 2279,
+   "ret": -0.092718,
+   "z": -1.2269,
+   "flag": false
+  },
+  {
+   "time": "15:06",
+   "mid": 220.855,
+   "spread": 0.1131,
+   "removals": 12,
+   "volume": 904,
+   "ret": -0.018108,
+   "z": 0.0036,
+   "flag": false
+  },
+  {
+   "time": "15:07",
+   "mid": 221.07,
+   "spread": 0.0976,
+   "removals": 76,
+   "volume": 2848,
+   "ret": 0.097349,
+   "z": 2.2382,
+   "flag": false
+  },
+  {
+   "time": "15:08",
+   "mid": 221.15,
+   "spread": 0.1114,
+   "removals": 57,
+   "volume": 1904,
+   "ret": 0.036188,
+   "z": 1.175,
+   "flag": false
+  },
+  {
+   "time": "15:09",
+   "mid": 221.215,
+   "spread": 0.0871,
+   "removals": 53,
+   "volume": 1210,
+   "ret": 0.029392,
+   "z": 0.8959,
+   "flag": false
+  },
+  {
+   "time": "15:10",
+   "mid": 221.1,
+   "spread": 0.0804,
+   "removals": 63,
+   "volume": 4121,
+   "ret": -0.051986,
+   "z": -0.7571,
+   "flag": false
+  },
+  {
+   "time": "15:11",
+   "mid": 221.045,
+   "spread": 0.118,
+   "removals": 62,
+   "volume": 2715,
+   "ret": -0.024876,
+   "z": -0.1906,
+   "flag": false
+  },
+  {
+   "time": "15:12",
+   "mid": 221.0,
+   "spread": 0.1081,
+   "removals": 31,
+   "volume": 759,
+   "ret": -0.020358,
+   "z": -0.1097,
+   "flag": false
+  },
+  {
+   "time": "15:13",
+   "mid": 221.27,
+   "spread": 0.1226,
+   "removals": 67,
+   "volume": 2655,
+   "ret": 0.122172,
+   "z": 2.4375,
+   "flag": false
+  },
+  {
+   "time": "15:14",
+   "mid": 221.315,
+   "spread": 0.0992,
+   "removals": 15,
+   "volume": 624,
+   "ret": 0.020337,
+   "z": 0.2826,
+   "flag": false
+  },
+  {
+   "time": "15:15",
+   "mid": 221.195,
+   "spread": 0.1033,
+   "removals": 42,
+   "volume": 1970,
+   "ret": -0.054221,
+   "z": -0.9754,
+   "flag": false
+  },
+  {
+   "time": "15:16",
+   "mid": 221.215,
+   "spread": 0.1286,
+   "removals": 59,
+   "volume": 2117,
+   "ret": 0.009042,
+   "z": -0.0761,
+   "flag": false
+  },
+  {
+   "time": "15:17",
+   "mid": 221.06,
+   "spread": 0.0913,
+   "removals": 25,
+   "volume": 2106,
+   "ret": -0.070068,
+   "z": -1.4696,
+   "flag": false
+  },
+  {
+   "time": "15:18",
+   "mid": 221.055,
+   "spread": 0.0887,
+   "removals": 39,
+   "volume": 942,
+   "ret": -0.002262,
+   "z": -0.032,
+   "flag": false
+  },
+  {
+   "time": "15:19",
+   "mid": 220.74,
+   "spread": 0.1096,
+   "removals": 70,
+   "volume": 2043,
+   "ret": -0.142498,
+   "z": -2.4917,
+   "flag": false
+  },
+  {
+   "time": "15:20",
+   "mid": 220.91,
+   "spread": 0.188,
+   "removals": 72,
+   "volume": 12193,
+   "ret": 0.077014,
+   "z": 1.4297,
+   "flag": false
+  },
+  {
+   "time": "15:21",
+   "mid": 220.705,
+   "spread": 0.174,
+   "removals": 47,
+   "volume": 6080,
+   "ret": -0.092798,
+   "z": -1.1322,
+   "flag": false
+  },
+  {
+   "time": "15:22",
+   "mid": 220.685,
+   "spread": 0.1586,
+   "removals": 68,
+   "volume": 5217,
+   "ret": -0.009062,
+   "z": 0.0798,
+   "flag": false
+  },
+  {
+   "time": "15:23",
+   "mid": 220.985,
+   "spread": 0.1486,
+   "removals": 47,
+   "volume": 1624,
+   "ret": 0.13594,
+   "z": 1.9008,
+   "flag": false
+  },
+  {
+   "time": "15:24",
+   "mid": 221.045,
+   "spread": 0.104,
+   "removals": 37,
+   "volume": 3772,
+   "ret": 0.027151,
+   "z": 0.4896,
+   "flag": false
+  },
+  {
+   "time": "15:25",
+   "mid": 221.105,
+   "spread": 0.1267,
+   "removals": 74,
+   "volume": 1450,
+   "ret": 0.027144,
+   "z": 0.4792,
+   "flag": false
+  },
+  {
+   "time": "15:26",
+   "mid": 221.1,
+   "spread": 0.1015,
+   "removals": 72,
+   "volume": 1740,
+   "ret": -0.002261,
+   "z": 0.0218,
+   "flag": false
+  },
+  {
+   "time": "15:27",
+   "mid": 221.19,
+   "spread": 0.133,
+   "removals": 118,
+   "volume": 2378,
+   "ret": 0.040706,
+   "z": 0.564,
+   "flag": false
+  },
+  {
+   "time": "15:28",
+   "mid": 221.155,
+   "spread": 0.1241,
+   "removals": 22,
+   "volume": 388,
+   "ret": -0.015824,
+   "z": -0.275,
+   "flag": false
+  },
+  {
+   "time": "15:29",
+   "mid": 221.145,
+   "spread": 0.1072,
+   "removals": 35,
+   "volume": 1998,
+   "ret": -0.004522,
+   "z": -0.1144,
+   "flag": false
+  },
+  {
+   "time": "15:30",
+   "mid": 220.885,
+   "spread": 0.0974,
+   "removals": 45,
+   "volume": 4207,
+   "ret": -0.11757,
+   "z": -2.2397,
+   "flag": false
+  },
+  {
+   "time": "15:31",
+   "mid": 220.805,
+   "spread": 0.0914,
+   "removals": 37,
+   "volume": 5429,
+   "ret": -0.036218,
+   "z": -0.4999,
+   "flag": false
+  },
+  {
+   "time": "15:32",
+   "mid": 220.87,
+   "spread": 0.05,
+   "removals": 9,
+   "volume": 3943,
+   "ret": 0.029438,
+   "z": 0.3887,
+   "flag": false
+  },
+  {
+   "time": "15:33",
+   "mid": 220.91,
+   "spread": 0.1194,
+   "removals": 48,
+   "volume": 4722,
+   "ret": 0.01811,
+   "z": 0.1511,
+   "flag": false
+  },
+  {
+   "time": "15:34",
+   "mid": 220.65,
+   "spread": 0.1062,
+   "removals": 89,
+   "volume": 5668,
+   "ret": -0.117695,
+   "z": -2.4482,
+   "flag": false
+  },
+  {
+   "time": "15:35",
+   "mid": 220.62,
+   "spread": 0.1096,
+   "removals": 135,
+   "volume": 1307,
+   "ret": -0.013596,
+   "z": 0.0744,
+   "flag": false
+  },
+  {
+   "time": "15:36",
+   "mid": 220.905,
+   "spread": 0.116,
+   "removals": 40,
+   "volume": 2597,
+   "ret": 0.129181,
+   "z": 2.7348,
+   "flag": false
+  },
+  {
+   "time": "15:37",
+   "mid": 220.965,
+   "spread": 0.1178,
+   "removals": 58,
+   "volume": 9599,
+   "ret": 0.027161,
+   "z": 0.4913,
+   "flag": false
+  },
+  {
+   "time": "15:38",
+   "mid": 220.975,
+   "spread": 0.1337,
+   "removals": 66,
+   "volume": 2080,
+   "ret": 0.004526,
+   "z": 0.2031,
+   "flag": false
+  },
+  {
+   "time": "15:39",
+   "mid": 220.995,
+   "spread": 0.1156,
+   "removals": 49,
+   "volume": 2224,
+   "ret": 0.009051,
+   "z": 0.2372,
+   "flag": false
+  },
+  {
+   "time": "15:40",
+   "mid": 220.925,
+   "spread": 0.1071,
+   "removals": 54,
+   "volume": 3329,
+   "ret": -0.031675,
+   "z": -0.3432,
+   "flag": false
+  },
+  {
+   "time": "15:41",
+   "mid": 220.995,
+   "spread": 0.108,
+   "removals": 37,
+   "volume": 1921,
+   "ret": 0.031685,
+   "z": 0.4785,
+   "flag": false
+  },
+  {
+   "time": "15:42",
+   "mid": 221.155,
+   "spread": 0.0965,
+   "removals": 36,
+   "volume": 2246,
+   "ret": 0.0724,
+   "z": 1.0373,
+   "flag": false
+  },
+  {
+   "time": "15:43",
+   "mid": 221.175,
+   "spread": 0.0781,
+   "removals": 25,
+   "volume": 3450,
+   "ret": 0.009043,
+   "z": -0.06,
+   "flag": false
+  },
+  {
+   "time": "15:44",
+   "mid": 221.255,
+   "spread": 0.0745,
+   "removals": 41,
+   "volume": 1863,
+   "ret": 0.03617,
+   "z": 0.3746,
+   "flag": false
+  },
+  {
+   "time": "15:45",
+   "mid": 221.195,
+   "spread": 0.0919,
+   "removals": 47,
+   "volume": 3666,
+   "ret": -0.027118,
+   "z": -1.1912,
+   "flag": false
+  },
+  {
+   "time": "15:46",
+   "mid": 221.16,
+   "spread": 0.0814,
+   "removals": 55,
+   "volume": 3950,
+   "ret": -0.015823,
+   "z": -0.8854,
+   "flag": false
+  },
+  {
+   "time": "15:47",
+   "mid": 220.92,
+   "spread": 0.0906,
+   "removals": 38,
+   "volume": 4822,
+   "ret": -0.108519,
+   "z": -3.769,
+   "flag": true
+  },
+  {
+   "time": "15:48",
+   "mid": 220.935,
+   "spread": 0.1046,
+   "removals": 42,
+   "volume": 5448,
+   "ret": 0.00679,
+   "z": 0.1805,
+   "flag": false
+  },
+  {
+   "time": "15:49",
+   "mid": 220.93,
+   "spread": 0.0809,
+   "removals": 57,
+   "volume": 3085,
+   "ret": -0.002263,
+   "z": -0.0095,
+   "flag": false
+  },
+  {
+   "time": "15:50",
+   "mid": 220.99,
+   "spread": 0.1035,
+   "removals": 72,
+   "volume": 10214,
+   "ret": 0.027158,
+   "z": 0.6175,
+   "flag": false
+  },
+  {
+   "time": "15:51",
+   "mid": 220.935,
+   "spread": 0.0818,
+   "removals": 51,
+   "volume": 3829,
+   "ret": -0.024888,
+   "z": -0.575,
+   "flag": false
+  },
+  {
+   "time": "15:52",
+   "mid": 220.6,
+   "spread": 0.0712,
+   "removals": 109,
+   "volume": 12963,
+   "ret": -0.151628,
+   "z": -3.1031,
+   "flag": true
+  },
+  {
+   "time": "15:53",
+   "mid": 220.67,
+   "spread": 0.0748,
+   "removals": 61,
+   "volume": 4642,
+   "ret": 0.031732,
+   "z": 0.9496,
+   "flag": false
+  },
+  {
+   "time": "15:54",
+   "mid": 220.795,
+   "spread": 0.0578,
+   "removals": 40,
+   "volume": 6189,
+   "ret": 0.056646,
+   "z": 1.2883,
+   "flag": false
+  },
+  {
+   "time": "15:55",
+   "mid": 220.815,
+   "spread": 0.0732,
+   "removals": 68,
+   "volume": 5109,
+   "ret": 0.009058,
+   "z": 0.4652,
+   "flag": false
+  },
+  {
+   "time": "15:56",
+   "mid": 220.76,
+   "spread": 0.058,
+   "removals": 39,
+   "volume": 4509,
+   "ret": -0.024908,
+   "z": -0.1194,
+   "flag": false
+  },
+  {
+   "time": "15:57",
+   "mid": 220.765,
+   "spread": 0.0468,
+   "removals": 29,
+   "volume": 10849,
+   "ret": 0.002265,
+   "z": 0.3139,
+   "flag": false
+  },
+  {
+   "time": "15:58",
+   "mid": 220.675,
+   "spread": 0.0576,
+   "removals": 73,
+   "volume": 8562,
+   "ret": -0.040767,
+   "z": -0.5965,
+   "flag": false
+  },
+  {
+   "time": "15:59",
+   "mid": 220.575,
+   "spread": 0.0628,
+   "removals": 252,
+   "volume": 34327,
+   "ret": -0.045316,
+   "z": -0.5856,
+   "flag": false
+  }
+ ],
  "flags": [
   {
    "time": "09:52",
    "return_pct": 0.234474,
-   "z": 3.869027
+   "z": 3.869,
+   "mid": 224.43,
+   "spread": 0.1931,
+   "removals": 70,
+   "volume": 5771
   },
   {
    "time": "10:00",
    "return_pct": -0.35227,
-   "z": -4.265871
+   "z": -4.2659,
+   "mid": 223.47,
+   "spread": 0.1933,
+   "removals": 156,
+   "volume": 5045
   },
   {
    "time": "10:51",
    "return_pct": 0.249632,
-   "z": 5.701106
+   "z": 5.7011,
+   "mid": 224.89,
+   "spread": 0.0823,
+   "removals": 41,
+   "volume": 8934
   },
   {
    "time": "10:52",
    "return_pct": 0.351283,
-   "z": 3.785343
+   "z": 3.7853,
+   "mid": 225.68,
+   "spread": 0.1099,
+   "removals": 86,
+   "volume": 22603
   },
   {
    "time": "11:28",
    "return_pct": 0.207914,
-   "z": 3.403378
+   "z": 3.4034,
+   "mid": 224.115,
+   "spread": 0.1232,
+   "removals": 53,
+   "volume": 3874
   },
   {
    "time": "12:24",
    "return_pct": -0.246267,
-   "z": -3.39982
+   "z": -3.3998,
+   "mid": 222.785,
+   "spread": 0.1399,
+   "removals": 61,
+   "volume": 5511
   },
   {
    "time": "13:15",
    "return_pct": 0.080877,
-   "z": 3.573637
+   "z": 3.5736,
+   "mid": 222.74,
+   "spread": 0.1143,
+   "removals": 33,
+   "volume": 802
   },
   {
    "time": "13:42",
    "return_pct": 0.221114,
-   "z": 4.15303
+   "z": 4.153,
+   "mid": 222.095,
+   "spread": 0.1508,
+   "removals": 68,
+   "volume": 1625
   },
   {
    "time": "14:17",
    "return_pct": 0.11992,
-   "z": 4.107061
+   "z": 4.1071,
+   "mid": 221.245,
+   "spread": 0.1017,
+   "removals": 32,
+   "volume": 1757
   },
   {
    "time": "14:41",
    "return_pct": 0.121816,
-   "z": 6.200411
+   "z": 6.2004,
+   "mid": 221.915,
+   "spread": 0.1295,
+   "removals": 41,
+   "volume": 1975
   },
   {
    "time": "15:47",
    "return_pct": -0.108519,
-   "z": -3.768957
+   "z": -3.769,
+   "mid": 220.92,
+   "spread": 0.0906,
+   "removals": 38,
+   "volume": 4822
   },
   {
    "time": "15:52",
    "return_pct": -0.151628,
-   "z": -3.1031
+   "z": -3.1031,
+   "mid": 220.6,
+   "spread": 0.0712,
+   "removals": 109,
+   "volume": 12963
   }
  ],
  "synthetic": {
   "time": "10:15",
   "added_pp": 1.0,
-  "original_z": 0.027101236489609975,
-  "synthetic_z": 13.677071278906476,
+  "original_z": 0.027101,
+  "synthetic_z": 13.677071,
   "detected": true
  },
  "sensitivity": [
   {
    "time": "10:15",
    "added_pp": 0.1,
-   "original_return_pct": 0.0089,
-   "original_z": 0.0271,
-   "synthetic_return_pct": 0.1089,
-   "synthetic_z": 1.3921,
+   "original_return_pct": 0.008943,
+   "original_z": 0.027101,
+   "synthetic_return_pct": 0.108943,
+   "synthetic_z": 1.392098,
    "detected": false
   },
   {
    "time": "10:15",
    "added_pp": -0.1,
-   "original_return_pct": 0.0089,
-   "original_z": 0.0271,
-   "synthetic_return_pct": -0.0911,
-   "synthetic_z": -1.3379,
+   "original_return_pct": 0.008943,
+   "original_z": 0.027101,
+   "synthetic_return_pct": -0.091057,
+   "synthetic_z": -1.337896,
    "detected": false
   },
   {
    "time": "10:15",
    "added_pp": 0.25,
-   "original_return_pct": 0.0089,
-   "original_z": 0.0271,
-   "synthetic_return_pct": 0.2589,
-   "synthetic_z": 3.4396,
+   "original_return_pct": 0.008943,
+   "original_z": 0.027101,
+   "synthetic_return_pct": 0.258943,
+   "synthetic_z": 3.439594,
    "detected": true
   },
   {
    "time": "10:15",
    "added_pp": -0.25,
-   "original_return_pct": 0.0089,
-   "original_z": 0.0271,
-   "synthetic_return_pct": -0.2411,
-   "synthetic_z": -3.3854,
+   "original_return_pct": 0.008943,
+   "original_z": 0.027101,
+   "synthetic_return_pct": -0.241057,
+   "synthetic_z": -3.385391,
    "detected": true
   },
   {
    "time": "15:15",
    "added_pp": 0.1,
-   "original_return_pct": -0.0542,
-   "original_z": -0.9754,
-   "synthetic_return_pct": 0.0458,
-   "synthetic_z": 0.5496,
+   "original_return_pct": -0.054221,
+   "original_z": -0.975369,
+   "synthetic_return_pct": 0.045779,
+   "synthetic_z": 0.549585,
    "detected": false
   },
   {
    "time": "15:15",
    "added_pp": -0.1,
-   "original_return_pct": -0.0542,
-   "original_z": -0.9754,
-   "synthetic_return_pct": -0.1542,
-   "synthetic_z": -2.5003,
+   "original_return_pct": -0.054221,
+   "original_z": -0.975369,
+   "synthetic_return_pct": -0.154221,
+   "synthetic_z": -2.500323,
    "detected": false
   },
   {
    "time": "15:15",
    "added_pp": 0.25,
-   "original_return_pct": -0.0542,
-   "original_z": -0.9754,
-   "synthetic_return_pct": 0.1958,
-   "synthetic_z": 2.837,
+   "original_return_pct": -0.054221,
+   "original_z": -0.975369,
+   "synthetic_return_pct": 0.195779,
+   "synthetic_z": 2.837015,
    "detected": false
   },
   {
    "time": "15:15",
    "added_pp": -0.25,
-   "original_return_pct": -0.0542,
-   "original_z": -0.9754,
-   "synthetic_return_pct": -0.3042,
-   "synthetic_z": -4.7878,
+   "original_return_pct": -0.054221,
+   "original_z": -0.975369,
+   "synthetic_return_pct": -0.304221,
+   "synthetic_z": -4.787753,
    "detected": true
   }
  ]
