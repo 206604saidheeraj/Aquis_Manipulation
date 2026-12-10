@@ -4,7 +4,7 @@ name: Update sentiment data
 # and commits the results. GitHub Pages then republishes the dashboard with the new data.
 on:
   schedule:
-    - cron: "0 * * * *"   # every 6 hours (UTC). Change as needed.
+    - cron: "0 * * * *"   # every 1 hours (UTC). Change as needed.
   workflow_dispatch:         # "Run workflow" button in the Actions tab
 
 permissions:
