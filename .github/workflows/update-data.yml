@@ -4,7 +4,7 @@ name: Update sentiment data
 # and commits the results. GitHub Pages then republishes the dashboard with the new data.
 on:
   schedule:
-    - cron: "0 * * * *"   # every 1 hours (UTC). Change as needed.
+    - cron: "17 * * * *"   # every 1 hours (UTC). Change as needed.
   workflow_dispatch:         # "Run workflow" button in the Actions tab
 
 permissions:
@@ -19,15 +19,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: pip
 
       - name: Cache the FinBERT model
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.cache/huggingface
           key: hf-prosusai-finbert-v1
