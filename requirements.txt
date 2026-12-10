@@ -1,0 +1,11 @@
+# Pipeline
+requests>=2.31
+numpy>=1.24
+pandas>=2.0
+vaderSentiment>=3.3.2
+transformers>=4.40
+torch>=2.1
+
+# Live backend
+fastapi>=0.110
+uvicorn[standard]>=0.29

@@ -1,0 +1,76 @@
+name: Update sentiment data
+
+# Runs the pipeline (Finnhub -> VADER -> FinBERT -> SQLite/CSV -> docs/data/news.json)
+# and commits the results. GitHub Pages then republishes the dashboard with the new data.
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours (UTC). Change as needed.
+  workflow_dispatch:         # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sentiment-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Cache the FinBERT model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-prosusai-finbert-v1
+
+      - name: Install dependencies
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Run the pipeline
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python -m backend.pipeline
+
+      - name: Run the LOBSTER analysis (only if LOBSTER files are in data/lobster)
+        run: |
+          if ls data/lobster/*_message_*.csv >/dev/null 2>&1; then
+            python -m backend.lobster
+          else
+            echo "No LOBSTER files in data/lobster, skipping."
+          fi
+
+      - name: Commit new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          if git diff --cached --quiet; then
+            echo "No new data."
+          else
+            git commit -m "Update sentiment data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
+
+      # Safety net: if the repo is private, Vercel's free plan may skip commits made by this bot.
+      # Add a Vercel deploy hook URL as the VERCEL_DEPLOY_HOOK secret and this step redeploys the site.
+      # Without that secret this step does nothing.
+      - name: Tell Vercel to redeploy (only if VERCEL_DEPLOY_HOOK is set)
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
+            curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" >/dev/null && echo "Vercel redeploy triggered."
+          else
+            echo "No VERCEL_DEPLOY_HOOK secret set, skipping."
+          fi
