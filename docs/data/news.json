@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T03:00:23+00:00",
+  "generated_at": "2026-12-11T04:57:07+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 238,
+  "total_articles": 244,
   "runs": [
+   {
+    "collected_at": "2026-12-11T04:57:07+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-11T03:00:23+00:00",
     "count": 5
@@ -3869,6 +3873,102 @@
    "finbert_confidence": 0.974,
    "models_agree": 0,
    "collected_at": "2026-12-11T03:00:23+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+   "summary": "2026 marked the global market-cap leaderboard undergoing a seismic transformation. Public markets welcomed two of the most closely watched private businesses through blockbuster listings from a leading AI lab and a prominent space-launch company. Backed by a leadership transition, a consumer-electronics giant surpassed the $5 trillion mark. It also reclaimed the #1 spot on the […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1e78a129ee88f1ee1eaa837038f3f592281aa64aed6cc44877a181b46cd84edc",
+   "published_utc": "2026-12-11T02:45:57+00:00",
+   "sentiment_text": "2026 marked the global market-cap leaderboard undergoing a seismic transformation. Public markets welcomed two of the most closely watched private businesses through blockbuster listings from a leading AI lab and a prominent space-launch company. Backed by a leadership transition, a consumer-electronics giant surpassed the $5 trillion mark. It also reclaimed the #1 spot on the […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8271,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.866,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T04:57:07+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says",
+   "summary": "Quick Read Some wealthy families spend seven figures on educational support, with teams of tutors and counselors working with children from seventh grade onward. Ramit Sethi questions why parents prioritize fast food and online shopping while rarely mentioning their children’s...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9cc0edd9350903a219cb55a2bc9e517a810212f2a38c3da1e541b1f3b6d13618",
+   "published_utc": "2026-12-11T02:00:06+00:00",
+   "sentiment_text": "Quick Read Some wealthy families spend seven figures on educational support, with teams of tutors and counselors working with children from seventh grade onward. Ramit Sethi questions why parents prioritize fast food and online shopping while rarely mentioning their children’s...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6369,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.914,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T04:57:07+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "How the Fed just crushed the stock market",
+   "summary": "If you're looking for the core reason stocks are getting clobbered today, start with the Fed.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2c74a9e3aff62aa3cccd98e9f72220ef064813549bef5a8cbc5dfcdb480d98a4",
+   "published_utc": "2026-12-10T20:29:30+00:00",
+   "sentiment_text": "If you're looking for the core reason stocks are getting clobbered today, start with the Fed.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.868,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T04:57:07+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen Before,” Says Schwab’s Gordon. Can Nvidia Deliver?",
+   "summary": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia (NVDA) to roughly double its normalized EPS this fiscal year before growing another 72% the following year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e4a174f1d5649aa4dc875577d88086f739807835c0f0d34cee100c6254a1a3ab",
+   "published_utc": "2026-12-11T03:40:11+00:00",
+   "sentiment_text": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia (NVDA) to roughly double its normalized EPS this fiscal year before growing another 72% the following year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.95,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T04:57:07+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Tech leads fresh rout across Asian markets as AI fears grow",
+   "summary": "Technology led sharp losses across Asian markets Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contemplating the prospect of more rate hikes after key data showed consumer price inflation remained well above the Fed's two percent target.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f7268429f539a70a71bd0fea7671a1d043094b7c6119e8828bfef3df116216b6",
+   "published_utc": "2026-12-11T02:40:52+00:00",
+   "sentiment_text": "Technology led sharp losses across Asian markets Friday as investors once again questioned the outlook for the AI buildout, while contemplating more US interest rate hikes in the new year.Investors were also contemplating the prospect of more rate hikes after key data showed consumer price inflation remained well above the Fed's two percent target.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.539,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.961,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T04:57:07+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel Has Not Yet Turned The Corner",
+   "summary": "Intel's server gains reflect 54% higher processor prices and roughly 10% unit growth, against a $1.9 billion Q3 foundry loss and 40x forward earnings.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=de9b8fb5a013214840f773bf31e1848d148a48c03a30f236fc79e9285708c22a",
+   "published_utc": "2026-12-10T23:31:24+00:00",
+   "sentiment_text": "Intel's server gains reflect 54% higher processor prices and roughly 10% unit growth, against a $1.9 billion Q3 foundry loss and 40x forward earnings.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.896,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T04:57:07+00:00"
   }
  ]
 }
