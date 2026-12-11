@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T06:54:31+00:00",
+  "generated_at": "2026-12-11T09:11:11+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 248,
+  "total_articles": 249,
   "runs": [
+   {
+    "collected_at": "2026-12-11T09:11:11+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-11T06:54:31+00:00",
     "count": 4
@@ -4037,6 +4041,22 @@
    "finbert_confidence": 0.94,
    "models_agree": 1,
    "collected_at": "2026-12-11T06:54:31+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+   "summary": "Insulet recently added Tara Bunch and Patrick Spence as independent directors, bringing experience from Airbnb, Apple, Sonos, BlackBerry, Snap, Royal Caribbean and Vanguard to its board. The mix of large-scale consumer technology, digital ecosystems and risk oversight experience directly relates to how Insulet manages Omnipod growth, customer support and product reliability. We will now look at how Insulet's investment narrative might shift as these consumer technology leaders join its...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=746ddc0a524754763a3fc0bc00976e6b20ba7e1086fa768fb7269b3d19e217ce",
+   "published_utc": "2026-12-11T07:17:04+00:00",
+   "sentiment_text": "Insulet recently added Tara Bunch and Patrick Spence as independent directors, bringing experience from Airbnb, Apple, Sonos, BlackBerry, Snap, Royal Caribbean and Vanguard to its board. The mix of large-scale consumer technology, digital ecosystems and risk oversight experience directly relates to how Insulet manages Omnipod growth, customer support and product reliability. We will now look at how Insulet's investment narrative might shift as these consumer technology leaders join its...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6597,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.841,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T09:11:11+00:00"
   }
  ]
 }
