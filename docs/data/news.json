@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T04:57:07+00:00",
+  "generated_at": "2026-12-11T06:54:31+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 244,
+  "total_articles": 248,
   "runs": [
+   {
+    "collected_at": "2026-12-11T06:54:31+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-11T04:57:07+00:00",
     "count": 6
@@ -3969,6 +3973,70 @@
    "finbert_confidence": 0.896,
    "models_agree": 1,
    "collected_at": "2026-12-11T04:57:07+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Large Cap Growth Outlook: Positioning For Stabilization",
+   "summary": "Large-cap growth weighs strong AI demand against 2026 volatility; the 2027 buildout hinges on policy and financing, with tech at 50% of the Russell 1000...",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=f833214fa8e138cf085cd421fb9d7c7c36439ecaa7cf776bcaff1d72ec118ccc",
+   "published_utc": "2026-12-11T00:43:32+00:00",
+   "sentiment_text": "Large-cap growth weighs strong AI demand against 2026 volatility; the 2027 buildout hinges on policy and financing, with tech at 50% of the Russell 1000...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6597,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.784,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T06:54:31+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Top 50 High-Quality Dividend Growth Stocks For December 2026",
+   "summary": "The bull case for 50 dividend-growth stocks: all projects at least 10% returns, and 30 appear undervalued; the group trails SCHD since January 2025.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=3bbddccdd3636ba244a3bf482ace73f017ce196fb15892857cddb260a2dde586",
+   "published_utc": "2026-12-11T01:05:48+00:00",
+   "sentiment_text": "The bull case for 50 dividend-growth stocks: all projects at least 10% returns, and 30 appear undervalued; the group trails SCHD since January 2025.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.466,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T06:54:31+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
+   "summary": "N-able, Inc. has made Cove Data Protection for Google Workspace generally available, allowing managed service providers and IT teams to protect Gmail, Drive, Calendar, and Contacts from a single cloud-native backup dashboard alongside Microsoft 365, servers, and workstations. The launch gives N-able a broader data protection footprint across major productivity suites and endpoints. This can matter for shifting more recurring revenue toward security operations and backup services that...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3a4b0e39457b7a1cd9000a311495c79de839f6e69c8e6f3596129b9af5ed87d0",
+   "published_utc": "2026-12-11T06:23:43+00:00",
+   "sentiment_text": "N-able, Inc. has made Cove Data Protection for Google Workspace generally available, allowing managed service providers and IT teams to protect Gmail, Drive, Calendar, and Contacts from a single cloud-native backup dashboard alongside Microsoft 365, servers, and workstations. The launch gives N-able a broader data protection footprint across major productivity suites and endpoints. This can matter for shifting more recurring revenue toward security operations and backup services that...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.575,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T06:54:31+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "'Broke This Promise': Google Engineer Quits After 14 Years Over Abandoned Pledge on AI Weapons Ban",
+   "summary": "A longtime Alphabet Inc.’s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google engineer has resigned over concerns that the tech giant is prioritizing increasingly advanced AI systems over safety, while abandoning earlier restrictions on AI-powered weapons. Google Engineer Raises Concerns Over AI Safety On Thursday, Jeff Klingner, who spent 14 years at Google, announced his resignation, citing the company’s decision to move away from its earlier AI weapons restrictions and what he described as the dangerous spe",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8223a4b6e51dd0eba132e9c8d08e97d0bcbc94afef9ea5b3cbb93be3259bda74",
+   "published_utc": "2026-12-11T04:58:55+00:00",
+   "sentiment_text": "A longtime Alphabet Inc.’s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google engineer has resigned over concerns that the tech giant is prioritizing increasingly advanced AI systems over safety, while abandoning earlier restrictions on AI-powered weapons. Google Engineer Raises Concerns Over AI Safety On Thursday, Jeff Klingner, who spent 14 years at Google, announced his resignation, citing the company’s decision to move away from its earlier AI weapons restrictions and what he described as the dangerous spe",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.7964,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.94,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T06:54:31+00:00"
   }
  ]
 }
