@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T09:11:11+00:00",
+  "generated_at": "2026-12-11T10:56:41+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 249,
+  "total_articles": 253,
   "runs": [
+   {
+    "collected_at": "2026-12-11T10:56:41+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-11T09:11:11+00:00",
     "count": 1
@@ -4057,6 +4061,70 @@
    "finbert_confidence": 0.841,
    "models_agree": 0,
    "collected_at": "2026-12-11T09:11:11+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+   "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f0bc43d7b1a800a4e2c72be0c1b3495a7f3869bb00ae38f013b8ce60faf90d84",
+   "published_utc": "2026-12-11T09:32:09+00:00",
+   "sentiment_text": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5719,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.957,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T10:56:41+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
+   "summary": "The Nasdaq's slide has made these two AI leaders cheaper.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1ae09291d606a4dca697fa95d0c8af7bc87bc37dd07ed8a8fa420da3d64a306d",
+   "published_utc": "2026-12-11T09:15:02+00:00",
+   "sentiment_text": "The Nasdaq's slide has made these two AI leaders cheaper.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.404,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T10:56:41+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "“We Prefer Broadcom,” Says Gil Luria: It Doubled Revenue and Will “Double Their Revenue Again”",
+   "summary": "Key TakeawaysBroadcom’s revenue rose 97% last quarter, and it guides to 100% growth this quarter. Gil Luria prefers Broadcom to Nvidia, which disclosed three federal investigations.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=033587d5f157f9cf95e592bc89b30620edf17ffd108125e248ee873db60b70c3",
+   "published_utc": "2026-12-11T05:05:15+00:00",
+   "sentiment_text": "Key TakeawaysBroadcom’s revenue rose 97% last quarter, and it guides to 100% growth this quarter. Gil Luria prefers Broadcom to Nvidia, which disclosed three federal investigations.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.791,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T10:56:41+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft Is Down 8% in a Year. Is It Time to Sell, or Load Up?",
+   "summary": "Key TakeawaysMicrosoft is down 7. 7% in a year and 21% below its Nov.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b7920c6732dfd242bc79294108b4a6a59d25605ea08a83b7b0b18fc2a01bc9c7",
+   "published_utc": "2026-12-11T01:12:04+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft is down 7. 7% in a year and 21% below its Nov.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.975,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T10:56:41+00:00"
   }
  ]
 }
