@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T00:23:47+00:00",
+  "generated_at": "2026-12-11T03:00:23+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 233,
+  "total_articles": 238,
   "runs": [
+   {
+    "collected_at": "2026-12-11T03:00:23+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-11T00:23:47+00:00",
     "count": 14
@@ -3785,6 +3789,86 @@
    "finbert_confidence": 0.938,
    "models_agree": 0,
    "collected_at": "2026-12-11T00:23:47+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+   "summary": "Silicon Labs recently expanded its Renode based Virtual Hardware simulation for EFR32xG24, EFR32xG26, and SiXG301 devices and launched BG24 and BG27 Find Ecosystem solutions certified for Apple Find My, with support for Google's Find Hub planned. The combination of virtual device testing and Find Ecosystem location products gives Silicon Labs a broader toolkit to reduce development friction and help OEMs plug into large consumer networks without building their own backends. We will now look...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0dc5255ca847fe77c3dc137dfe14373a188ca1f51b5fcba28225afefec04206a",
+   "published_utc": "2026-12-11T01:23:50+00:00",
+   "sentiment_text": "Silicon Labs recently expanded its Renode based Virtual Hardware simulation for EFR32xG24, EFR32xG26, and SiXG301 devices and launched BG24 and BG27 Find Ecosystem solutions certified for Apple Find My, with support for Google's Find Hub planned. The combination of virtual device testing and Find Ecosystem location products gives Silicon Labs a broader toolkit to reduce development friction and help OEMs plug into large consumer networks without building their own backends. We will now look...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.765,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.598,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T03:00:23+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+   "summary": "Apple's stock has gotten pricey in 2026.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=22e6b27eccb774ae3808d4491c911ccafcf020fd4337eea7301db0e7c1a8a244",
+   "published_utc": "2026-12-11T00:20:02+00:00",
+   "sentiment_text": "Apple's stock has gotten pricey in 2026.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.902,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T03:00:23+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
+   "summary": "The tech sell-off has created some intriguing bargains, and one investment manager’s favorite AI plays may surprise investors.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3fb716dc9712fb4592ab0891991f0c7360c5d4bbcc0938e049e48ab429e3e24d",
+   "published_utc": "2026-12-11T01:24:29+00:00",
+   "sentiment_text": "The tech sell-off has created some intriguing bargains, and one investment manager’s favorite AI plays may surprise investors.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7964,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.757,
+   "models_agree": 1,
+   "collected_at": "2026-12-11T03:00:23+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+   "summary": "Constellation's nuclear deals with Microsoft and Meta stand against GE Vernova's turbines and grid gear, which help generate about 25% of the world's electricity.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3f5b1a7c1d42f86614ef1deddbca45b0acc9fe2d6b37a899a605445461976925",
+   "published_utc": "2026-12-11T00:54:32+00:00",
+   "sentiment_text": "Constellation's nuclear deals with Microsoft and Meta stand against GE Vernova's turbines and grid gear, which help generate about 25% of the world's electricity.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.688,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T03:00:23+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Is Intel (INTC) Expensive On Its AI Data Collaboration News?",
+   "summary": "Intel (INTC) is back in focus after Duality Technologies announced a three way collaboration with Intel and Red Hat to support stricter control of sensitive AI data, models, and workloads across different computing environments. Intel's share price has been under pressure despite the AI headlines, with the stock falling 7.42% over the last day and 15.51% across the past week. This has contributed to a 48.24% decline in the 90-day share price return, even as the year-to-date share price return...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d5a7e810999d3490b00c2e72372374d990693208767070452a80929244c78a36",
+   "published_utc": "2026-12-11T01:18:37+00:00",
+   "sentiment_text": "Intel (INTC) is back in focus after Duality Technologies announced a three way collaboration with Intel and Red Hat to support stricter control of sensitive AI data, models, and workloads across different computing environments. Intel's share price has been under pressure despite the AI headlines, with the stock falling 7.42% over the last day and 15.51% across the past week. This has contributed to a 48.24% decline in the 90-day share price return, even as the year-to-date share price return...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6705,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.974,
+   "models_agree": 0,
+   "collected_at": "2026-12-11T03:00:23+00:00"
   }
  ]
 }
