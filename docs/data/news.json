@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T05:50:16+00:00",
+  "generated_at": "2026-12-12T07:56:48+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 407,
+  "total_articles": 410,
   "runs": [
+   {
+    "collected_at": "2026-12-12T07:56:48+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-12T05:50:16+00:00",
     "count": 4
@@ -6629,6 +6633,54 @@
    "finbert_confidence": 0.654,
    "models_agree": 0,
    "collected_at": "2026-12-12T05:50:16+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+   "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=54876dc7cd594323cb3d542e02391197a14942a6c04a20ccae3e28b14f050d41",
+   "published_utc": "2026-12-12T05:57:57+00:00",
+   "sentiment_text": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3182,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.966,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T07:56:48+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade)",
+   "summary": "The bear case on Microsoft (MSFT) stock: Azure's global cloud share fell from 20% to 19%, while Copilot seats account for just 6% of Office 365 seats.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=bedf864eccfa09fc693ef44af7ebb8a96afa10b1d737b9d979bd22e9d4daff02",
+   "published_utc": "2026-12-12T02:29:31+00:00",
+   "sentiment_text": "The bear case on Microsoft (MSFT) stock: Azure's global cloud share fell from 20% to 19%, while Copilot seats account for just 6% of Office 365 seats.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.975,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T07:56:48+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Math Is Hard, Unless You're Claude",
+   "summary": "Wall Street and Silicon Valley have been having two entirely different conversations about AI in the past couple months.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=a8a67925146f9bcf95dcd961077b1d46948e9f8b8aa692ed87911e60e1557055",
+   "published_utc": "2026-12-12T00:30:00+00:00",
+   "sentiment_text": "Wall Street and Silicon Valley have been having two entirely different conversations about AI in the past couple months.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.708,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T07:56:48+00:00"
   }
  ]
 }
