@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T09:42:07+00:00",
+  "generated_at": "2026-12-12T11:25:24+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 412,
+  "total_articles": 418,
   "runs": [
+   {
+    "collected_at": "2026-12-12T11:25:24+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-12T09:42:07+00:00",
     "count": 2
@@ -6717,6 +6721,102 @@
    "finbert_confidence": 0.857,
    "models_agree": 0,
    "collected_at": "2026-12-12T09:42:07+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+   "summary": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler’s Michael Kantrowitz was introduced on CNBC as saying the AI trade’s best days are behind it. Much of that pessimism is already in the price, since Nvidia trades at 8.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ef4d4322ea4b5ef2a837fdd10e9e090361a3b76c81ec869be8eeb6689524f65c",
+   "published_utc": "2026-12-12T08:36:09+00:00",
+   "sentiment_text": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler’s Michael Kantrowitz was introduced on CNBC as saying the AI trade’s best days are behind it. Much of that pessimism is already in the price, since Nvidia trades at 8.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.972,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T11:25:24+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+   "summary": "Apple is making some smart moves, but its shares look pricey.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=32eea7da6b765eed706c5cd762473d0206b070e6b1282f131b2c5b8317b17b96",
+   "published_utc": "2026-12-12T09:35:02+00:00",
+   "sentiment_text": "Apple is making some smart moves, but its shares look pricey.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5647,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.791,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T11:25:24+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet Will “Do Well if AI Decelerates” Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
+   "summary": "Key TakeawaysAlphabet’s free cash flow turned negative in Q2 2026 for the first time as a public company. D.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0c6944abc41160c012027239874f6b7d3b4679c6b125d004be65c0d3efa4cf5f",
+   "published_utc": "2026-12-12T03:15:14+00:00",
+   "sentiment_text": "Key TakeawaysAlphabet’s free cash flow turned negative in Q2 2026 for the first time as a public company. D.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1027,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.949,
+   "models_agree": 1,
+   "collected_at": "2026-12-12T11:25:24+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
+   "summary": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=51f1c5c7218f83a3a327515f24cb17e15bc5e4f50e74a7a859453bf2053be162",
+   "published_utc": "2026-12-12T08:16:15+00:00",
+   "sentiment_text": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1027,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.937,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T11:25:24+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+   "summary": "Both pitch AI to large enterprises, but one has swung to profitability while the other still burns cash.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=dec5a2f8a26c324873831d74bf4e9d996b79ea570e05d706e693d163fe295b63",
+   "published_utc": "2026-12-12T00:29:43+00:00",
+   "sentiment_text": "Both pitch AI to large enterprises, but one has swung to profitability while the other still burns cash.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3919,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.716,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T11:25:24+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+   "summary": "On its worst day this year, the chip stock opened 26% lower and kept falling.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a60c4ee13e7bb87bb2743929ebbdd24aff7e0c38be155a1486639b493af9aa3d",
+   "published_utc": "2026-12-12T09:01:02+00:00",
+   "sentiment_text": "On its worst day this year, the chip stock opened 26% lower and kept falling.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.7845,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.975,
+   "models_agree": 1,
+   "collected_at": "2026-12-12T11:25:24+00:00"
   }
  ]
 }
