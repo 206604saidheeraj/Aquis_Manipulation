@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T07:56:48+00:00",
+  "generated_at": "2026-12-12T09:42:07+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 410,
+  "total_articles": 412,
   "runs": [
+   {
+    "collected_at": "2026-12-12T09:42:07+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-12T07:56:48+00:00",
     "count": 3
@@ -6681,6 +6685,38 @@
    "finbert_confidence": 0.708,
    "models_agree": 0,
    "collected_at": "2026-12-12T07:56:48+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Broadcom: A Dividend Growth Machine Coming For Nvidia",
+   "summary": "The bull case for Broadcom (AVGO) stock: AI growth supports dividend growth at 16.4x forward non-GAAP earnings; financing guarantees could reach $50B by FY2027.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=7a044dcd005d8f8f61679d6620e035bd106835bf9fbc93ddb500270be8464a9b",
+   "published_utc": "2026-12-12T04:22:08+00:00",
+   "sentiment_text": "The bull case for Broadcom (AVGO) stock: AI growth supports dividend growth at 16.4x forward non-GAAP earnings; financing guarantees could reach $50B by FY2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7783,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.93,
+   "models_agree": 1,
+   "collected_at": "2026-12-12T09:42:07+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "S&P 500 Most Active Stocks in the Latest Session: Volume Leaders",
+   "summary": "S&P 500 most active stocks ranked by share volume in the latest session, with price moves for NVDA, SNDK, HBAN, INTC, F, NFLX, MU, AVGO, GOOGL and BAC.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=faffe417267f764ec2bdb77ec32b5351c6a401fe14e3d259769102eebe9a7639",
+   "published_utc": "2026-12-11T19:05:42+00:00",
+   "sentiment_text": "S&P 500 most active stocks ranked by share volume in the latest session, with price moves for NVDA, SNDK, HBAN, INTC, F, NFLX, MU, AVGO, GOOGL and BAC.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6361,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.857,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T09:42:07+00:00"
   }
  ]
 }
