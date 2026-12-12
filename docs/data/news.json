@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T19:32:31+00:00",
+  "generated_at": "2026-12-12T21:26:56+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 471,
+  "total_articles": 474,
   "runs": [
+   {
+    "collected_at": "2026-12-12T21:26:56+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-12T19:32:31+00:00",
     "count": 12
@@ -7681,6 +7685,54 @@
    "finbert_confidence": 0.881,
    "models_agree": 1,
    "collected_at": "2026-12-12T19:32:31+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
+   "summary": "\"The bottom line is that pricier financing through wider credit spreads may soon force a slowdown in AI capex.\"",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2cbc217e349738c1f4f2b5c13fab9f89bbe5cf5b1ec6d14021a142443f14a32d",
+   "published_utc": "2026-12-12T16:49:00+00:00",
+   "sentiment_text": "\"The bottom line is that pricier financing through wider credit spreads may soon force a slowdown in AI capex.\"",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.963,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T21:26:56+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
+   "summary": "On April 20, 2020, West Texas Intermediate crude briefly traded below zero as COVID-19 lockdowns erased fuel demand and storage tanks ran out of room. Energy stocks looked untouchable. A few months later, in Q3 2020, Warren Buffett's Berkshire Hathaway (NYSE:BRK-B) began quietly building a stake in Chevron (NYSE:CVX). Berkshire still holds it. As of […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=51582785724526d1121fa0d40943befdafd6d374467dc6f8a64c1b13d0af4407",
+   "published_utc": "2026-12-12T19:49:13+00:00",
+   "sentiment_text": "On April 20, 2020, West Texas Intermediate crude briefly traded below zero as COVID-19 lockdowns erased fuel demand and storage tanks ran out of room. Energy stocks looked untouchable. A few months later, in Q3 2020, Warren Buffett's Berkshire Hathaway (NYSE:BRK-B) began quietly building a stake in Chevron (NYSE:CVX). Berkshire still holds it. As of […]",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4767,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.853,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T21:26:56+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Losing Control of AI Is “No Longer a Theoretical Risk,” Says Microsoft’s Brad Smith. Rules Are Coming for Microsoft Too",
+   "summary": "Key TakeawaysMicrosoft President Brad Smith said losing human control over AI is now a practical problem, and Microsoft wants lawmakers to set AI safety rules as soon as the first half of 2027. Microsoft’s own proposal would reach its cloud, the OpenAI and Anthropic models it sells, and its own AI agents.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9a898ec971aeea4a4e718612e4e205ea0d9b196fa0a237d3d740e1b3c0682774",
+   "published_utc": "2026-12-12T19:20:43+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft President Brad Smith said losing human control over AI is now a practical problem, and Microsoft wants lawmakers to set AI safety rules as soon as the first half of 2027. Microsoft’s own proposal would reach its cloud, the OpenAI and Anthropic models it sells, and its own AI agents.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.34,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.903,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T21:26:56+00:00"
   }
  ]
 }
