@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T02:05:22+00:00",
+  "generated_at": "2026-12-12T03:48:06+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 398,
+  "total_articles": 403,
   "runs": [
+   {
+    "collected_at": "2026-12-12T03:48:06+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-12T02:05:22+00:00",
     "count": 11
@@ -6477,6 +6481,86 @@
    "finbert_confidence": 0.926,
    "models_agree": 0,
    "collected_at": "2026-12-12T02:05:22+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Tracking Stanley Druckenmiller's Duquesne Family Office Portfolio - Q3 2026 Update",
+   "summary": "Duquesneâs Q3 2026 13F portfolio fell from $5.21B to $4.47B, led by Natera at 17%; Seagate became a top-three stake at approximately 9%.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=54277510aad1f57299a54fa7e1c57beaff6fb291096acf871ddd17e5e130b29f",
+   "published_utc": "2026-12-11T22:27:43+00:00",
+   "sentiment_text": "Duquesneâs Q3 2026 13F portfolio fell from $5.21B to $4.47B, led by Natera at 17%; Seagate became a top-three stake at approximately 9%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.974,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T03:48:06+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "ACV: Expect Continued Weakness Among Many Of The Fund's Holdings",
+   "summary": "Virtus Diversified Income & Convertible Fund's 12.08% yield and 8.92% NAV discount contrast with losses that may threaten payout coverage.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=a4adc6eb9942bd18d3cb5857091debf1dd63a6d72bff597befeb61ce5b324426",
+   "published_utc": "2026-12-11T22:23:23+00:00",
+   "sentiment_text": "Virtus Diversified Income & Convertible Fund's 12.08% yield and 8.92% NAV discount contrast with losses that may threaten payout coverage.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.6486,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.959,
+   "models_agree": 1,
+   "collected_at": "2026-12-12T03:48:06+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Anthropic is winning as cracks emerge in the AI boom",
+   "summary": "Anthropic (ANT) is emerging as the apparent winner of the AI race, with Dario Amodei named TIME's Person of the Year, a record-setting IPO and Washington increasingly aligned with the company's positions on AI and chip exports. Meanwhile, OpenAI (OPAI.PVT) is facing delays and fundraising challenges, as mounting debt and infrastructure pressures raise questions about the financial foundations of the AI boom. As Anthropic (ANT) gains influence, concerns are growing about how much power is concentrated in a handful of AI companies. Former Justice Department antitrust chief Jonathan Kanter joins Deirdre Bosa to discuss whether the industry's rapid consolidation could create the next big competition battle.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=284278d9e38d4c5dd8456180ad3a573e69578bb9522e54ea5c9ae72d18d6cc12",
+   "published_utc": "2026-12-11T22:13:10+00:00",
+   "sentiment_text": "Anthropic (ANT) is emerging as the apparent winner of the AI race, with Dario Amodei named TIME's Person of the Year, a record-setting IPO and Washington increasingly aligned with the company's positions on AI and chip exports. Meanwhile, OpenAI (OPAI.PVT) is facing delays and fundraising challenges, as mounting debt and infrastructure pressures raise questions about the financial foundations of the AI boom. As Anthropic (ANT) gains influence, concerns are growing about how much power is concentrated in a handful of AI companies. Former Justice Department antitrust chief Jonathan Kanter joins Deirdre Bosa to discuss whether the industry's rapid consolidation could create the next big competition battle.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.743,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.821,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T03:48:06+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+   "summary": "Gadgets prices are higher this holiday shopping season thanks to AI.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4363f46a2d149465a77a05b901ecb882642673f8e5642df149c5633823dc7f4d",
+   "published_utc": "2026-12-11T20:39:25+00:00",
+   "sentiment_text": "Gadgets prices are higher this holiday shopping season thanks to AI.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7206,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.939,
+   "models_agree": 1,
+   "collected_at": "2026-12-12T03:48:06+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
+   "summary": "Intel’s fair value estimate has been adjusted slightly lower, moving from US$90.65 to US$88.71, which may catch your eye if you track valuation targets closely. This refinement lines up with a mixed analyst narrative, where optimism around data center and AI potential is balanced by concerns over PCs, supply and foundry execution that feed into more restrained price targets. As you read on, you will see how this evolving story shapes expectations and how to keep up with the shifts in Intel’s...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ed19e0399184b0f536669fd612df592c09b27451851b816d0d959b43ee3fa12a",
+   "published_utc": "2026-12-12T00:15:46+00:00",
+   "sentiment_text": "Intel’s fair value estimate has been adjusted slightly lower, moving from US$90.65 to US$88.71, which may catch your eye if you track valuation targets closely. This refinement lines up with a mixed analyst narrative, where optimism around data center and AI potential is balanced by concerns over PCs, supply and foundry execution that feed into more restrained price targets. As you read on, you will see how this evolving story shapes expectations and how to keep up with the shifts in Intel’s...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7425,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.745,
+   "models_agree": 0,
+   "collected_at": "2026-12-12T03:48:06+00:00"
   }
  ]
 }
