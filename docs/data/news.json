@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T03:03:04+00:00",
+  "generated_at": "2026-12-13T05:13:42+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 482,
+  "total_articles": 484,
   "runs": [
+   {
+    "collected_at": "2026-12-13T05:13:42+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-13T03:03:04+00:00",
     "count": 1
@@ -7873,6 +7877,38 @@
    "finbert_confidence": 0.748,
    "models_agree": 0,
    "collected_at": "2026-12-13T03:03:04+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
+   "summary": "Buffett sold 75% of Berkshire's Apple stake, shares now worth about $240 billion, while Greg Abel has held on to the rest.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c311bd126a0e917a20572542c5576a3a2457575088b78fa8d88d3d60e1e170fb",
+   "published_utc": "2026-12-12T20:30:03+00:00",
+   "sentiment_text": "Buffett sold 75% of Berkshire's Apple stake, shares now worth about $240 billion, while Greg Abel has held on to the rest.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4767,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.951,
+   "models_agree": 0,
+   "collected_at": "2026-12-13T05:13:42+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "5 urgent governance challenges AI must answer",
+   "summary": "Investing.com -- Artificial intelligence development is increasingly outpacing existing governance frameworks, presenting five interconnected challenges that could shape the industry’s growth and investment outlook, according to Deutsche Bank.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0adc1705dc835a4f5009744cbd368731c1a8ad3e60635a4f2825576cd1e457f9",
+   "published_utc": "2026-12-13T03:04:46+00:00",
+   "sentiment_text": "Investing.com -- Artificial intelligence development is increasingly outpacing existing governance frameworks, presenting five interconnected challenges that could shape the industry’s growth and investment outlook, according to Deutsche Bank.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7184,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.602,
+   "models_agree": 0,
+   "collected_at": "2026-12-13T05:13:42+00:00"
   }
  ]
 }
