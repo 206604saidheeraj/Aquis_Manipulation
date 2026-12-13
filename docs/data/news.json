@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T21:19:13+00:00",
+  "generated_at": "2026-12-13T23:18:34+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 551,
+  "total_articles": 555,
   "runs": [
+   {
+    "collected_at": "2026-12-13T23:18:34+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-13T21:19:13+00:00",
     "count": 11
@@ -9009,6 +9013,70 @@
    "finbert_confidence": 0.911,
    "models_agree": 0,
    "collected_at": "2026-12-13T21:19:13+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right?",
+   "summary": "Key TakeawaysRBC Capital Markets’ Gerard Cassidy said on CNBC that consensus has the hyperscalers spending $1. 2 trillion next year, while JPMorgan forecasts about $1.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a53d7090bd6cdc9abbe141c7910e3dec0180524ec16d1412fb1d289c2a7ab993",
+   "published_utc": "2026-12-13T20:36:44+00:00",
+   "sentiment_text": "Key TakeawaysRBC Capital Markets’ Gerard Cassidy said on CNBC that consensus has the hyperscalers spending $1. 2 trillion next year, while JPMorgan forecasts about $1.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.719,
+   "models_agree": 1,
+   "collected_at": "2026-12-13T23:18:34+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
+   "summary": "Berkshire Hathaway's new team dumped Visa just before the stock took off, and a few other famous investors are piling in. Was the exit a smart read on hidden risks, or a costly misstep?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=55f61432b74fdd693fa23c5697f0c5fa48c29acf914274070f61467d1ea4ac62",
+   "published_utc": "2026-12-13T20:20:38+00:00",
+   "sentiment_text": "Berkshire Hathaway's new team dumped Visa just before the stock took off, and a few other famous investors are piling in. Was the exit a smart read on hidden risks, or a costly misstep?",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3612,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.698,
+   "models_agree": 0,
+   "collected_at": "2026-12-13T23:18:34+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "QUAL’s Quality Screen Left $52,380 of a $300,000 Position on the Table Against IVV Over 10 Years",
+   "summary": "A retiree picked the fund with the reassuring name and watched ten good years unfold. Yet a plain index fund quietly did better, and the reason has little to do with fees or the strength of the companies.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=882968f7b6cf8a5bf0f90e6d40cf33fa20509e05fc6f540459242369fb950953",
+   "published_utc": "2026-12-13T21:33:48+00:00",
+   "sentiment_text": "A retiree picked the fund with the reassuring name and watched ten good years unfold. Yet a plain index fund quietly did better, and the reason has little to do with fees or the strength of the companies.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8934,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.895,
+   "models_agree": 0,
+   "collected_at": "2026-12-13T23:18:34+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "If a Crash Hits in 2027, These 2 AI Stocks Are the First I'd Buy",
+   "summary": "A market crash could create rare opportunities to buy leading AI companies at attractive valuations. Microsoft and Broadcom would be at the top of my shopping list.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=110dd68075aba27eb5d20913722c736443efa92f4d2e9a6f7674b560e976138d",
+   "published_utc": "2026-12-13T20:23:02+00:00",
+   "sentiment_text": "A market crash could create rare opportunities to buy leading AI companies at attractive valuations. Microsoft and Broadcom would be at the top of my shopping list.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6908,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.769,
+   "models_agree": 0,
+   "collected_at": "2026-12-13T23:18:34+00:00"
   }
  ]
 }
