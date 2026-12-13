@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T09:56:55+00:00",
+  "generated_at": "2026-12-13T11:38:31+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 486,
+  "total_articles": 487,
   "runs": [
+   {
+    "collected_at": "2026-12-13T11:38:31+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-13T07:20:20+00:00",
     "count": 2
@@ -7945,6 +7949,22 @@
    "finbert_confidence": 0.602,
    "models_agree": 0,
    "collected_at": "2026-12-13T07:20:20+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+   "summary": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending nearly fivefold in four years, whileMeta Platforms (META) increased spending 87% in 2025.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3e3a4bd6213baea5cc2fb86c92f08e5a6755ad74b220689f9090459b39ac016c",
+   "published_utc": "2026-12-13T08:36:04+00:00",
+   "sentiment_text": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending nearly fivefold in four years, whileMeta Platforms (META) increased spending 87% in 2025.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3832,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.854,
+   "models_agree": 1,
+   "collected_at": "2026-12-13T11:38:31+00:00"
   }
  ]
 }
