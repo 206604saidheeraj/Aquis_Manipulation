@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T23:17:15+00:00",
+  "generated_at": "2026-12-13T00:27:38+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 478,
+  "total_articles": 481,
   "runs": [
+   {
+    "collected_at": "2026-12-13T00:27:38+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-12T23:17:15+00:00",
     "count": 4
@@ -7801,6 +7805,54 @@
    "finbert_confidence": 0.966,
    "models_agree": 1,
    "collected_at": "2026-12-12T23:17:15+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
+   "summary": "Key TakeawaysNvidia’s GAAP net income rose from $9. 75 billion in fiscal 2022 to $120.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f85ca23ce662e1c9de19ed927b02b6206a4bc444ef82f2d837890412e8f84ca5",
+   "published_utc": "2026-12-12T22:51:20+00:00",
+   "sentiment_text": "Key TakeawaysNvidia’s GAAP net income rose from $9. 75 billion in fiscal 2022 to $120.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.956,
+   "models_agree": 0,
+   "collected_at": "2026-12-13T00:27:38+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
+   "summary": "Alphabet (NasdaqGS:GOOGL) faces a proposed federal inquiry after Senator Richard Blumenthal challenged Google's AI use in school products. Blumenthal cited monopoly concerns over Google's education footprint and the lack of opt out options for AI tools in classrooms. Parent groups, members of Congress, and Google employees have raised objections to compulsory AI chatbot features in educational settings. The push for a federal review of Google's education AI approach comes alongside broader...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e80a08a27dbccffb3564e495a21b58b5a917b4567856dad79340f18aaec14b26",
+   "published_utc": "2026-12-12T23:11:57+00:00",
+   "sentiment_text": "Alphabet (NasdaqGS:GOOGL) faces a proposed federal inquiry after Senator Richard Blumenthal challenged Google's AI use in school products. Blumenthal cited monopoly concerns over Google's education footprint and the lack of opt out options for AI tools in classrooms. Parent groups, members of Congress, and Google employees have raised objections to compulsory AI chatbot features in educational settings. The push for a federal review of Google's education AI approach comes alongside broader...",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4019,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.592,
+   "models_agree": 1,
+   "collected_at": "2026-12-13T00:27:38+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift",
+   "summary": "Key TakeawaysEllen Hazen of FL Putnam expects hyperscaler capital spending to grow about 45% next year, to about $1. 1 trillion, after 110% growth this year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d3f0e0d036d885559e347640a7bddf2b01c949d91d22330bb7eca2f4a0632540",
+   "published_utc": "2026-12-12T15:24:50+00:00",
+   "sentiment_text": "Key TakeawaysEllen Hazen of FL Putnam expects hyperscaler capital spending to grow about 45% next year, to about $1. 1 trillion, after 110% growth this year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.948,
+   "models_agree": 1,
+   "collected_at": "2026-12-13T00:27:38+00:00"
   }
  ]
 }
