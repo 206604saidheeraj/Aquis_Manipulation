@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T00:27:38+00:00",
+  "generated_at": "2026-12-13T03:03:04+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 481,
+  "total_articles": 482,
   "runs": [
+   {
+    "collected_at": "2026-12-13T03:03:04+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-13T00:27:38+00:00",
     "count": 3
@@ -7853,6 +7857,22 @@
    "finbert_confidence": 0.948,
    "models_agree": 1,
    "collected_at": "2026-12-13T00:27:38+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+   "summary": "Key TakeawaysFactory co-founder Eno Reyes compared OpenAI and Anthropic to IBM and Oracle, with Anthropic worth about $1. 66 trillion three weeks after its IPO.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a090b15251d205fe01dabb962b1ba809d63b884511f830786952c17707a7ad2b",
+   "published_utc": "2026-12-13T00:20:34+00:00",
+   "sentiment_text": "Key TakeawaysFactory co-founder Eno Reyes compared OpenAI and Anthropic to IBM and Oracle, with Anthropic worth about $1. 66 trillion three weeks after its IPO.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2263,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.748,
+   "models_agree": 0,
+   "collected_at": "2026-12-13T03:03:04+00:00"
   }
  ]
 }
