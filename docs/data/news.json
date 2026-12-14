@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T08:48:38+00:00",
+  "generated_at": "2026-12-14T11:13:46+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 583,
+  "total_articles": 591,
   "runs": [
+   {
+    "collected_at": "2026-12-14T11:13:45+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2026-12-14T08:48:38+00:00",
     "count": 10
@@ -9541,6 +9545,134 @@
    "finbert_confidence": 0.897,
    "models_agree": 0,
    "collected_at": "2026-12-14T08:48:38+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million",
+   "summary": "Bezos got in at four cents a share, years before the public could touch Google stock. Now the company he backed is selling new shares again to fund its AI race, and one upcoming report could decide whether today's buyers get a similar payoff.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b1c1a84091962d2fa8326d6f09c4b2818acb56b7933b5c0c63d235ad866fea08",
+   "published_utc": "2026-12-14T09:24:22+00:00",
+   "sentiment_text": "Bezos got in at four cents a share, years before the public could touch Google stock. Now the company he backed is selling new shares again to fund its AI race, and one upcoming report could decide whether today's buyers get a similar payoff.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5423,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.85,
+   "models_agree": 0,
+   "collected_at": "2026-12-14T11:13:45+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Bye, Bye American AI? Markets Adjust, Painfully, to the Big Change in Tech Stocks.",
+   "summary": "AI stocks once dominated the market. We’re not there any longer.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=840f6316eb0026f4d8b8811c3c11020f8310e72b9482f2018c995846775d6d61",
+   "published_utc": "2026-12-14T10:15:00+00:00",
+   "sentiment_text": "AI stocks once dominated the market. We’re not there any longer.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.856,
+   "models_agree": 1,
+   "collected_at": "2026-12-14T11:13:45+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet: Priced As If The AI Build Will Pay Like Search",
+   "summary": "I recommend selling Alphabet Inc. (GOOGL): my $207 valuation is 23% below the December 11 close as AI infrastructure spending burdens returns.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=07fddc8cb24b33c95f80c1ea325e2633bffb080cde619e66965d25de12668c81",
+   "published_utc": "2026-12-14T03:27:34+00:00",
+   "sentiment_text": "I recommend selling Alphabet Inc. (GOOGL): my $207 valuation is 23% below the December 11 close as AI infrastructure spending burdens returns.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.956,
+   "models_agree": 0,
+   "collected_at": "2026-12-14T11:13:45+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
+   "summary": "Key TakeawaysMicrosoft (MSFT) faces renewed scrutiny after OpenAI reportedly missed nearly all its internal fourth-quarter revenue targets in November. Broadcom (AVGO) has a 10-gigawatt partnership with OpenAI, making the AI developer’s financial health particularly important to its fiscal 2028 growth.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d1ef910068a12d2e9b743336787db3850049ee1305f49ae7437c5a23bad03af8",
+   "published_utc": "2026-12-14T09:28:28+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft (MSFT) faces renewed scrutiny after OpenAI reportedly missed nearly all its internal fourth-quarter revenue targets in November. Broadcom (AVGO) has a 10-gigawatt partnership with OpenAI, making the AI developer’s financial health particularly important to its fiscal 2028 growth.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3597,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.628,
+   "models_agree": 0,
+   "collected_at": "2026-12-14T11:13:45+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India",
+   "summary": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ec1148a6ea095c254a8f30beb8fc0467fe7aa4a729a5c848607bd952773b5cea",
+   "published_utc": "2026-12-14T09:13:21+00:00",
+   "sentiment_text": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1531,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.964,
+   "models_agree": 1,
+   "collected_at": "2026-12-14T11:13:45+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "UK Atomic Energy Authority suspends Microsoft use after cyber breach",
+   "summary": "The authority is working with the NCSC and external experts while staff face varying operational arrangements during recovery.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5c7fbf317d9e88dcab3672028547ec76c0344a3013a86e071635145c1040fb1f",
+   "published_utc": "2026-12-14T08:47:06+00:00",
+   "sentiment_text": "The authority is working with the NCSC and external experts while staff face varying operational arrangements during recovery.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0772,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.808,
+   "models_agree": 0,
+   "collected_at": "2026-12-14T11:13:45+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Black Hat Europe 2026 Sees Record Attendance with Focus on AI Security and Cybercrime",
+   "summary": "LONDON, December 14, 2026--Black Hat Europe returned to Excel London last week with four days of programming, including sessions from NVIDIA, Google Cloud, Microsoft, and more. The event welcomed over 5,800 verified attendees, a 28% increase from last year's attendance. This year's agenda included 40 Briefings selected by the Black Hat Europe Briefings Review Board, along with three Summits and two Forums, including the Cyber War Forum and the AI Security Summit.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e3bd4f540860c7eb2401b9734df5c0626a9ba49d8d28314d802f33544fc615ca",
+   "published_utc": "2026-12-14T08:00:00+00:00",
+   "sentiment_text": "LONDON, December 14, 2026--Black Hat Europe returned to Excel London last week with four days of programming, including sessions from NVIDIA, Google Cloud, Microsoft, and more. The event welcomed over 5,800 verified attendees, a 28% increase from last year's attendance. This year's agenda included 40 Briefings selected by the Black Hat Europe Briefings Review Board, along with three Summits and two Forums, including the Cyber War Forum and the AI Security Summit.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6666,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.562,
+   "models_agree": 1,
+   "collected_at": "2026-12-14T11:13:45+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders",
+   "summary": "Key TakeawaysTrump said “there are always limits” when asked about his support for Nvidia CEO Jensen Huang on Dec. 10.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9ec1789fc80f02120e62c90adfb375fcc6f082c49fba26b4e0e7dca7816805dc",
+   "published_utc": "2026-12-14T00:25:37+00:00",
+   "sentiment_text": "Key TakeawaysTrump said “there are always limits” when asked about his support for Nvidia CEO Jensen Huang on Dec. 10.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.863,
+   "models_agree": 0,
+   "collected_at": "2026-12-14T11:13:45+00:00"
   }
  ]
 }
