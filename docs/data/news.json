@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T02:59:47+00:00",
+  "generated_at": "2026-12-15T04:58:13+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 734,
+  "total_articles": 735,
   "runs": [
+   {
+    "collected_at": "2026-12-15T04:58:13+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-15T02:59:47+00:00",
     "count": 11
@@ -11993,6 +11997,22 @@
    "finbert_confidence": 0.703,
    "models_agree": 1,
    "collected_at": "2026-12-15T02:59:47+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Wall Street makes bold call on Anthropic stock after 46% rally",
+   "summary": "Analysts see considerable opportunity in the ChatGPT rival, but its financial commitments raise a difficult question.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5f03e8ca5421233c1ac77c0a0580cf8507d7f59333f33fcc94e8e2e602243016",
+   "published_utc": "2026-12-15T02:17:00+00:00",
+   "sentiment_text": "Analysts see considerable opportunity in the ChatGPT rival, but its financial commitments raise a difficult question.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1163,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.824,
+   "models_agree": 0,
+   "collected_at": "2026-12-15T04:58:13+00:00"
   }
  ]
 }
