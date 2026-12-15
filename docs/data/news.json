@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T04:58:13+00:00",
+  "generated_at": "2026-12-15T06:57:29+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 735,
+  "total_articles": 743,
   "runs": [
+   {
+    "collected_at": "2026-12-15T06:57:29+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2026-12-15T04:58:13+00:00",
     "count": 1
@@ -12013,6 +12017,134 @@
    "finbert_confidence": 0.824,
    "models_agree": 0,
    "collected_at": "2026-12-15T04:58:13+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+   "summary": "Quick Read Amazon ordered 28 launches from Eric Schmidt’s Relativity Space as it races to build its satellite internet network and compete with SpaceX. With SpaceX prioritizing its own Starlink launches, Relativity and Rocket Lab are positioning themselves to capture...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7981f17c4b86f689a1554aa652f32a37dffe44944332f8975be20e44f28d5409",
+   "published_utc": "2026-12-15T04:30:06+00:00",
+   "sentiment_text": "Quick Read Amazon ordered 28 launches from Eric Schmidt’s Relativity Space as it races to build its satellite internet network and compete with SpaceX. With SpaceX prioritizing its own Starlink launches, Relativity and Rocket Lab are positioning themselves to capture...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.719,
+   "models_agree": 1,
+   "collected_at": "2026-12-15T06:57:29+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Magnite Sees Flat DV+ in 2027, With Google Remedies and OpenAI as Potential Upside",
+   "summary": "Magnite (NASDAQ:MGNI) expects its display, video and other advertising business to remain roughly flat in 2027, even as growth in mobile apps offsets a decline in open-web advertising, a company executive said at an investor event hosted by Wells Fargo. Nick Kormeluk, Magnite’s head of investor rel",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b90eeefbb7269fd2b9a7a78f2dd4d7126fd0c1247965a057f99d5b3f43eeb26b",
+   "published_utc": "2026-12-15T05:12:18+00:00",
+   "sentiment_text": "Magnite (NASDAQ:MGNI) expects its display, video and other advertising business to remain roughly flat in 2027, even as growth in mobile apps offsets a decline in open-web advertising, a company executive said at an investor event hosted by Wells Fargo. Nick Kormeluk, Magnite’s head of investor rel",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5574,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.772,
+   "models_agree": 0,
+   "collected_at": "2026-12-15T06:57:29+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+   "summary": "OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a closely watched stock market debut next year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=35ea273e94b27702dcdb41befc68d778d9cbf1b1307d5b0f5d65d6b248e44c16",
+   "published_utc": "2026-12-15T04:00:03+00:00",
+   "sentiment_text": "OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue ahead of a closely watched stock market debut next year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.931,
+   "models_agree": 1,
+   "collected_at": "2026-12-15T06:57:29+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Australia Hit by Wave of Cyberattacks",
+   "summary": "Australia is grappling with a series of cyberattacks, crippling operations everywhere from banks to supermarkets during a key holiday season. Bloomberg's Karen Leigh and Michael Heath, along with Queensland University of Technology professor Leonie Simpson, break down the scale of the disruption, the government's response, and what Australians can do to protect their personal information on \"Bloomberg: The Asia Trade.\"",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=692a1d7da0cbfe90cb5446d7823b40b4d9c475207849cd35cab44ad8b5954b95",
+   "published_utc": "2026-12-15T03:58:00+00:00",
+   "sentiment_text": "Australia is grappling with a series of cyberattacks, crippling operations everywhere from banks to supermarkets during a key holiday season. Bloomberg's Karen Leigh and Michael Heath, along with Queensland University of Technology professor Leonie Simpson, break down the scale of the disruption, the government's response, and what Australians can do to protect their personal information on \"Bloomberg: The Asia Trade.\"",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4215,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.741,
+   "models_agree": 0,
+   "collected_at": "2026-12-15T06:57:29+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Google and Meta Still Need Oracle’s GPUs: Oracle Co-CEO Says ‘Sharing That Kind of Buffer’ Beats Building for Peak Demand",
+   "summary": "View more earnings on ORCL Oracle Corp. (NYSE:ORCL) said Monday artificial intelligence demand is higher than it has ever seen, with Alphabet Inc.‘s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google and Meta Platforms Inc. (NASDAQ:META) among key customers behind $42 billion of new cloud infrastructure contracts signed. Sharing the Buffer Asked on the second-quarter earnings call why Google and Meta keep signing large contracts with Oracle when both have capacity buildouts of their own, co-CEO Clay Magouyrk s",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=86f26f004dabcd93233fe69766959a34ed79ce305eef2a2a25abe2188defd4a1",
+   "published_utc": "2026-12-15T03:05:05+00:00",
+   "sentiment_text": "View more earnings on ORCL Oracle Corp. (NYSE:ORCL) said Monday artificial intelligence demand is higher than it has ever seen, with Alphabet Inc.‘s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google and Meta Platforms Inc. (NASDAQ:META) among key customers behind $42 billion of new cloud infrastructure contracts signed. Sharing the Buffer Asked on the second-quarter earnings call why Google and Meta keep signing large contracts with Oracle when both have capacity buildouts of their own, co-CEO Clay Magouyrk s",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6597,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.931,
+   "models_agree": 1,
+   "collected_at": "2026-12-15T06:57:29+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
+   "summary": "The software giant's best rebounds came before 2000, and its last three drops this size went very differently.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=51b14db0b4f34bf4a0752b497f29ae18b28c564562f7a752581e5b3b7aef1350",
+   "published_utc": "2026-12-15T05:07:02+00:00",
+   "sentiment_text": "The software giant's best rebounds came before 2000, and its last three drops this size went very differently.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6369,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.61,
+   "models_agree": 0,
+   "collected_at": "2026-12-15T06:57:29+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Satya Nadella's Microsoft outage hit 51,000 IndiGo flyers",
+   "summary": "India’s largest airline canceled 287 flights after a Microsoft cloud failure. It’s the second big Microsoft outage in about a month.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f56fbf49b9edf1fa5e8acabf371984743501aa75064fd9babaf3f2ca97726cda",
+   "published_utc": "2026-12-15T05:03:00+00:00",
+   "sentiment_text": "India’s largest airline canceled 287 flights after a Microsoft cloud failure. It’s the second big Microsoft outage in about a month.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5106,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.967,
+   "models_agree": 1,
+   "collected_at": "2026-12-15T06:57:29+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+   "summary": "Picture someone breaking into your house and taking a safe. They can’t get into it at the time, so they hide it until they have the means to open it. Essentially, this is what is happening now with cyberattacks. Adversaries, including some nations, are stealing encrypted information with the goal of decrypting it in the […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=258011bcf56584bdc3604891365f8b484c7909504b445ba89f77e0179e6c63f7",
+   "published_utc": "2026-12-15T01:46:36+00:00",
+   "sentiment_text": "Picture someone breaking into your house and taking a safe. They can’t get into it at the time, so they hide it until they have the means to open it. Essentially, this is what is happening now with cyberattacks. Adversaries, including some nations, are stealing encrypted information with the goal of decrypting it in the […]",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5829,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.566,
+   "models_agree": 0,
+   "collected_at": "2026-12-15T06:57:29+00:00"
   }
  ]
 }
