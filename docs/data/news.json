@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T22:49:40+00:00",
+  "generated_at": "2026-12-16T23:47:27+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1083,
+  "total_articles": 1084,
   "runs": [
+   {
+    "collected_at": "2026-12-16T23:47:27+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-16T22:49:40+00:00",
     "count": 20
@@ -17677,6 +17681,22 @@
    "finbert_confidence": 0.837,
    "models_agree": 1,
    "collected_at": "2026-12-16T22:49:40+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead",
+   "summary": "Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 million shares, while SanDisk and Micron posted the largest price gains.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=b2fa39ff6382a3eab3b3d07e44ec5d133292d1e09d5f3440865387c88a23d30a",
+   "published_utc": "2026-12-16T19:05:47+00:00",
+   "sentiment_text": "Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 million shares, while SanDisk and Micron posted the largest price gains.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5574,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.625,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T23:47:27+00:00"
   }
  ]
 }
