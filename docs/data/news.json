@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T01:29:05+00:00",
+  "generated_at": "2026-12-16T02:56:53+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 911,
+  "total_articles": 920,
   "runs": [
+   {
+    "collected_at": "2026-12-16T02:56:53+00:00",
+    "count": 9
+   },
    {
     "collected_at": "2026-12-16T01:29:03+00:00",
     "count": 19
@@ -14869,6 +14873,150 @@
    "finbert_confidence": 0.917,
    "models_agree": 0,
    "collected_at": "2026-12-16T01:29:03+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+   "summary": "Nvidia is offering generous financing and extended payment windows to U.S. tech giants like Oracle and Amazon to bolster demand as shifting export rules threaten overseas sales, Semafor reported.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4e50a3854525852f785e688267481debdd14758c34f2f428e50ac2e0b53159c5",
+   "published_utc": "2026-12-15T23:48:10+00:00",
+   "sentiment_text": "Nvidia is offering generous financing and extended payment windows to U.S. tech giants like Oracle and Amazon to bolster demand as shifting export rules threaten overseas sales, Semafor reported.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5267,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.948,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Cipher Digital Is the Real Winner in Nvidia’s 364-Day Deal With Amazon",
+   "summary": "Key TakeawaysNvidia gave Amazon up to 364 days to pay for tens of billions of dollars of AI chips, the Financial Times reported. Critics say the chips are waiting for powered data-center space, which Cipher Digital and Hut 8 lease.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0cfa400bca32ef9e7c197496c3bdf0dceb60a6ba2b6c3cc8b1e1c8ad60649ed2",
+   "published_utc": "2026-12-15T22:39:13+00:00",
+   "sentiment_text": "Key TakeawaysNvidia gave Amazon up to 364 days to pay for tens of billions of dollars of AI chips, the Financial Times reported. Critics say the chips are waiting for powered data-center space, which Cipher Digital and Hut 8 lease.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2263,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.489,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+   "summary": "SpaceX could control 86% of computing capacity in ARK’s simulation by 2036, driven by its expansion into orbital data centers.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c0339539c1a24db93073172e888cb617a8fd2b4b91a433fa4b61e01c9beda79c",
+   "published_utc": "2026-12-16T01:46:39+00:00",
+   "sentiment_text": "SpaceX could control 86% of computing capacity in ARK’s simulation by 2036, driven by its expansion into orbital data centers.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.606,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+   "summary": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b6510e1556824bcf7a8d0b6ba778627bb5a733846f8d424a10197b654d303cb5",
+   "published_utc": "2026-12-16T00:31:54+00:00",
+   "sentiment_text": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.737,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+   "summary": "Alphabet (NasdaqGS:GOOGL) is expanding Google Cloud AI access through fresh partnerships with Oracle, Arrow Electronics, and Pax8. Oracle is working with Google Cloud to support scaling of Gemini AI models on Oracle infrastructure for joint enterprise clients. Distributors Arrow Electronics and Pax8 are set to offer Google Cloud AI services to a wider range of business and SMB customers. GoGuardian is introducing new admin controls for AI features in schools that use Google services,...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=267f2dbb41a625f3b2aad1c333ff4c4937b16b67228915b289fe7ee16d30fa95",
+   "published_utc": "2026-12-16T00:16:32+00:00",
+   "sentiment_text": "Alphabet (NasdaqGS:GOOGL) is expanding Google Cloud AI access through fresh partnerships with Oracle, Arrow Electronics, and Pax8. Oracle is working with Google Cloud to support scaling of Gemini AI models on Oracle infrastructure for joint enterprise clients. Distributors Arrow Electronics and Pax8 are set to offer Google Cloud AI services to a wider range of business and SMB customers. GoGuardian is introducing new admin controls for AI features in schools that use Google services,...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6124,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.771,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
+   "summary": "Design-build remodeling contractor with 332 Google reviews across its two Austin profiles offers kitchen remodeling in Austin, Round Rock and Cedar ParkAustin, TX, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Together Design & Build, a design-build kitchen remodeler in Austin, has achieved a 5.0 Google rating on both of its Austin Google Business Profiles, as of December 2026. The South Congress studio profile shows 5.0 stars across 318 Google reviews. The Research Blvd profile shows 5.0 stars across 14 Go",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=62518f4d8d7f7f25c8a382e67419374f305743d1b1a8133fc5de2c65dc50480d",
+   "published_utc": "2026-12-15T23:55:00+00:00",
+   "sentiment_text": "Design-build remodeling contractor with 332 Google reviews across its two Austin profiles offers kitchen remodeling in Austin, Round Rock and Cedar ParkAustin, TX, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Together Design & Build, a design-build kitchen remodeler in Austin, has achieved a 5.0 Google rating on both of its Austin Google Business Profiles, as of December 2026. The South Congress studio profile shows 5.0 stars across 318 Google reviews. The Research Blvd profile shows 5.0 stars across 14 Go",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.707,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+   "summary": "Key TakeawaysAI scientist Gary Marcus said on CNBC’s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is “basically none. ”Microsoft’s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $100 billion this year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae",
+   "published_utc": "2026-12-15T22:39:16+00:00",
+   "sentiment_text": "Key TakeawaysAI scientist Gary Marcus said on CNBC’s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is “basically none. ”Microsoft’s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $100 billion this year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6705,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.902,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+   "summary": "Quick Read Anthony Pompliano Says Government Financial Assistance Is Driving Up the Cost of College, Groceries and Housing. The Investor Argues That Subsidies and Other Government Interventions Can Increase Demand Without Fixing Supply Constraints, Pushing Essential Costs Higher. Paying More...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4421949535dd6d8408a6671fc7ac0a27ff5d04b6bb2a105d8b8ca12276d7ad4e",
+   "published_utc": "2026-12-16T00:30:05+00:00",
+   "sentiment_text": "Quick Read Anthony Pompliano Says Government Financial Assistance Is Driving Up the Cost of College, Groceries and Housing. The Investor Argues That Subsidies and Other Government Interventions Can Increase Demand Without Fixing Supply Constraints, Pushing Essential Costs Higher. Paying More...",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2023,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.843,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T02:56:53+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "3 AI Stocks With Revenue Growth Up To 35%",
+   "summary": "AI is colliding with real world infrastructure. A senior Federal Reserve official has warned that data center construction and AI related cyber risks are creating a new kind of fragility for the US economy. That strain on power, chips, and cloud capacity is exactly where the biggest AI infrastructure buyers live. This article explains why that matters and highlights three AI focused platform stocks from the screener that may be worth a closer look. The three AI focused platforms in this...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f7586d3bc3150df6e2c8a21f561899fbcc63f0d99be45ceecd5940fcea3fd475",
+   "published_utc": "2026-12-16T00:15:47+00:00",
+   "sentiment_text": "AI is colliding with real world infrastructure. A senior Federal Reserve official has warned that data center construction and AI related cyber risks are creating a new kind of fragility for the US economy. That strain on power, chips, and cloud capacity is exactly where the biggest AI infrastructure buyers live. This article explains why that matters and highlights three AI focused platform stocks from the screener that may be worth a closer look. The three AI focused platforms in this...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5423,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.752,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T02:56:53+00:00"
   }
  ]
 }
