@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T18:59:47+00:00",
+  "generated_at": "2026-12-16T19:51:56+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1038,
+  "total_articles": 1043,
   "runs": [
+   {
+    "collected_at": "2026-12-16T19:51:56+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-16T18:59:47+00:00",
     "count": 23
@@ -16945,6 +16949,86 @@
    "finbert_confidence": 0.901,
    "models_agree": 1,
    "collected_at": "2026-12-16T18:59:47+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
+   "summary": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1e1d8c5683c3149bc8dacb993b48325c97b218cfc926d418b38d312542f0f879",
+   "published_utc": "2026-12-16T18:48:54+00:00",
+   "sentiment_text": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.942,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T19:51:56+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Is FBCG ETF A Buy 19% Below Its Record?",
+   "summary": "The Fidelity Blue Chip Growth ETF (FBCG) has fallen about 19% from its October 6 record, and a lower price makes it tempting. An S&P 500 fund, which holds about 500 of the largest US companies, is down about 12% from a record set the same day. FBCG has come back from both of its earlier big falls, but one of those recoveries took more than two years. So before you buy, the question is how much of your savings you could leave in it for that long.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d4b60f7f7af8e4e58b60df9a699c780eb04e2651d00f1067a000cfc58cfa695c",
+   "published_utc": "2026-12-16T18:34:46+00:00",
+   "sentiment_text": "The Fidelity Blue Chip Growth ETF (FBCG) has fallen about 19% from its October 6 record, and a lower price makes it tempting. An S&P 500 fund, which holds about 500 of the largest US companies, is down about 12% from a record set the same day. FBCG has come back from both of its earlier big falls, but one of those recoveries took more than two years. So before you buy, the question is how much of your savings you could leave in it for that long.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2144,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.965,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T19:51:56+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Billionaire Tom James’s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
+   "summary": "A $378 billion filing carries a famous billionaire's name, yet it says almost nothing about his own picks. Here is what a brokerage 13F really reveals, and why Apple, Microsoft and Nvidia look so different today.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a180212422e142e3872cd795688946116e8f3f6bd43f80e52eb4d0f57c8915d8",
+   "published_utc": "2026-12-16T18:31:13+00:00",
+   "sentiment_text": "A $378 billion filing carries a famous billionaire's name, yet it says almost nothing about his own picks. Here is what a brokerage 13F really reveals, and why Apple, Microsoft and Nvidia look so different today.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.92,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T19:51:56+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Sector Update: Tech Stocks Gain Wednesday Afternoon",
+   "summary": "Tech stocks were higher Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=678b43355ffc5f54049d10d62d0b1835921fa213e152c1c29e09e94f96f93544",
+   "published_utc": "2026-12-16T18:30:45+00:00",
+   "sentiment_text": "Tech stocks were higher Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.953,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T19:51:56+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Billionaire Warren Stephens’ Stephens Inc. Reported a $9.1 Billion 13F Portfolio Across 1,319 Positions, With Apple on Top",
+   "summary": "A U.S. ambassador's family firm just disclosed more than a thousand holdings, yet one blockbuster name still anchors the whole portfolio. After a record quarter and a sharp pullback, does that top spot look like conviction or inertia?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5fb8e05540dea077bb0625a06338eb3cef5f8774fc1b774418f1c3d18692e60e",
+   "published_utc": "2026-12-16T18:14:56+00:00",
+   "sentiment_text": "A U.S. ambassador's family firm just disclosed more than a thousand holdings, yet one blockbuster name still anchors the whole portfolio. After a record quarter and a sharp pullback, does that top spot look like conviction or inertia?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.802,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.565,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T19:51:56+00:00"
   }
  ]
 }
