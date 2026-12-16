@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T05:55:26+00:00",
+  "generated_at": "2026-12-16T07:17:48+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 924,
+  "total_articles": 927,
   "runs": [
+   {
+    "collected_at": "2026-12-16T07:17:48+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-16T05:55:26+00:00",
     "count": 1
@@ -15089,6 +15093,54 @@
    "finbert_confidence": 0.968,
    "models_agree": 0,
    "collected_at": "2026-12-16T05:55:26+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
+   "summary": "Eight leading technology companies back a National Security Agency push to accelerate post-quantum cryptography migration after artificial intelligence discoveries, leaving financial institutions facing quantum-safe deadlinesSINGAPORE, SG / ACCESS Newswire / December 16, 2026 / Eight of the world's foremost technology companies, including Amazon, Google, Anthropic and Microsoft, are urging organisations to accelerate the move to post-quantum cryptography. Their joint statement follows National S",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=36afbd1c273efc8bdde7ec3463171e4bf442b03b8c47d6b81b803e0ab47ea539",
+   "published_utc": "2026-12-16T05:40:00+00:00",
+   "sentiment_text": "Eight leading technology companies back a National Security Agency push to accelerate post-quantum cryptography migration after artificial intelligence discoveries, leaving financial institutions facing quantum-safe deadlinesSINGAPORE, SG / ACCESS Newswire / December 16, 2026 / Eight of the world's foremost technology companies, including Amazon, Google, Anthropic and Microsoft, are urging organisations to accelerate the move to post-quantum cryptography. Their joint statement follows National S",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7351,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.66,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T07:17:48+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+   "summary": "Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen since 2023. Alphabet didn’t make his list, even though the stock trades at 19x forward earnings.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=35071be4179edd23c40a8d6eeb9440f285aec613e0b0ffac33a6edfc579ae867",
+   "published_utc": "2026-12-15T22:50:56+00:00",
+   "sentiment_text": "Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen since 2023. Alphabet didn’t make his list, even though the stock trades at 19x forward earnings.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6901,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.747,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T07:17:48+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+   "summary": "Key TakeawaysAI scientist Gary Marcus said on CNBC’s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is “basically none. ”Microsoft’s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $100 billion this year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f85b0cf8c08f211aec9d1621cbce966cda6877b3846c930c73f2c23db41141ae",
+   "published_utc": "2026-12-15T22:39:16+00:00",
+   "sentiment_text": "Key TakeawaysAI scientist Gary Marcus said on CNBC’s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is “basically none. ”Microsoft’s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $100 billion this year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6705,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.902,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T07:17:48+00:00"
   }
  ]
 }
