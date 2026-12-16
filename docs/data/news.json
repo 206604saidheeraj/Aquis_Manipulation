@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T07:17:48+00:00",
+  "generated_at": "2026-12-16T08:18:29+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 927,
+  "total_articles": 933,
   "runs": [
+   {
+    "collected_at": "2026-12-16T08:18:29+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-16T07:17:48+00:00",
     "count": 3
@@ -15141,6 +15145,102 @@
    "finbert_confidence": 0.902,
    "models_agree": 1,
    "collected_at": "2026-12-16T07:17:48+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
+   "summary": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3",
+   "published_utc": "2026-12-16T07:00:00+00:00",
+   "sentiment_text": "Nvidia stock must double to regain its high. Only 25% of surveyed retail investors expect that within a year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.898,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T08:18:29+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Caught Out By TeraWulf's Fall? Here's What Bears Saw",
+   "summary": "If you backed the AI data center story at TeraWulf off the Google partnership, Fluidstack contract and Cayuga lease pitch back in December 2025, the result has been painful. For TeraWulf shareholders, the loss over the past year was 29.1%, including dividends. If that decision point were today, how would you judge the original case that assumed rapid revenue growth, a swing to strong margins and a modest future P/E on 2028 earnings? The useful thing about a Narrative is that the reasoning is...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e0f41b7bcd08b802555e6909455978f23f8602a93d44cdc4534c57e50791cc2b",
+   "published_utc": "2026-12-16T06:10:41+00:00",
+   "sentiment_text": "If you backed the AI data center story at TeraWulf off the Google partnership, Fluidstack contract and Cayuga lease pitch back in December 2025, the result has been painful. For TeraWulf shareholders, the loss over the past year was 29.1%, including dividends. If that decision point were today, how would you judge the original case that assumed rapid revenue growth, a swing to strong margins and a modest future P/E on 2028 earnings? The useful thing about a Narrative is that the reasoning is...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7184,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.48,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T08:18:29+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+   "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=06652170421ef67aca89b2e6802424af83640f5dca7f0e3f07ddb9009d3a0b4d",
+   "published_utc": "2026-12-16T06:03:27+00:00",
+   "sentiment_text": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7269,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.938,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T08:18:29+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Everforth Quinnox Wins 'Best Overall Testing Project - Finance' at the North American Software Testing Awards 2026",
+   "summary": "Everforth Quinnox, an AI-first organization, has won 'Best Overall Testing Project – Finance' at the North American Software Testing Awards (NASTA) 2026. The award recognizes its quality engineering transformation for the derivatives and swap dealers desk of a Top 10 American bank holding company.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=07a0779a89342b5ddf11ba8602fb78dd2c055f03b76b62e75c47cf751c92dc74",
+   "published_utc": "2026-12-16T07:30:00+00:00",
+   "sentiment_text": "Everforth Quinnox, an AI-first organization, has won 'Best Overall Testing Project – Finance' at the North American Software Testing Awards (NASTA) 2026. The award recognizes its quality engineering transformation for the derivatives and swap dealers desk of a Top 10 American bank holding company.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9451,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.908,
+   "models_agree": 1,
+   "collected_at": "2026-12-16T08:18:29+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+   "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=773fb4ce35580fa7b64fd58553cd41999ae567dbb8c8ee9209d55f4a3c85f96d",
+   "published_utc": "2026-12-16T07:44:36+00:00",
+   "sentiment_text": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0772,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.753,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T08:18:29+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "What Intel Doubters Overlooked",
+   "summary": "If Intel sat on your watchlist instead of in your account, the move over the last twelve months might feel expensive. Holding Intel over the past year would have returned 37.6%, including dividends. That outcome now raises a sharper question. If the stock was priced off low expectations of its restructuring and AI plans in late 2025, what clues in that slimmer 3.5% revenue growth assumption could have signalled a bigger rerating risk or opportunity? On Simply Wall St, a Narrative is an...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4b09c5829b2b71d01da4633c4c2dd8f8db5ae9b614883818b85d094475d8b406",
+   "published_utc": "2026-12-16T07:10:17+00:00",
+   "sentiment_text": "If Intel sat on your watchlist instead of in your account, the move over the last twelve months might feel expensive. Holding Intel over the past year would have returned 37.6%, including dividends. That outcome now raises a sharper question. If the stock was priced off low expectations of its restructuring and AI plans in late 2025, what clues in that slimmer 3.5% revenue growth assumption could have signalled a bigger rerating risk or opportunity? On Simply Wall St, a Narrative is an...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.647,
+   "models_agree": 0,
+   "collected_at": "2026-12-16T08:18:29+00:00"
   }
  ]
 }
