@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T22:48:30+00:00",
+  "generated_at": "2026-12-17T23:45:52+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1278,
+  "total_articles": 1280,
   "runs": [
+   {
+    "collected_at": "2026-12-17T23:45:52+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-17T22:48:30+00:00",
     "count": 18
@@ -20857,6 +20861,38 @@
    "finbert_confidence": 0.75,
    "models_agree": 0,
    "collected_at": "2026-12-17T22:48:30+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Top Dow Jones Gainers in Today's US Session",
+   "summary": "Dow Jones top gainers in today's US session, led by NVIDIA (NVDA), Alphabet (GOOGL), Cisco (CSCO), Microsoft (MSFT) and Caterpillar (CAT).",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=380fdd77643b7e343888bf829bfeeae2e7feac0fed8aab2c3b174878dfb8bc33",
+   "published_utc": "2026-12-17T20:11:09+00:00",
+   "sentiment_text": "Dow Jones top gainers in today's US session, led by NVIDIA (NVDA), Alphabet (GOOGL), Cisco (CSCO), Microsoft (MSFT) and Caterpillar (CAT).",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.733,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T23:45:52+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Most Active S&P 500 Stocks Today: NVDA, SNDK and INTC Lead Volume",
+   "summary": "Today's most active S&P 500 stocks include NVDA, SNDK and INTC by volume, while Moderna rose 18.49% and most traded below their 50-day average volume.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=3a380b1f85ebb9d91f386921580c3b595bb7627d2d53e8179b0990ef8ffceac9",
+   "published_utc": "2026-12-17T19:05:54+00:00",
+   "sentiment_text": "Today's most active S&P 500 stocks include NVDA, SNDK and INTC by volume, while Moderna rose 18.49% and most traded below their 50-day average volume.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4576,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.953,
+   "models_agree": 0,
+   "collected_at": "2026-12-17T23:45:52+00:00"
   }
  ]
 }
