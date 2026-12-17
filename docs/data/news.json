@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T01:18:07+00:00",
+  "generated_at": "2026-12-17T02:58:42+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1099,
+  "total_articles": 1104,
   "runs": [
+   {
+    "collected_at": "2026-12-17T02:58:42+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-17T01:18:07+00:00",
     "count": 15
@@ -17941,6 +17945,86 @@
    "finbert_confidence": 0.775,
    "models_agree": 0,
    "collected_at": "2026-12-17T01:18:07+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
+   "summary": "BTIG's Jonathan Krinsky says an S&P 500 bottom is not in yet, with an April price gap near 6,600 still to be filled.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=976b851c3ef5fd4f2bcee42c63a72dc84996e5bdc4a006da6cc823b9d9895a6c",
+   "published_utc": "2026-12-17T01:05:00+00:00",
+   "sentiment_text": "BTIG's Jonathan Krinsky says an S&P 500 bottom is not in yet, with an April price gap near 6,600 still to be filled.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.932,
+   "models_agree": 0,
+   "collected_at": "2026-12-17T02:58:42+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
+   "summary": "Buying now and swapping later sounds like a safe bet. The return dates say otherwise, with one exception.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=30b99e1adf35b08b067286fae3023fe63a94077fec9a69cfb0e3a853615b8bf1",
+   "published_utc": "2026-12-17T01:03:00+00:00",
+   "sentiment_text": "Buying now and swapping later sounds like a safe bet. The return dates say otherwise, with one exception.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6597,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.93,
+   "models_agree": 0,
+   "collected_at": "2026-12-17T02:58:42+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+   "summary": "Investing.com-- U.S. stock index futures rose on Wednesday evening after a sharp rebound in artificial intelligence stocks helped lift Wall Street from near eight-month lows.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7f58fe97748f18a5ae9a3560ef91eacab140e094e312ec60f096f8e654ddc4cb",
+   "published_utc": "2026-12-17T00:45:48+00:00",
+   "sentiment_text": "Investing.com-- U.S. stock index futures rose on Wednesday evening after a sharp rebound in artificial intelligence stocks helped lift Wall Street from near eight-month lows.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3182,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.926,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T02:58:42+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+   "summary": "Anthropic PBC is reportedly in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp, Bloomberg reported.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=886ec86d247d19f372a45f5001a603efac6e90b850cfcfbc2d81abd56f3b779b",
+   "published_utc": "2026-12-17T00:34:19+00:00",
+   "sentiment_text": "Anthropic PBC is reportedly in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp, Bloomberg reported.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.77,
+   "models_agree": 0,
+   "collected_at": "2026-12-17T02:58:42+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
+   "summary": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9622feb654213201c56a0ff758349214148677e0c5c0971aaa83f7027850530b",
+   "published_utc": "2026-12-17T01:21:36+00:00",
+   "sentiment_text": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1027,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.868,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T02:58:42+00:00"
   }
  ]
 }
