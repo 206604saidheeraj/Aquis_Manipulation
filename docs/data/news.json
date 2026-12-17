@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T05:56:49+00:00",
+  "generated_at": "2026-12-17T07:18:27+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1116,
+  "total_articles": 1122,
   "runs": [
+   {
+    "collected_at": "2026-12-17T07:18:27+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-17T04:59:55+00:00",
     "count": 12
@@ -18221,6 +18225,102 @@
    "finbert_confidence": 0.786,
    "models_agree": 1,
    "collected_at": "2026-12-17T04:59:55+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+   "summary": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2",
+   "published_utc": "2026-12-17T05:50:02+00:00",
+   "sentiment_text": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8248,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.921,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T07:18:27+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Sets $1 Trillion Revenue Target For AWS — CEO Calls Potential Curbs On Open-Weight Models ‘A Significant Mistake’",
+   "summary": "AWS and retail could be two $1 trillion annual revenue businesses, Andy Jassy said in a podcast.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2e5c2183c29fe81c7b3eca12cfbe4e98403a644e241250858c4f75af7c3604cb",
+   "published_utc": "2026-12-17T05:47:10+00:00",
+   "sentiment_text": "AWS and retail could be two $1 trillion annual revenue businesses, Andy Jassy said in a podcast.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.911,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T07:18:27+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
+   "summary": "Intel (NasdaqGS: INTC) agreed a packaging partnership with Toray Engineering to work on advanced AI chip assembly constraints for major cloud clients. The collaboration targets throughput limits in high bandwidth AI packages that affect deployment schedules for customers such as Google and Microsoft. Intel selected engineering firm Bechtel to complete its Fab 62 manufacturing facility in Arizona as part of its U.S. capacity build out. Intel's Toray packaging collaboration and Bechtel Fab 62...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ca62f75562689eb6945e3f9ceebb6c7c556bc4d1f64428740d478a9ccc2aaa0c",
+   "published_utc": "2026-12-17T05:12:50+00:00",
+   "sentiment_text": "Intel (NasdaqGS: INTC) agreed a packaging partnership with Toray Engineering to work on advanced AI chip assembly constraints for major cloud clients. The collaboration targets throughput limits in high bandwidth AI packages that affect deployment schedules for customers such as Google and Microsoft. Intel selected engineering firm Bechtel to complete its Fab 62 manufacturing facility in Arizona as part of its U.S. capacity build out. Intel's Toray packaging collaboration and Bechtel Fab 62...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8442,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.55,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T07:18:27+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Google agrees to allow schools to turn off AI features in $1B settlement",
+   "summary": "Google will pay $1 billion to settle Federal Trade Commission claims that it enabled its Gemini AI chatbot for children under 13 without parental consent.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0487cf0498e906bf9084c6ef1d28e8145317d0260982dbb8d804385a493bcaff",
+   "published_utc": "2026-12-17T02:49:50+00:00",
+   "sentiment_text": "Google will pay $1 billion to settle Federal Trade Commission claims that it enabled its Gemini AI chatbot for children under 13 without parental consent.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2654,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.759,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T07:18:27+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
+   "summary": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI Commitments In a Truth Social post, Trump called the agreement a \"resounding success,\" saying the participating companies have been working with his administration to protect American interests and improve people’s lives. In September, Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOG) CEO Su",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=09e551b45687db7e04bba9e6d002a01f454bc7356aa77dd6e720b745f7faeea2",
+   "published_utc": "2026-12-17T01:35:32+00:00",
+   "sentiment_text": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI Commitments In a Truth Social post, Trump called the agreement a \"resounding success,\" saying the participating companies have been working with his administration to protect American interests and improve people’s lives. In September, Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOG) CEO Su",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9779,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.634,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T07:18:27+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+   "summary": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market note, Susquehanna initiated a price target of […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9b6acee3c976f423cb402ee12a567c3d52857de69fcdd95cf982997b0021e25e",
+   "published_utc": "2026-12-17T04:25:29+00:00",
+   "sentiment_text": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market note, Susquehanna initiated a price target of […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5994,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.936,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T07:18:27+00:00"
   }
  ]
 }
