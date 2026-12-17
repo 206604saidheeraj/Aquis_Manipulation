@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T07:18:27+00:00",
+  "generated_at": "2026-12-17T09:03:59+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1122,
+  "total_articles": 1130,
   "runs": [
+   {
+    "collected_at": "2026-12-17T09:03:59+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2026-12-17T07:18:27+00:00",
     "count": 6
@@ -18321,6 +18325,134 @@
    "finbert_confidence": 0.936,
    "models_agree": 1,
    "collected_at": "2026-12-17T07:18:27+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Saudi Arabia's Mnzil raises $61.4 million as it transforms blue collar lives across the region",
+   "summary": "Mnzil, Saudi Arabia's leading technology-enabled blue-collar housing platform, has raised $61.4 million in a Series B round from leading domestic and global investors, led by BECO Capital, to accelerate its expansion across the Kingdom and address the growing demand for quality blue-collar accommodation.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1d307663f66a17351e50c7cb7a386a3fdf683f95579e28fb460319bdcfde4828",
+   "published_utc": "2026-12-17T06:58:00+00:00",
+   "sentiment_text": "Mnzil, Saudi Arabia's leading technology-enabled blue-collar housing platform, has raised $61.4 million in a Series B round from leading domestic and global investors, led by BECO Capital, to accelerate its expansion across the Kingdom and address the growing demand for quality blue-collar accommodation.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0516,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.937,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T09:03:59+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Tech firms resume market gains on fresh AI-linked investor optimism",
+   "summary": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector despite long-running worries about profitability and rising interest rates.View on euronews",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=bdc96d193e65714b1979065cdfceb8640515c04933c14d1d48a9f0793b3e1a8b",
+   "published_utc": "2026-12-17T06:32:02+00:00",
+   "sentiment_text": "Tech firms rose on Thursday on another bout of AI optimism as industry giants unveiled a series of moves to boost investment in the sector despite long-running worries about profitability and rising interest rates.View on euronews",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9124,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.744,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T09:03:59+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Micron (MU) Stock Could Trade At A Discount On Cash Flow",
+   "summary": "Micron Technology has delivered one of the market’s strongest multi year runs, and with the stock recently closing at US$801.79 the key issue is whether the company’s cash flows can carry that price. After such a sharp climb, the question for anyone looking at Micron is simple: Do the underlying dollars coming in over time justify what traders are paying today? Micron shares have produced a very large 3 year return of about 9x, which puts a lot of future cash generation assumptions under the...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=426b003b587730cccceb6b8c7fc4e465f659024cd5936663963761cb003ecbd2",
+   "published_utc": "2026-12-17T06:15:13+00:00",
+   "sentiment_text": "Micron Technology has delivered one of the market’s strongest multi year runs, and with the stock recently closing at US$801.79 the key issue is whether the company’s cash flows can carry that price. After such a sharp climb, the question for anyone looking at Micron is simple: Do the underlying dollars coming in over time justify what traders are paying today? Micron shares have produced a very large 3 year return of about 9x, which puts a lot of future cash generation assumptions under the...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.6,
+   "models_agree": 0,
+   "collected_at": "2026-12-17T09:03:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "AP Top Extended Financial Headlines at 2:54 a.m. EST",
+   "summary": "Google said Wednesday it will let schools turn off artificial intelligence features in its search engine following a $1 billion settlement with the Federal Trade Commission,",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4d54c821af59b826c13acbf286d5535b66b92bddc482a88f82c1340c9d50858f",
+   "published_utc": "2026-12-17T05:00:00+00:00",
+   "sentiment_text": "Google said Wednesday it will let schools turn off artificial intelligence features in its search engine following a $1 billion settlement with the Federal Trade Commission,",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4767,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.518,
+   "models_agree": 0,
+   "collected_at": "2026-12-17T09:03:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "AP Top Financial News at 2:54 a.m. EST",
+   "summary": "Google says it will let schools turn off its AI features following a $1B settlement",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2faabce737acfd6743436fbd619a9daa3af5d6ad759a5d35f40966b5f0e62b82",
+   "published_utc": "2026-12-17T05:00:00+00:00",
+   "sentiment_text": "Google says it will let schools turn off its AI features following a $1B settlement",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.745,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T09:03:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+   "summary": "(Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta Platfo",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=94d359c4fb88fa21e3a246b5f12306101f3e7f02daafaafddf9b0a82462ddc91",
+   "published_utc": "2026-12-17T08:19:36+00:00",
+   "sentiment_text": "(Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta Platfo",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.946,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T09:03:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
+   "summary": "Anthropic PBC (NasdaqGS:ANT) arranged an approximately US$26b private placement with a group of leading chipmakers after its Nasdaq IPO. Participants in the funding include AMD, Broadcom, Micron, Microsoft, NVIDIA and TSMC, tying Anthropic more closely to core semiconductor suppliers. Rivian plans to integrate Anthropic's Claude AI platform, pointing to broader commercial uses alongside the new chipmaker partnerships. The US$26b post IPO private placement and new Claude integration plans...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=fb268c9d787720d678cba87cee6aa21db516a6a30236ca482f902d077763cc97",
+   "published_utc": "2026-12-17T08:10:20+00:00",
+   "sentiment_text": "Anthropic PBC (NasdaqGS:ANT) arranged an approximately US$26b private placement with a group of leading chipmakers after its Nasdaq IPO. Participants in the funding include AMD, Broadcom, Micron, Microsoft, NVIDIA and TSMC, tying Anthropic more closely to core semiconductor suppliers. Rivian plans to integrate Anthropic's Claude AI platform, pointing to broader commercial uses alongside the new chipmaker partnerships. The US$26b post IPO private placement and new Claude integration plans...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.828,
+   "models_agree": 0,
+   "collected_at": "2026-12-17T09:03:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Elon Musk Denies SpaceX-Broadcom Chip Report — Cathie Wood’s ARK Picks SpaceX Over Microsoft In AI Race",
+   "summary": "ARK futurist Brett Winton named SpaceX among five likely AI survivors, saying Microsoft “seems to have thrown in the towel.”",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=01d146c94ecef64c999537fa2755a4aceb3354c7311d621ec71b90fae09a65fb",
+   "published_utc": "2026-12-17T07:51:18+00:00",
+   "sentiment_text": "ARK futurist Brett Winton named SpaceX among five likely AI survivors, saying Microsoft “seems to have thrown in the towel.”",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.574,
+   "models_agree": 1,
+   "collected_at": "2026-12-17T09:03:59+00:00"
   }
  ]
 }
