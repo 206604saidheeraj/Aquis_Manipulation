@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T10:00:22+00:00",
+  "generated_at": "2026-12-18T10:56:51+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1326,
+  "total_articles": 1332,
   "runs": [
+   {
+    "collected_at": "2026-12-18T10:56:51+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-18T10:00:22+00:00",
     "count": 6
@@ -21653,6 +21657,102 @@
    "finbert_confidence": 0.909,
    "models_agree": 0,
    "collected_at": "2026-12-18T10:00:22+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+   "summary": "AI chips need a building and the power to run on. Three ETFs offer a way to own that part of the boom.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=cd2932a22a03204a54b247215ab7f6ff5cfbeecf90e57d2e853ddf67b2404945",
+   "published_utc": "2026-12-18T08:05:02+00:00",
+   "sentiment_text": "AI chips need a building and the power to run on. Three ETFs offer a way to own that part of the boom.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.881,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T10:56:51+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "“Three Earnings Seasons of Amazing Earnings” Went Unrewarded, per Mike Santoli. Micron’s Beat Tonight May Not Be Enough",
+   "summary": "Key TakeawaysMicron reports fiscal first-quarter results after the close tonight, and analysts expect $38. 49 of adjusted EPS, just above its $38.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2bf3225b4f7496d50e4bc5a797d8aabf46a5b622cfbf114c585e8626f16a014a",
+   "published_utc": "2026-12-18T09:18:11+00:00",
+   "sentiment_text": "Key TakeawaysMicron reports fiscal first-quarter results after the close tonight, and analysts expect $38. 49 of adjusted EPS, just above its $38.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.882,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T10:56:51+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Oracle, Micron Results Boost AI Sentiment — Nvidia Still Under Scanner As More CEO Affairs Come To Light",
+   "summary": "Commerce Secretary Howard Lutnick’s Senate testimony produced no new damaging revelations about Nvidia, helping calm traders’ anxiety.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b8897aff394d603124698468c5f206575225c9d74f47f14cea219226721f6a38",
+   "published_utc": "2026-12-18T09:06:53+00:00",
+   "sentiment_text": "Commerce Secretary Howard Lutnick’s Senate testimony produced no new damaging revelations about Nvidia, helping calm traders’ anxiety.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5109,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.708,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T10:56:51+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
+   "summary": "Apple is planning a product bonanza for iPhone’s 20th anniversary year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=10edbc2ece8ec5738631a92eee60aec136a8320eb2fe0fee1ea847c36722cebf",
+   "published_utc": "2026-12-18T08:36:13+00:00",
+   "sentiment_text": "Apple is planning a product bonanza for iPhone’s 20th anniversary year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.598,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T10:56:51+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
+   "summary": "Broadcom is a genius stock to buy right now.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8727b3f4b55b4c174791181e588fc9dbfcbaccbe6248718f22a90e1a4adcaba2",
+   "published_utc": "2026-12-18T09:26:01+00:00",
+   "sentiment_text": "Broadcom is a genius stock to buy right now.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.81,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T10:56:51+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Wells Fargo Just Cut Its Intel Target From $80 to $50",
+   "summary": "Key TakeawaysWells Fargo cut its Intel price target to $50 from $80 and kept its Equal Weight rating. The new target is 15% below the stock’s Dec.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f6d3dbd6ff6701590ca8ae12f5ae5753ff01cd43d93cf21fcf06411172abecb2",
+   "published_utc": "2026-12-18T09:40:58+00:00",
+   "sentiment_text": "Key TakeawaysWells Fargo cut its Intel price target to $50 from $80 and kept its Equal Weight rating. The new target is 15% below the stock’s Dec.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.908,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T10:56:51+00:00"
   }
  ]
 }
