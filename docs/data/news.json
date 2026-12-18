@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T02:06:53+00:00",
+  "generated_at": "2026-12-18T02:59:28+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1300,
+  "total_articles": 1305,
   "runs": [
+   {
+    "collected_at": "2026-12-18T02:59:28+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-18T01:17:36+00:00",
     "count": 20
@@ -21217,6 +21221,86 @@
    "finbert_confidence": 0.746,
    "models_agree": 0,
    "collected_at": "2026-12-18T01:17:36+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "What Micron Technology (MU) Said on Its Q1 Earnings Call",
+   "summary": "Micron Technology (NASDAQ:MU) expects DRAM markets to remain tighter in 2027 and 2028 than in 2026, even as the memory chipmaker adjusts its NAND outlook and prepares for higher costs from new factory startups, executives said on the company’s fiscal first-quarter 2027 post-earnings call. President",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a13f4ce90bee6ee26f55ddb5cb59d6ed1c19cde9333dec4fcb6e6f7765a5f9a9",
+   "published_utc": "2026-12-18T01:13:05+00:00",
+   "sentiment_text": "Micron Technology (NASDAQ:MU) expects DRAM markets to remain tighter in 2027 and 2028 than in 2026, even as the memory chipmaker adjusts its NAND outlook and prepares for higher costs from new factory startups, executives said on the company’s fiscal first-quarter 2027 post-earnings call. President",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.773,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T02:59:28+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Top 5 Debt Free Stocks to Buy for 2027",
+   "summary": "In this article, we look at the top 5 debt-free stocks to buy for 2027. The defining corporate behaviour of 2026 was borrowing. At the end of September the largest online retailer held about $114 billion in cash and investments and owed roughly $195 billion. The biggest software company held about $65 billion and owed […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8e81cb21b5e9f0c8a07be2d38f9ddeab756220cd7d379fa9c30d1c92c3b7aeeb",
+   "published_utc": "2026-12-18T01:35:08+00:00",
+   "sentiment_text": "In this article, we look at the top 5 debt-free stocks to buy for 2027. The defining corporate behaviour of 2026 was borrowing. At the end of September the largest online retailer held about $114 billion in cash and investments and owed roughly $195 billion. The biggest software company held about $65 billion and owed […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.909,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T02:59:28+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Could Applied Digital Actually Climb 55%? Or Is Wells Fargo Totally Wrong?",
+   "summary": "Key TakeawaysApplied Digital (APLD) received a price target cut from $55 to $18 from Wells Fargo on Dec. 16, implying approximately 55% upside from its $11.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2002ce324a94a4148f4497b734c01ffdf7927e2ec63b6ab08fe1b2956cde2fa5",
+   "published_utc": "2026-12-18T00:50:18+00:00",
+   "sentiment_text": "Key TakeawaysApplied Digital (APLD) received a price target cut from $55 to $18 from Wells Fargo on Dec. 16, implying approximately 55% upside from its $11.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.627,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T02:59:28+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+   "summary": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=85e3553a05b88b9c32d41c2cef25cfdc1de55e817b2191ae1a433da355ce8116",
+   "published_utc": "2026-12-18T00:29:22+00:00",
+   "sentiment_text": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5106,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.97,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T02:59:28+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+   "summary": "Nvidia sold Intel stock at the right time.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b46a318b1a4241eb5183651ac4cf3d53f1f301a214750d2efa3553e37e2b892e",
+   "published_utc": "2026-12-18T00:26:01+00:00",
+   "sentiment_text": "Nvidia sold Intel stock at the right time.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.92,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T02:59:28+00:00"
   }
  ]
 }
