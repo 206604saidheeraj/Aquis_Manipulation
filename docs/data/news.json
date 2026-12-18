@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T05:56:14+00:00",
+  "generated_at": "2026-12-18T07:23:34+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1315,
+  "total_articles": 1317,
   "runs": [
+   {
+    "collected_at": "2026-12-18T07:23:34+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-18T05:00:24+00:00",
     "count": 10
@@ -21465,6 +21469,38 @@
    "finbert_confidence": 0.92,
    "models_agree": 1,
    "collected_at": "2026-12-18T05:00:24+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up",
+   "summary": "Jim Cramer sees an impending breakout for Amazon on AI and cloud growth.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7d09c39d0775aba58562763ae8a314d5cf6194cdbe263f7bd0570e2ae8130297",
+   "published_utc": "2026-12-18T06:14:25+00:00",
+   "sentiment_text": "Jim Cramer sees an impending breakout for Amazon on AI and cloud growth.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5106,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.851,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T07:23:34+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Claude HR AI Link Could Be A Game Changer For Paychex (PAYX)",
+   "summary": "Paychex recently made its WISE workforce intelligence engine available as a connector for Claude, allowing clients to query HCM data in natural language, generate reports and communications, and automate recurring HR and payroll workflows while keeping existing role based permissions in place. The move signals Paychex pushing its AI tools into everyday productivity platforms like Claude, Microsoft 365 CoPilot, and Teams, which could reshape how its payroll and HR customers handle routine...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=61b865f805505619152949e14939d326bb3831f9a7e385d96751f30f0f579015",
+   "published_utc": "2026-12-18T05:14:13+00:00",
+   "sentiment_text": "Paychex recently made its WISE workforce intelligence engine available as a connector for Claude, allowing clients to query HCM data in natural language, generate reports and communications, and automate recurring HR and payroll workflows while keeping existing role based permissions in place. The move signals Paychex pushing its AI tools into everyday productivity platforms like Claude, Microsoft 365 CoPilot, and Teams, which could reshape how its payroll and HR customers handle routine...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8986,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.561,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T07:23:34+00:00"
   }
  ]
 }
