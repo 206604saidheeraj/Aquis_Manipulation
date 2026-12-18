@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T09:02:47+00:00",
+  "generated_at": "2026-12-18T10:00:22+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1320,
+  "total_articles": 1326,
   "runs": [
+   {
+    "collected_at": "2026-12-18T10:00:22+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-18T09:02:46+00:00",
     "count": 3
@@ -21553,6 +21557,102 @@
    "finbert_confidence": 0.952,
    "models_agree": 0,
    "collected_at": "2026-12-18T09:02:46+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple: A Safe Haven At An Unsafe Valuation (Rating Downgrade)",
+   "summary": "The bear case on Apple (AAPL) stock: nearly 35x forward earnings leaves little room for error with projected mid-single-digit FY27 earnings growth.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=15f87b5bf844e66da54ba92fbf606879214537d5ec134bcf0cc236f61688c0a6",
+   "published_utc": "2026-12-18T04:03:46+00:00",
+   "sentiment_text": "The bear case on Apple (AAPL) stock: nearly 35x forward earnings leaves little room for error with projected mid-single-digit FY27 earnings growth.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0422,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.679,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T10:00:22+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Is Uber The Taxi Now?",
+   "summary": "After a careful analysis of the taxi market, Aswath Damodaran estimated Uberâs intrinsic valuation to be slightly less than $6 billion.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=74cc2137150d92fbc4607a5cc34999d0d4b5fdd85532a49e77033ac61e55d218",
+   "published_utc": "2026-12-18T04:00:00+00:00",
+   "sentiment_text": "After a careful analysis of the taxi market, Aswath Damodaran estimated Uberâs intrinsic valuation to be slightly less than $6 billion.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1531,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.855,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T10:00:22+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
+   "summary": "Key TakeawaysThe Trade Desk (TTD) received an Underperform rating and a $12 price target from Mizuho on Dec. 16, implying approximately 18% downside.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=971ef9137bd8212468bd8b9546b0fb42cecd2b4d24ccb2adf95e500d7d10415b",
+   "published_utc": "2026-12-18T08:15:57+00:00",
+   "sentiment_text": "Key TakeawaysThe Trade Desk (TTD) received an Underperform rating and a $12 price target from Mizuho on Dec. 16, implying approximately 18% downside.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.25,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.951,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T10:00:22+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+   "summary": "AI chips need a building and the power to run on. Three ETFs offer a way to own that part of the boom.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=cd2932a22a03204a54b247215ab7f6ff5cfbeecf90e57d2e853ddf67b2404945",
+   "published_utc": "2026-12-18T08:05:02+00:00",
+   "sentiment_text": "AI chips need a building and the power to run on. Three ETFs offer a way to own that part of the boom.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.881,
+   "models_agree": 1,
+   "collected_at": "2026-12-18T10:00:22+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How",
+   "summary": "Key TakeawaysOn Dec. 17, Morgan Stanley called Microsoft its top large-cap software stock, with an Overweight rating and a $650 price target, 48% above that day’s close.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3037cfe5fcc698b710f9dd354c4b67b99936c5202844eb8e63a0f145dc67b064",
+   "published_utc": "2026-12-18T05:20:32+00:00",
+   "sentiment_text": "Key TakeawaysOn Dec. 17, Morgan Stanley called Microsoft its top large-cap software stock, with an Overweight rating and a $650 price target, 48% above that day’s close.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1779,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.915,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T10:00:22+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Top 5 Debt Free Stocks to Buy for 2027",
+   "summary": "In this article, we look at the top 5 debt-free stocks to buy for 2027. The defining corporate behaviour of 2026 was borrowing. At the end of September the largest online retailer held about $114 billion in cash and investments and owed roughly $195 billion. The biggest software company held about $65 billion and owed […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8e81cb21b5e9f0c8a07be2d38f9ddeab756220cd7d379fa9c30d1c92c3b7aeeb",
+   "published_utc": "2026-12-18T01:35:08+00:00",
+   "sentiment_text": "In this article, we look at the top 5 debt-free stocks to buy for 2027. The defining corporate behaviour of 2026 was borrowing. At the end of September the largest online retailer held about $114 billion in cash and investments and owed roughly $195 billion. The biggest software company held about $65 billion and owed […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.909,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T10:00:22+00:00"
   }
  ]
 }
