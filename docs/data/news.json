@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T07:23:34+00:00",
+  "generated_at": "2026-12-18T09:02:47+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1317,
+  "total_articles": 1320,
   "runs": [
+   {
+    "collected_at": "2026-12-18T09:02:46+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-18T07:23:34+00:00",
     "count": 2
@@ -21501,6 +21505,54 @@
    "finbert_confidence": 0.561,
    "models_agree": 1,
    "collected_at": "2026-12-18T07:23:34+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon",
+   "summary": "New York City Mayor Zohran Mamdani celebrated the City Council’s passage of the Delivery Protection Act, which would make the municipality the first to license and regulate last-mile delivery companies, a measure that Amazon.com Inc. (NASDAQ:AMZN) warned would upend how it delivers packages in the city. Accuses Amazon of Scare Tactics The Council passed the bill 41-8 on Thursday, limiting how delivery companies outsource work to subcontractors and requiring them to get a city license. Licensing",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f66d4942fb73746517124ec4f16f16a8263601970fd291d34d5b5a2c149bfa01",
+   "published_utc": "2026-12-18T06:34:40+00:00",
+   "sentiment_text": "New York City Mayor Zohran Mamdani celebrated the City Council’s passage of the Delivery Protection Act, which would make the municipality the first to license and regulate last-mile delivery companies, a measure that Amazon.com Inc. (NASDAQ:AMZN) warned would upend how it delivers packages in the city. Accuses Amazon of Scare Tactics The Council passed the bill 41-8 on Thursday, limiting how delivery companies outsource work to subcontractors and requiring them to get a city license. Licensing",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3182,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.616,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T09:02:46+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+   "summary": "Deepwater Asset Management’s Gene Munster has turned more optimistic on Alphabet Inc. (NASDAQ:GOOG) after Google moved to tighten access to its Workspace services for third-party AI agents. Gene Munster Reassesses Google’s AI Agent Strategy On Thursday, Munster said he was moving from a cautious to a “cautiously optimistic” stance on Google, reversing his earlier concerns that the company was falling behind in the AI agent race. “Yesterday’s Google announcement that they will soon start restrict",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=69426a3315e48a82c81e203f7e37a1fb7c763a3e1c2823525d2fb2a0e0d92a7a",
+   "published_utc": "2026-12-18T05:07:57+00:00",
+   "sentiment_text": "Deepwater Asset Management’s Gene Munster has turned more optimistic on Alphabet Inc. (NASDAQ:GOOG) after Google moved to tighten access to its Workspace services for third-party AI agents. Gene Munster Reassesses Google’s AI Agent Strategy On Thursday, Munster said he was moving from a cautious to a “cautiously optimistic” stance on Google, reversing his earlier concerns that the company was falling behind in the AI agent race. “Yesterday’s Google announcement that they will soon start restrict",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1263,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.696,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T09:02:46+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+   "summary": "The PHLX Semiconductor Index (SOX) is up 21% from its recent low.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=53ff7607811b563498cc8573045ac4ac3e6ca7f5ff1bc2e2c06dc8eaf234fc8e",
+   "published_utc": "2026-12-18T05:54:50+00:00",
+   "sentiment_text": "The PHLX Semiconductor Index (SOX) is up 21% from its recent low.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.952,
+   "models_agree": 0,
+   "collected_at": "2026-12-18T09:02:46+00:00"
   }
  ]
 }
