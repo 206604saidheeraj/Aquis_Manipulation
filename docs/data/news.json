@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T21:46:34+00:00",
+  "generated_at": "2026-12-19T22:45:47+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1549,
+  "total_articles": 1557,
   "runs": [
+   {
+    "collected_at": "2026-12-19T22:45:47+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2026-12-19T20:49:43+00:00",
     "count": 4
@@ -25317,6 +25321,134 @@
    "finbert_confidence": 0.724,
    "models_agree": 1,
    "collected_at": "2026-12-19T20:49:43+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Toys \"R\" Us Is Back From The Dead... or is it?",
+   "summary": "Toys \"R\" Us announced it's opening 120 new stores. But is the old Toys \"R\" Us actually back?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=79be50b4bff285005a9e46c0150252c28df8b8158aef3c59760ddf2900e5f035",
+   "published_utc": "2026-12-19T20:33:00+00:00",
+   "sentiment_text": "Toys \"R\" Us announced it's opening 120 new stores. But is the old Toys \"R\" Us actually back?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.87,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
+   "summary": "Amazon.com (NasdaqGS:AMZN) signed the White House Super Intelligence Accord on 19 December 2026 alongside other major AI developers. The accord sets government backed oversight for Amazon's advanced AI models, including commitments on safety evaluations and incident reporting. Amazon agreed to partner with drone delivery startup Zipline, planning to start joint US delivery operations in 2027. The Zipline deal marks the first time Amazon will supplement its Prime Air drones with an external...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=76b8699264457e46744997cb73b3979476f0e6201f705e7e6ebb9ad741eea591",
+   "published_utc": "2026-12-19T20:06:31+00:00",
+   "sentiment_text": "Amazon.com (NasdaqGS:AMZN) signed the White House Super Intelligence Accord on 19 December 2026 alongside other major AI developers. The accord sets government backed oversight for Amazon's advanced AI models, including commitments on safety evaluations and incident reporting. Amazon agreed to partner with drone delivery startup Zipline, planning to start joint US delivery operations in 2027. The Zipline deal marks the first time Amazon will supplement its Prime Air drones with an external...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9423,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.854,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+   "summary": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=eb448f209402a692745ad6e14f43a7308fd16ae2b7a08bc4f6254f0d3a8f70fe",
+   "published_utc": "2026-12-19T19:00:07+00:00",
+   "sentiment_text": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4404,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.971,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+   "summary": "Apple doesn't need to spend on AI data centers -- as its peers do -- to win with the technology.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=632d8adc81834136bd47c320c7939fa0c6f6eaf7382c4a15e91d303e633185bd",
+   "published_utc": "2026-12-19T20:20:02+00:00",
+   "sentiment_text": "Apple doesn't need to spend on AI data centers -- as its peers do -- to win with the technology.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5859,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.58,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+   "summary": "Uber is printing billions in free cash flow, yet Jim Cramer won't call a bottom. One analyst forecast shows where the ride-hailing giant could lose customers by 2028, and it puts a famous billionaire bull on the spot.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0a5f63edf1eefaf58993107b3234b638c3c46cdeca3263df437d9719e3bec8e3",
+   "published_utc": "2026-12-19T20:07:25+00:00",
+   "sentiment_text": "Uber is printing billions in free cash flow, yet Jim Cramer won't call a bottom. One analyst forecast shows where the ride-hailing giant could lose customers by 2028, and it puts a famous billionaire bull on the spot.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1531,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.952,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+   "summary": "Key TakeawaysGoldman Sachs’ Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. That money comes from Microsoft, Meta, Alphabet and Amazon, and it lands as revenue at suppliers like Nvidia.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a42ca4f7160c051def0964a4d61ba0492becb8f2488e73e46561f54eb2844f18",
+   "published_utc": "2026-12-19T15:52:08+00:00",
+   "sentiment_text": "Key TakeawaysGoldman Sachs’ Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. That money comes from Microsoft, Meta, Alphabet and Amazon, and it lands as revenue at suppliers like Nvidia.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5859,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.888,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+   "summary": "Satya Nadella sold 838,584 Microsoft shares for $285 million in November 2021, less than six weeks before Washington's 7% capital gains tax began. Five years later, a 66-year-old retiree with 2,500 shares can sell half across two tax years and owe the state $0.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=105cc255be00d42198dd282d61945c9649027cde943bda8245762e709c62520f",
+   "published_utc": "2026-12-19T20:17:00+00:00",
+   "sentiment_text": "Satya Nadella sold 838,584 Microsoft shares for $285 million in November 2021, less than six weeks before Washington's 7% capital gains tax began. Five years later, a 66-year-old retiree with 2,500 shares can sell half across two tax years and owe the state $0.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7003,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.806,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Banks Face “a Massive Capex Cycle” for a Post-Quantum World, per Josh Brown. That’s Bad News for JPMorgan",
+   "summary": "Key TakeawaysMicrosoft moved its post-quantum encryption target up to the end of 2027, and JPMorgan CEO Jamie Dimon has reportedly set a July 2027 target for parts of his bank. Banks have to pay for this security work before it brings in any revenue, which is bad news for JPMorgan’s 20% returns.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=abcc5ec898c724d228855612f41b435fd9dcc94b753f1ffdfb799cf39f18d1e4",
+   "published_utc": "2026-12-19T19:21:09+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft moved its post-quantum encryption target up to the end of 2027, and JPMorgan CEO Jamie Dimon has reportedly set a July 2027 target for parts of his bank. Banks have to pay for this security work before it brings in any revenue, which is bad news for JPMorgan’s 20% returns.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3612,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.954,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T22:45:47+00:00"
   }
  ]
 }
