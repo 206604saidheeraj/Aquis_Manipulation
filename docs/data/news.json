@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T19:47:39+00:00",
+  "generated_at": "2026-12-19T20:49:43+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1545,
+  "total_articles": 1549,
   "runs": [
+   {
+    "collected_at": "2026-12-19T20:49:43+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-19T18:55:36+00:00",
     "count": 9
@@ -25249,6 +25253,70 @@
    "finbert_confidence": 0.773,
    "models_agree": 0,
    "collected_at": "2026-12-19T18:55:36+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "If You Had Invested $10,000 in Amazon Stock 20 Years Ago, Here's How Much You'd Have Today",
+   "summary": "Amazon has been one of the most important tech companies over the past 20 years, and investors have come along for the ride.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1c2f183789a563e841432b3e7b8b9ac3e54df8de5d5e11686c4b5cef637818f3",
+   "published_utc": "2026-12-19T19:22:01+00:00",
+   "sentiment_text": "Amazon has been one of the most important tech companies over the past 20 years, and investors have come along for the ride.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4201,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.647,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T20:49:43+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+   "summary": "Key TakeawaysAI scientist Gary Marcus said on the RiskReversal Pod that he’s hearing rumors that OpenAI CEO Sam Altman could be replaced, and that its IPO may not go through. Microsoft’s earnings barely depend on OpenAI, which added just $207 million to its $36.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3fae466454f39ed56c51b1b257bbc3ec7ad1810eeb593b4b319f3547a0a7be22",
+   "published_utc": "2026-12-19T19:21:06+00:00",
+   "sentiment_text": "Key TakeawaysAI scientist Gary Marcus said on the RiskReversal Pod that he’s hearing rumors that OpenAI CEO Sam Altman could be replaced, and that its IPO may not go through. Microsoft’s earnings barely depend on OpenAI, which added just $207 million to its $36.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.823,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T20:49:43+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "What Atea (OB:ATEA) Holders Saw Early",
+   "summary": "Atea’s recent headlines talk about double digit profit growth and awards from Microsoft, yet the more surprising story sits in what owning the stock actually delivered. For Atea shareholders, the return from the start of the year was 26.5%, including dividends. If you had been weighing those 2025 frame agreements against worries about cloud pressure and vendor incentives back on 2026-01-01, what really tipped the scales in deciding whether to commit fresh capital? Atea is not the only name...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f6e5e3e6d8368ed2fc2109ba2612066c499b55562f08fc26624f12d877f66c23",
+   "published_utc": "2026-12-19T19:07:11+00:00",
+   "sentiment_text": "Atea’s recent headlines talk about double digit profit growth and awards from Microsoft, yet the more surprising story sits in what owning the stock actually delivered. For Atea shareholders, the return from the start of the year was 26.5%, including dividends. If you had been weighing those 2025 frame agreements against worries about cloud pressure and vendor incentives back on 2026-01-01, what really tipped the scales in deciding whether to commit fresh capital? Atea is not the only name...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9152,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.873,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T20:49:43+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant",
+   "summary": "Key TakeawaysTexas regulators approved air permits on Dec. 16 for Project Kilby, the 2.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4cd777dc3bab0ea50914e37d335dd709f5d89acb3bbd5a226b4f80dcf685e057",
+   "published_utc": "2026-12-19T17:51:19+00:00",
+   "sentiment_text": "Key TakeawaysTexas regulators approved air permits on Dec. 16 for Project Kilby, the 2.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4215,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.724,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T20:49:43+00:00"
   }
  ]
 }
