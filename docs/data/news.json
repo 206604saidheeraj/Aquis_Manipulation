@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T13:52:33+00:00",
+  "generated_at": "2026-12-19T14:47:56+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1519,
+  "total_articles": 1527,
   "runs": [
+   {
+    "collected_at": "2026-12-19T14:47:56+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2026-12-19T13:52:33+00:00",
     "count": 7
@@ -24817,6 +24821,134 @@
    "finbert_confidence": 0.677,
    "models_agree": 0,
    "collected_at": "2026-12-19T13:52:33+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "The AI Trade May Have Bottomed- 3 Stocks I'm Buying",
+   "summary": "The bull case for the AI trade: policy nears peak hawkishness, the dollar nears a top and sentiment hits extreme lows; the portfolio is up 17% YTD.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=7867c662637e5648a76e781f39b047b2c6b466430d4136f4671ca70ffcf8ccc1",
+   "published_utc": "2026-12-19T09:01:57+00:00",
+   "sentiment_text": "The bull case for the AI trade: policy nears peak hawkishness, the dollar nears a top and sentiment hits extreme lows; the portfolio is up 17% YTD.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0754,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.946,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
+   "summary": "The world's most famous stock portfolio holds zero chip stocks. That's not an accident.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1423a76a39a38b03a3b2807a2e4c41c6f34d11bac3f5c984143f09dfa38cd0a0",
+   "published_utc": "2026-12-19T12:50:02+00:00",
+   "sentiment_text": "The world's most famous stock portfolio holds zero chip stocks. That's not an accident.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3724,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.898,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
+   "summary": "A furious three-day rally erased most of the damage, but the S&P 500 must clear one exact line on one exact day. Eight thin holiday sessions, a key inflation report, and a 5% Treasury yield stand in the way.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4d664ed71e95d3fd160085c4704238effe5c50d029bf4e5e90884bfc01774af2",
+   "published_utc": "2026-12-19T12:17:51+00:00",
+   "sentiment_text": "A furious three-day rally erased most of the damage, but the S&P 500 must clear one exact line on one exact day. Eight thin holiday sessions, a key inflation report, and a 5% Treasury yield stand in the way.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6776,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.878,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
+   "summary": "Key TakeawaysSen. Angus King’s bill would hold AI developers such as Alphabet and Anthropic strictly liable for cyberattacks on critical infrastructure that use their models, without proof of negligence.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0a6fa8dff79ef4e16f2ad964a5d9a83f46ae110f5b91ee176db73343ba879d56",
+   "published_utc": "2026-12-19T13:06:39+00:00",
+   "sentiment_text": "Key TakeawaysSen. Angus King’s bill would hold AI developers such as Alphabet and Anthropic strictly liable for cyberattacks on critical infrastructure that use their models, without proof of negligence.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3182,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.614,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
+   "summary": "Key TakeawaysA reported internal memo puts training an AI model “in the same class as today’s leaders” among Meta’s 2027 goals, along with launching Muse for Enterprise in the first half of the year. That goal admits Meta’s models trail rivals such as Alphabet’s Gemini, and catching up points to more capital spending in 2027.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1b922560703a946b371165b2a4b5ba42d19b2116cbc9ec25d356f176c7004c6b",
+   "published_utc": "2026-12-19T13:06:37+00:00",
+   "sentiment_text": "Key TakeawaysA reported internal memo puts training an AI model “in the same class as today’s leaders” among Meta’s 2027 goals, along with launching Muse for Enterprise in the first half of the year. That goal admits Meta’s models trail rivals such as Alphabet’s Gemini, and catching up points to more capital spending in 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.798,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
+   "summary": "Alphabet's earnings multiple has sunk near a ten-year low while its free cash flow turns negative, and a paper fortune tied to Anthropic muddies the picture. Which earnings number should investors actually trust?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9181b08c5d12f2345b9c7baca1dfa33952ebaec07e384d396901cc2a316cdd49",
+   "published_utc": "2026-12-19T12:47:37+00:00",
+   "sentiment_text": "Alphabet's earnings multiple has sunk near a ten-year low while its free cash flow turns negative, and a paper fortune tied to Anthropic muddies the picture. Which earnings number should investors actually trust?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2732,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.931,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "A $2.1 Billion Fund Bought These 3 Stocks Last Quarter",
+   "summary": "Key TakeawaysA fund with $2. 05 billion of US stocks added to SpaceX, Hewlett Packard Enterprise and Alphabet in the third quarter.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4a09505b9469d25e4792dde1d66d4fdf20522c8018b5b4926cb4087372524c52",
+   "published_utc": "2026-12-19T12:22:18+00:00",
+   "sentiment_text": "Key TakeawaysA fund with $2. 05 billion of US stocks added to SpaceX, Hewlett Packard Enterprise and Alphabet in the third quarter.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.7,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alibaba’s Qwen3.8 Flash Beats Qwen4 Max and Claude Fable 5.1 on the DualEntry Accounting AI Benchmark",
+   "summary": "NEW YORK, December 19, 2026--Alibaba’s Qwen3.8 Flash scored 87.1% on the DualEntry Accounting AI Benchmark, getting 88 of 101 accounting tasks right and placing sixth among [37] leading AI models tested, level with DeepSeek’s V4.1 Flash 1214.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8c88e9bad40426c5e8187fefb66c7624fdbc536a732731792ad014f9c1ea39cc",
+   "published_utc": "2026-12-19T12:07:00+00:00",
+   "sentiment_text": "NEW YORK, December 19, 2026--Alibaba’s Qwen3.8 Flash scored 87.1% on the DualEntry Accounting AI Benchmark, getting 88 of 101 accounting tasks right and placing sixth among [37] leading AI models tested, level with DeepSeek’s V4.1 Flash 1214.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.947,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T14:47:56+00:00"
   }
  ]
 }
