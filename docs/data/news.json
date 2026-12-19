@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T13:01:16+00:00",
+  "generated_at": "2026-12-19T13:52:33+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1512,
+  "total_articles": 1519,
   "runs": [
+   {
+    "collected_at": "2026-12-19T13:52:33+00:00",
+    "count": 7
+   },
    {
     "collected_at": "2026-12-19T13:01:15+00:00",
     "count": 13
@@ -24701,6 +24705,118 @@
    "finbert_confidence": 0.945,
    "models_agree": 1,
    "collected_at": "2026-12-19T13:01:15+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+   "summary": "Commerce Secretary Howard Lutnick told senators that Nvidia CEO Jensen Huang had complained that export licenses had cost the company $40 billion in sales.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4e7d77b330be9278fb4899dc388017c327bc70acdcc6d287ed53b79bc5d40fb0",
+   "published_utc": "2026-12-19T12:30:00+00:00",
+   "sentiment_text": "Commerce Secretary Howard Lutnick told senators that Nvidia CEO Jensen Huang had complained that export licenses had cost the company $40 billion in sales.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4019,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.96,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T13:52:33+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Analysts Jump On The Anthropic Love Train",
+   "summary": "Anthropic, priced at $83/share back on November 18th, saw an initial bounce and then closed slightly below that price on 11/24.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=e90cc6284bc17a8d2b2b351c4ff896ad4b5b503e565872fe0b30630d3c68d8a5",
+   "published_utc": "2026-12-19T08:30:00+00:00",
+   "sentiment_text": "Anthropic, priced at $83/share back on November 18th, saw an initial bounce and then closed slightly below that price on 11/24.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.956,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T13:52:33+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Buy Now, Pay Next Christmas: The Golden Age Of Suppliers Ends, Send In The Payers",
+   "summary": "Cash is the new constraint: Amazon takes 153 days to pay, up from 109 a year ago, while Nvidia's payment terms extend up to a year.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=0b992fbc3a25f0ec2cd5ecb73235af864c8de8b2422560d01130c9b76d269981",
+   "published_utc": "2026-12-19T08:30:00+00:00",
+   "sentiment_text": "Cash is the new constraint: Amazon takes 153 days to pay, up from 109 a year ago, while Nvidia's payment terms extend up to a year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.25,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.833,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T13:52:33+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "What Moved Markets This Week",
+   "summary": "The S&P 500 rose 2.5% for the week as October CPI climbed 0.4%, above 0.3% forecasts, putting a 50-basis-point December hike back in consideration.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=8b9be545a8c1bb6007ebaa283cd1122b49857f0695e148977c43cca74131ff4a",
+   "published_utc": "2026-12-19T08:24:32+00:00",
+   "sentiment_text": "The S&P 500 rose 2.5% for the week as October CPI climbed 0.4%, above 0.3% forecasts, putting a 50-basis-point December hike back in consideration.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.941,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T13:52:33+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Understanding QQQ's Performance Through Market Cycles",
+   "summary": "Since its 1999 inception through September 30, 2026, Invesco QQQ ETF has outpaced both the S&P 500 Index and the Russell 1000 Growth Index.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=898fdff5230a0492d1cb40a423e0e3759267351c6d2707cf568789bea991ab0b",
+   "published_utc": "2026-12-19T03:15:00+00:00",
+   "sentiment_text": "Since its 1999 inception through September 30, 2026, Invesco QQQ ETF has outpaced both the S&P 500 Index and the Russell 1000 Growth Index.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.952,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T13:52:33+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "QQQM: Innovation For The Long Term",
+   "summary": "The Invesco NASDAQ 100 ETF provides exposure to the innovative companies of the Nasdaq-100 Index.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=8766f2761e9276dd90c783af82ada19c36ef5ef3fb625a187f6e819c8e468a98",
+   "published_utc": "2026-12-19T04:25:00+00:00",
+   "sentiment_text": "The Invesco NASDAQ 100 ETF provides exposure to the innovative companies of the Nasdaq-100 Index.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4404,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.768,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T13:52:33+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Is VGT an AI Bubble Waiting to Pop? Look at Its Top 3 Holdings.",
+   "summary": "Earnings suggest this tech fund is reasonably priced, but its real vulnerability could be hiding in plain sight.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=be7a457bbc8b44799232e351fd635e645d5bfa58ccccb1c11777a9d0e20f4116",
+   "published_utc": "2026-12-19T04:20:02+00:00",
+   "sentiment_text": "Earnings suggest this tech fund is reasonably priced, but its real vulnerability could be hiding in plain sight.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.631,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.677,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T13:52:33+00:00"
   }
  ]
 }
