@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T02:05:30+00:00",
+  "generated_at": "2026-12-19T02:56:49+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1477,
+  "total_articles": 1480,
   "runs": [
+   {
+    "collected_at": "2026-12-19T02:56:49+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-19T01:17:03+00:00",
     "count": 12
@@ -24105,6 +24109,54 @@
    "finbert_confidence": 0.894,
    "models_agree": 1,
    "collected_at": "2026-12-19T01:17:03+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+   "summary": "Alphabet (NasdaqGS:GOOGL) is facing lawsuits from four U.S. states seeking to pause advanced AI model development pending safety reviews. The complaints target Alphabet and several large AI developers over alleged safety oversights and limited transparency around powerful AI systems. State attorneys general are asking courts to require independent assessments before companies roll out next generation AI products to the public. These new state lawsuits to halt advanced AI work at Alphabet...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5950bf9c8cb8ca7d0297fe70c8599a761c5efa0a393e275b0fce7c3b1b9705a4",
+   "published_utc": "2026-12-19T01:15:55+00:00",
+   "sentiment_text": "Alphabet (NasdaqGS:GOOGL) is facing lawsuits from four U.S. states seeking to pause advanced AI model development pending safety reviews. The complaints target Alphabet and several large AI developers over alleged safety oversights and limited transparency around powerful AI systems. State attorneys general are asking courts to require independent assessments before companies roll out next generation AI products to the public. These new state lawsuits to halt advanced AI work at Alphabet...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6808,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.919,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T02:56:49+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+   "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a “golden age” for cybersecurity.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f4f67480bac3d5396d7691f31063d94258f54dceabca19ade0e3df919805e596",
+   "published_utc": "2026-12-19T01:02:35+00:00",
+   "sentiment_text": "Cybersecurity stocks were among the top gainers after BofA highlighted a “golden age” for cybersecurity.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.691,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T02:56:49+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
+   "summary": "Cloud adoption, AI workloads and demand for low-latency, event-driven analytics are driving investment in managed stream processing, highlighted by IBM's $11 billion acquisition of Confluent.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Streaming Data Processing System Software Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Streaming Data Processing System Software Market to Reach $16.04 Billion by 2030 The global streaming data processing system software market is",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ef5ca8321480a69e733f1f6abf1c959f6c1fde0f1ded482888ec4cca79bbcb24",
+   "published_utc": "2026-12-18T20:57:00+00:00",
+   "sentiment_text": "Cloud adoption, AI workloads and demand for low-latency, event-driven analytics are driving investment in managed stream processing, highlighted by IBM's $11 billion acquisition of Confluent.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Streaming Data Processing System Software Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Streaming Data Processing System Software Market to Reach $16.04 Billion by 2030 The global streaming data processing system software market is",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1027,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.614,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T02:56:49+00:00"
   }
  ]
 }
