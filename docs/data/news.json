@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T03:56:09+00:00",
+  "generated_at": "2026-12-19T04:54:20+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1480,
+  "total_articles": 1481,
   "runs": [
+   {
+    "collected_at": "2026-12-19T04:54:20+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-19T02:56:49+00:00",
     "count": 3
@@ -24157,6 +24161,22 @@
    "finbert_confidence": 0.614,
    "models_agree": 0,
    "collected_at": "2026-12-19T02:56:49+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "1 Major Red Flag for Apple Investors in 2027",
+   "summary": "Apple's stock is priced at a premium to its peers.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=db688968ecf1122268962b584be04e3930a64ea25de4964222281e755a7176fe",
+   "published_utc": "2026-12-19T03:00:02+00:00",
+   "sentiment_text": "Apple's stock is priced at a premium to its peers.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.795,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T04:54:20+00:00"
   }
  ]
 }
