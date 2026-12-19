@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T04:54:20+00:00",
+  "generated_at": "2026-12-19T05:50:34+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1481,
+  "total_articles": 1484,
   "runs": [
+   {
+    "collected_at": "2026-12-19T05:50:34+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-19T04:54:20+00:00",
     "count": 1
@@ -24177,6 +24181,54 @@
    "finbert_confidence": 0.795,
    "models_agree": 1,
    "collected_at": "2026-12-19T04:54:20+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Higher High For Semis; Mega-Caps Remain Scattered",
+   "summary": "The S&P 500 ETF (SPY) has seen a nice bounce over the last two days.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=c43aa67f6ab1175fec22a6776231cb2682e1cdac651470fecf5994a4271a95ac",
+   "published_utc": "2026-12-19T00:25:00+00:00",
+   "sentiment_text": "The S&P 500 ETF (SPY) has seen a nice bounce over the last two days.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4215,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.947,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T05:50:34+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Our 2027 Outlook: Where We See The AI Trade Heading Into 2027",
+   "summary": "For a few years, investing across the AI value chain was enough. That changed in 2026 as the AI trade began to diverge.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=77e4d1d3bfdc882a02df6c0ac307962c970d7fe31dee2ba4292e7f37faf6032e",
+   "published_utc": "2026-12-18T23:51:00+00:00",
+   "sentiment_text": "For a few years, investing across the AI value chain was enough. That changed in 2026 as the AI trade began to diverge.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.34,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.877,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T05:50:34+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
+   "summary": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn’t think capital markets can fund $1. 6 trillion to $1.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b74b6d7ee6a8c06e61ab8ce7001a1f9c5099259247e9d7f4b3943035370e7aac",
+   "published_utc": "2026-12-18T21:12:43+00:00",
+   "sentiment_text": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn’t think capital markets can fund $1. 6 trillion to $1.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.899,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T05:50:34+00:00"
   }
  ]
 }
