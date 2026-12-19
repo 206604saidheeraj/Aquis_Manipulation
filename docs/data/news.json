@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T07:07:05+00:00",
+  "generated_at": "2026-12-19T07:57:36+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1488,
+  "total_articles": 1490,
   "runs": [
+   {
+    "collected_at": "2026-12-19T07:57:36+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-19T07:07:05+00:00",
     "count": 4
@@ -24297,6 +24301,38 @@
    "finbert_confidence": 0.565,
    "models_agree": 0,
    "collected_at": "2026-12-19T07:07:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet: Misconstrued, Unloved, And On Sale For Christmas",
+   "summary": "The bull case for Alphabet: Google Cloud has a $561 billion backlog, and revenue grew 25% in Q3; Waymo could eye an IPO in 2027.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=fe570ba2b302eb1706a5512a9aa7937d629e6a58a137017f18fc8b3b98226ad3",
+   "published_utc": "2026-12-19T02:01:42+00:00",
+   "sentiment_text": "The bull case for Alphabet: Google Cloud has a $561 billion backlog, and revenue grew 25% in Q3; Waymo could eye an IPO in 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.69,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T07:57:36+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
+   "summary": "AI-powered smart glasses, AR remote assistance and exoskeletons are moving from pilots to scaled deployments in manufacturing, logistics and field service, with North America the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"B2B Enterprise and Industrial Wearables Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The global B2B enterprise and industrial wearables market reached USD 12.55 billion in 202",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=cce43c0a397be884bf0dab144d96d9a4260577c067e21c044551d570224503fc",
+   "published_utc": "2026-12-18T21:50:00+00:00",
+   "sentiment_text": "AI-powered smart glasses, AR remote assistance and exoskeletons are moving from pilots to scaled deployments in manufacturing, logistics and field service, with North America the largest market.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"B2B Enterprise and Industrial Wearables Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The global B2B enterprise and industrial wearables market reached USD 12.55 billion in 202",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7845,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.682,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T07:57:36+00:00"
   }
  ]
 }
