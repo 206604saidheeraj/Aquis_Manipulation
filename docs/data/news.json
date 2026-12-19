@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T08:53:48+00:00",
+  "generated_at": "2026-12-19T09:51:35+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1493,
+  "total_articles": 1497,
   "runs": [
+   {
+    "collected_at": "2026-12-19T09:51:35+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-19T08:53:48+00:00",
     "count": 3
@@ -24385,6 +24389,70 @@
    "finbert_confidence": 0.565,
    "models_agree": 1,
    "collected_at": "2026-12-19T08:53:48+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "QQQM: Innovation For The Long Term",
+   "summary": "The Invesco NASDAQ 100 ETF provides exposure to the innovative companies of the Nasdaq-100 Index.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=8766f2761e9276dd90c783af82ada19c36ef5ef3fb625a187f6e819c8e468a98",
+   "published_utc": "2026-12-19T04:25:00+00:00",
+   "sentiment_text": "The Invesco NASDAQ 100 ETF provides exposure to the innovative companies of the Nasdaq-100 Index.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4404,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.768,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T09:51:35+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
+   "summary": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=827cb0eef88aa0573ba69acc5b954e280b36ab421766796fbdf1a4de701afbea",
+   "published_utc": "2026-12-18T23:05:01+00:00",
+   "sentiment_text": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1406,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.821,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T09:51:35+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Most Active S&P 500 Stocks on December 18: Semiconductor and Consumer Names Lead Trading",
+   "summary": "S&P 500 most-active trading on December 18 concentrated in semiconductor and consumer stocks such as NVIDIA, SanDisk, Intel, Apple, Micron, Nike, Ford, Amazon, Carnival and Tesla.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=752cb7ec80121fcbaf82897147a689275c16ab01cb6dfc3e6d15694d0870c078",
+   "published_utc": "2026-12-18T19:05:41+00:00",
+   "sentiment_text": "S&P 500 most-active trading on December 18 concentrated in semiconductor and consumer stocks such as NVIDIA, SanDisk, Intel, Apple, Micron, Nike, Ford, Amazon, Carnival and Tesla.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.839,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T09:51:35+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Most Active Stocks in Today's US Session: NIVF, NVDA and CDT Lead Volume",
+   "summary": "Most active US stocks in today's session: NewGenIVF, NVIDIA, CDT Equity, T1 Energy, Jupiter Neurosciences and others, with share volume and price moves.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=b87250713b7f3b0a7d23e494f8ca1a0dbbce905039c0d752c3f4533d4f4ac20c",
+   "published_utc": "2026-12-18T19:00:15+00:00",
+   "sentiment_text": "Most active US stocks in today's session: NewGenIVF, NVIDIA, CDT Equity, T1 Energy, Jupiter Neurosciences and others, with share volume and price moves.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7425,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.504,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T09:51:35+00:00"
   }
  ]
 }
