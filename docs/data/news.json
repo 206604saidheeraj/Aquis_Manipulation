@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T05:50:34+00:00",
+  "generated_at": "2026-12-19T07:07:05+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1484,
+  "total_articles": 1488,
   "runs": [
+   {
+    "collected_at": "2026-12-19T07:07:05+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-19T05:50:34+00:00",
     "count": 3
@@ -24229,6 +24233,70 @@
    "finbert_confidence": 0.899,
    "models_agree": 1,
    "collected_at": "2026-12-19T05:50:34+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "3 Monster Stocks to Hold for the Next 20 Years",
+   "summary": "Amazon, MercadoLibre, and Shopify are laying the groundwork for businesses that could look very different by 2046.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7584ca10103958d5ffc23a96251bfb0b353fc3071859d648344ac8f0d6f1f9ea",
+   "published_utc": "2026-12-19T04:50:01+00:00",
+   "sentiment_text": "Amazon, MercadoLibre, and Shopify are laying the groundwork for businesses that could look very different by 2046.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.829,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T07:07:05+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Is VGT an AI Bubble Waiting to Pop? Look at Its Top 3 Holdings.",
+   "summary": "Earnings suggest this tech fund is reasonably priced, but its real vulnerability could be hiding in plain sight.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=be7a457bbc8b44799232e351fd635e645d5bfa58ccccb1c11777a9d0e20f4116",
+   "published_utc": "2026-12-19T04:20:02+00:00",
+   "sentiment_text": "Earnings suggest this tech fund is reasonably priced, but its real vulnerability could be hiding in plain sight.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.631,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.677,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T07:07:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+   "summary": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=31a1f6fff51f8320559c3ea83fb2c77bf58027979106536772c0e8a6bf4d9919",
+   "published_utc": "2026-12-18T22:15:10+00:00",
+   "sentiment_text": "Apple shares climbed as investors weighed how the memory supply deal could shape costs and margins, today, Dec. 18, 2026.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.565,
+   "models_agree": 1,
+   "collected_at": "2026-12-19T07:07:05+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+   "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=bc11f1720aac55145fe98eb1e4195586fba6bd9832ced766e297af04ce91fe25",
+   "published_utc": "2026-12-18T22:33:17+00:00",
+   "sentiment_text": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2216,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.565,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T07:07:05+00:00"
   }
  ]
 }
