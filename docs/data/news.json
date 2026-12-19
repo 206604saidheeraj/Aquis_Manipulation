@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T14:47:56+00:00",
+  "generated_at": "2026-12-19T15:47:21+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1527,
+  "total_articles": 1528,
   "runs": [
+   {
+    "collected_at": "2026-12-19T15:47:21+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-19T14:47:56+00:00",
     "count": 8
@@ -24949,6 +24953,22 @@
    "finbert_confidence": 0.947,
    "models_agree": 0,
    "collected_at": "2026-12-19T14:47:56+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Joe Rogan Says He's 'Not Down for Socialism' but Wants Oil Wealth Shared With Everyone. Does That Add Up?",
+   "summary": "Quick Read\n\n\n\n\nJoe Rogan believes poverty and hunger could be eliminated if wealth generated from the Earth’s natural resources were distributed equally.\n\n\n\nDespite opposing socialism, Rogan says the world’s natural",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=f5217da99064e0b8b957e379d0e4e1b58f291f253d7b356c3cc8fab70a1659c4",
+   "published_utc": "2026-12-19T10:30:05+00:00",
+   "sentiment_text": "Quick Read\n\n\n\n\nJoe Rogan believes poverty and hunger could be eliminated if wealth generated from the Earth’s natural resources were distributed equally.\n\n\n\nDespite opposing socialism, Rogan says the world’s natural",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4404,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.758,
+   "models_agree": 0,
+   "collected_at": "2026-12-19T15:47:21+00:00"
   }
  ]
 }
