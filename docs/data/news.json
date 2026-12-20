@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T14:59:26+00:00",
+  "generated_at": "2026-12-20T15:52:35+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1590,
+  "total_articles": 1592,
   "runs": [
+   {
+    "collected_at": "2026-12-20T15:52:35+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-20T14:59:26+00:00",
     "count": 6
@@ -26021,6 +26025,38 @@
    "finbert_confidence": 0.954,
    "models_agree": 0,
    "collected_at": "2026-12-20T14:59:26+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Hyperscaler Spending Could Reach 3.3% of GDP in 2027 – What Do AI Stock Investors Get in Return?",
+   "summary": "Hyperscaler spending could reach 3.3% of U.S. GDP in 2027 as cloud revenue surges, free cash flow shrinks and AI returns remain hard to measure.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=2463f1817f89764bdb3419e673517e77d985a1f0230e6c0eaab1d5c588387761",
+   "published_utc": "2026-12-20T09:38:48+00:00",
+   "sentiment_text": "Hyperscaler spending could reach 3.3% of U.S. GDP in 2027 as cloud revenue surges, free cash flow shrinks and AI returns remain hard to measure.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4588,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.95,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T15:52:35+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Meta Leads the AI Glasses Race as Apple, OpenAI and Markets Raise the Stakes and More: This Week in Appleverse",
+   "summary": "Apple faces fresh challenges as Meta dominates AI glasses, secures memory supplies and draws scrutiny over political donations.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=7aff054db014b0b0c949cbb6ad1f1032c257af62ae22e703573787c8fed4f9de",
+   "published_utc": "2026-12-20T08:00:07+00:00",
+   "sentiment_text": "Apple faces fresh challenges as Meta dominates AI glasses, secures memory supplies and draws scrutiny over political donations.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.792,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T15:52:35+00:00"
   }
  ]
 }
