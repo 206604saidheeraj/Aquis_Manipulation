@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T17:59:47+00:00",
+  "generated_at": "2026-12-20T19:00:41+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1603,
+  "total_articles": 1612,
   "runs": [
+   {
+    "collected_at": "2026-12-20T19:00:40+00:00",
+    "count": 9
+   },
    {
     "collected_at": "2026-12-20T17:06:52+00:00",
     "count": 11
@@ -26237,6 +26241,150 @@
    "finbert_confidence": 0.926,
    "models_agree": 1,
    "collected_at": "2026-12-20T17:06:52+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
+   "summary": "Constellation and Vistra could both gain as AI lifts electricity demand, but their different strategies may lead to different outcomes for investors.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f5b90104002d0bd20debea5c850717e685a6776aefd6dd7292609be624ea00ce",
+   "published_utc": "2026-12-20T17:35:02+00:00",
+   "sentiment_text": "Constellation and Vistra could both gain as AI lifts electricity demand, but their different strategies may lead to different outcomes for investors.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2382,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.841,
+   "models_agree": 1,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
+   "summary": "A retiree with $400,000 wants a paycheck that lands every month, but this fund's checks have swung by hundreds of dollars within a single year. What does the payout really look like, and what does the big number leave out?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1388af26b99642d998d5d72d6f24e47d8cf6a1afb90957bc771a8b07cf44611c",
+   "published_utc": "2026-12-20T17:03:01+00:00",
+   "sentiment_text": "A retiree with $400,000 wants a paycheck that lands every month, but this fund's checks have swung by hundreds of dollars within a single year. What does the payout really look like, and what does the big number leave out?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5883,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.745,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+   "summary": "Waymo is quietly lobbying Albany to let driverless cars into the nation's biggest rideshare market, and Uber's stock has already been bleeding. Does one meeting with legislators change the story, or is the real threat somewhere else entirely?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e956da5fffecdba0b5605566828d0811a65ffb4440d49e29620f508150993329",
+   "published_utc": "2026-12-20T17:28:27+00:00",
+   "sentiment_text": "Waymo is quietly lobbying Albany to let driverless cars into the nation's biggest rideshare market, and Uber's stock has already been bleeding. Does one meeting with legislators change the story, or is the real threat somewhere else entirely?",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5719,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.679,
+   "models_agree": 1,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+   "summary": "Key TakeawaysIn his 2027 predictions, Scott Galloway says Meta may do to YouTube what YouTube did to Netflix, with Reels bringing in an estimated $50 billion a year. That would put Reels roughly level with Netflix, which brought in $45.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f42ba4ddab5a73299ba7f9ce34564bff6b6fa6c1c750fae65a8a33bb1497b39e",
+   "published_utc": "2026-12-20T15:50:21+00:00",
+   "sentiment_text": "Key TakeawaysIn his 2027 predictions, Scott Galloway says Meta may do to YouTube what YouTube did to Netflix, with Reels bringing in an estimated $50 billion a year. That would put Reels roughly level with Netflix, which brought in $45.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.699,
+   "models_agree": 1,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
+   "summary": "The company said it bought 3.8 million more shares of the carrier last week.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=798e1348f1bbefb3d44afefc688edee93a7df28e82ca2ed2b9ff61a05611f028",
+   "published_utc": "2026-12-20T15:29:00+00:00",
+   "sentiment_text": "The company said it bought 3.8 million more shares of the carrier last week.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3597,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.875,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+   "summary": "The AI build-out rivals the railroads in the 1800s, but cheaper AI no longer brings the flood of new demand it used to.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b5dc3b32cf1c9088414b38bf2c78328538abdf203a06790f017554d944981789",
+   "published_utc": "2026-12-20T14:00:00+00:00",
+   "sentiment_text": "The AI build-out rivals the railroads in the 1800s, but cheaper AI no longer brings the flood of new demand it used to.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5499,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.901,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
+   "summary": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruption, and the financial payoff is far less direct than investors might assume.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7cafbca87f3b034768abc7089dabb6deb5f547e1ad329aadbe7aa228fadbda1d",
+   "published_utc": "2026-12-20T17:13:12+00:00",
+   "sentiment_text": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruption, and the financial payoff is far less direct than investors might assume.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5994,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.967,
+   "models_agree": 1,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+   "summary": "Key TakeawaysGoldman Sachs’ Tony Pasquarello said the market underestimated AI capital spending by about 50% a year during the AI boom. Analysts expect Nvidia’s revenue growth to slow from 72% in fiscal 2028 to 26% in fiscal 2029, tracking forecasts for slower AI spending.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b07514451bd00520c655968b683bb5cad25dd053807afdd9c3e4f0033629bc6f",
+   "published_utc": "2026-12-20T13:37:23+00:00",
+   "sentiment_text": "Key TakeawaysGoldman Sachs’ Tony Pasquarello said the market underestimated AI capital spending by about 50% a year during the AI boom. Analysts expect Nvidia’s revenue growth to slow from 72% in fiscal 2028 to 26% in fiscal 2029, tracking forecasts for slower AI spending.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.128,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.972,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T19:00:40+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "5 Stocks Jim Cramer Changed His Mind About in 2026",
+   "summary": "The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered much of the day’s decline, but the questions behind the selling carried into December. Investors were trying to determine how much the rush to build data […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0c4cab63fab3f54079ad714840ebcad9fd5adc685f1a003a33ee0264e37c99e1",
+   "published_utc": "2026-12-20T16:43:53+00:00",
+   "sentiment_text": "The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered much of the day’s decline, but the questions behind the selling carried into December. Investors were trying to determine how much the rush to build data […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.893,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T19:00:40+00:00"
   }
  ]
 }
