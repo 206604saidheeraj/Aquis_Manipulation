@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T23:43:02+00:00",
+  "generated_at": "2026-12-20T01:14:50+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1557,
+  "total_articles": 1560,
   "runs": [
+   {
+    "collected_at": "2026-12-20T01:14:50+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-19T22:45:47+00:00",
     "count": 8
@@ -25449,6 +25453,54 @@
    "finbert_confidence": 0.954,
    "models_agree": 1,
    "collected_at": "2026-12-19T22:45:47+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+   "summary": "Commerce Secretary Howard Lutnick testified on Capitol Hill as New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b14b986c933e4ff011f48ee64fd4ad10382dead1b935ccfd70f7fb65beca4902",
+   "published_utc": "2026-12-19T21:35:30+00:00",
+   "sentiment_text": "Commerce Secretary Howard Lutnick testified on Capitol Hill as New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5423,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.955,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T01:14:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+   "summary": "Cramer’s offhand line on CNBC lands on the companies that sold OpenAI its computing power. One of them has far less room for error.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=041801a93663b91cfae968565c88b856987ef1cac879b00d5ba87a34634ab14e",
+   "published_utc": "2026-12-19T23:07:00+00:00",
+   "sentiment_text": "Cramer’s offhand line on CNBC lands on the companies that sold OpenAI its computing power. One of them has far less room for error.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3477,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.887,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T01:14:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential",
+   "summary": "One analyst believes investors may still be underestimating the value of Alphabet's AI infrastructure business as TPU sales and Cloud demand gather momentum.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=eb6407dcdbecdb62c0d22c5d121f91551c2ae3def63f6238eb99fb1c1f6d5c9a",
+   "published_utc": "2026-12-19T16:00:03+00:00",
+   "sentiment_text": "One analyst believes investors may still be underestimating the value of Alphabet's AI infrastructure business as TPU sales and Cloud demand gather momentum.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2263,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.916,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T01:14:50+00:00"
   }
  ]
 }
