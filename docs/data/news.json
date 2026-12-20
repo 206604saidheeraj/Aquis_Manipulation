@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T05:50:26+00:00",
+  "generated_at": "2026-12-20T07:12:08+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1565,
+  "total_articles": 1567,
   "runs": [
+   {
+    "collected_at": "2026-12-20T07:12:07+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-20T04:54:46+00:00",
     "count": 1
@@ -25593,6 +25597,38 @@
    "finbert_confidence": 0.772,
    "models_agree": 1,
    "collected_at": "2026-12-20T04:54:46+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Vistra (VST) Tied To Plan For 12 Reactors And 20 Year Power Deal",
+   "summary": "Vistra (NYSE:VST) is linked to Amazon's plan for up to 12 X-energy small modular reactors at the Beaver Valley nuclear plant. The proposed development includes a 20-year power purchase agreement that would tie Amazon to output from Vistra's nuclear site. X-energy's reactors are expected to be built alongside the existing Beaver Valley units, using Vistra's location as the hosting site. Amazon's planned buildout of X-energy reactors at Beaver Valley and the 20-year power deal only capture...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=849652e05736f631d72e9dd6d206d2533b64481c42d624681083c3355ddf18ce",
+   "published_utc": "2026-12-20T05:14:37+00:00",
+   "sentiment_text": "Vistra (NYSE:VST) is linked to Amazon's plan for up to 12 X-energy small modular reactors at the Beaver Valley nuclear plant. The proposed development includes a 20-year power purchase agreement that would tie Amazon to output from Vistra's nuclear site. X-energy's reactors are expected to be built alongside the existing Beaver Valley units, using Vistra's location as the hosting site. Amazon's planned buildout of X-energy reactors at Beaver Valley and the 20-year power deal only capture...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5994,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.805,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T07:12:07+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+   "summary": "Quick Read Deepwater Asset Management’s Gene Munster has turned \"cautiously optimistic\" on Google after the company moved to restrict third-party AI agents, including Elon Musk’s Grok and Meta’s Muse, from accessing Gmail, Drive and other Workspace services. The new restrictions...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7548db0850611980bec79817bbc199f8bc7918d208a4f912178a57e49cfbb291",
+   "published_utc": "2026-12-20T04:30:05+00:00",
+   "sentiment_text": "Quick Read Deepwater Asset Management’s Gene Munster has turned \"cautiously optimistic\" on Google after the company moved to restrict third-party AI agents, including Elon Musk’s Grok and Meta’s Muse, from accessing Gmail, Drive and other Workspace services. The new restrictions...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.515,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T07:12:07+00:00"
   }
  ]
 }
