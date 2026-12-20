@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T07:12:08+00:00",
+  "generated_at": "2026-12-20T07:59:38+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1567,
+  "total_articles": 1568,
   "runs": [
+   {
+    "collected_at": "2026-12-20T07:59:38+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-20T07:12:07+00:00",
     "count": 2
@@ -25629,6 +25633,22 @@
    "finbert_confidence": 0.515,
    "models_agree": 0,
    "collected_at": "2026-12-20T07:12:07+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft and National Grid at odds over UK data centre rules",
+   "summary": "Microsoft and National Grid are at odds over plans to clear Britain’s congested grid queue by requiring data centre companies to pay new connection fees up front.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=27dbf75f3757f5c65b58fb15be47d74737d3413032557b372ce152a8bab448be",
+   "published_utc": "2026-12-20T06:30:00+00:00",
+   "sentiment_text": "Microsoft and National Grid are at odds over plans to clear Britain’s congested grid queue by requiring data centre companies to pay new connection fees up front.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.947,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T07:59:38+00:00"
   }
  ]
 }
