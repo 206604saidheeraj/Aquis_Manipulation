@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T01:57:21+00:00",
+  "generated_at": "2026-12-20T02:56:28+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1562,
+  "total_articles": 1564,
   "runs": [
+   {
+    "collected_at": "2026-12-20T02:56:28+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-20T01:57:21+00:00",
     "count": 2
@@ -25537,6 +25541,38 @@
    "finbert_confidence": 0.729,
    "models_agree": 0,
    "collected_at": "2026-12-20T01:57:21+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
+   "summary": "Key TakeawaysIREN is down 80% from its June high, a steeper fall than CoreWeave’s and Applied Digital’s as fears about funding AI data centers hit the whole group. IREN also had problems of its own: its $4 billion-plus run-rate target slipped to January, it could owe the debt on three Microsoft phases if Microsoft walks away before accepting them, and $6 billion of its fiscal 2027 spending had no funding lined up at Sept.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e8e8c04dee93132a8bdf1b0ce71a75678b1fc82e32000a5a61fb351ce2311ac8",
+   "published_utc": "2026-12-19T23:36:18+00:00",
+   "sentiment_text": "Key TakeawaysIREN is down 80% from its June high, a steeper fall than CoreWeave’s and Applied Digital’s as fears about funding AI data centers hit the whole group. IREN also had problems of its own: its $4 billion-plus run-rate target slipped to January, it could owe the debt on three Microsoft phases if Microsoft walks away before accepting them, and $6 billion of its fiscal 2027 spending had no funding lined up at Sept.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.765,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.976,
+   "models_agree": 1,
+   "collected_at": "2026-12-20T02:56:28+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel Stock Has Rallied About 15% in 3 Days. Here's Where I Stand on It Now.",
+   "summary": "The chipmaker's last 15% jump was gone in less than two weeks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=679edb0cba4c2ed80f1c52a22422b17b05eb3f7d1bd7028de777c9d9c3724c80",
+   "published_utc": "2026-12-20T00:01:01+00:00",
+   "sentiment_text": "The chipmaker's last 15% jump was gone in less than two weeks.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.74,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T02:56:28+00:00"
   }
  ]
 }
