@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T03:55:42+00:00",
+  "generated_at": "2026-12-20T04:54:46+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1564,
+  "total_articles": 1565,
   "runs": [
+   {
+    "collected_at": "2026-12-20T04:54:46+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-20T02:56:28+00:00",
     "count": 2
@@ -25573,6 +25577,22 @@
    "finbert_confidence": 0.74,
    "models_agree": 0,
    "collected_at": "2026-12-20T02:56:28+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft has a $33 billion business investors may overlook",
+   "summary": "The software giant could benefit from a growing challenge facing businesses as they embrace artificial intelligence.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f9970431fbd32e0fbbad61b38119f81dcf5877f00bce4eb7eed27a46a25c4016",
+   "published_utc": "2026-12-20T03:33:00+00:00",
+   "sentiment_text": "The software giant could benefit from a growing challenge facing businesses as they embrace artificial intelligence.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8555,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.772,
+   "models_agree": 1,
+   "collected_at": "2026-12-20T04:54:46+00:00"
   }
  ]
 }
