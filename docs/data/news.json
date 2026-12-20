@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T01:14:50+00:00",
+  "generated_at": "2026-12-20T01:57:21+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1560,
+  "total_articles": 1562,
   "runs": [
+   {
+    "collected_at": "2026-12-20T01:57:21+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-20T01:14:50+00:00",
     "count": 3
@@ -25501,6 +25505,38 @@
    "finbert_confidence": 0.916,
    "models_agree": 0,
    "collected_at": "2026-12-20T01:14:50+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Could Be the Catalyst Vistra Stock Needs",
+   "summary": "Vistra shares have slid even as AI power demand surges, and Texas data center doubts are a big reason why. A reported Pennsylvania nuclear deal with a familiar customer could shift the story, but only if investors read the fine print correctly.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=96d46ee9d98e8a4ff9506a0e30e218d68102d250154d9ffa0b9ad4474716f187",
+   "published_utc": "2026-12-20T01:16:26+00:00",
+   "sentiment_text": "Vistra shares have slid even as AI power demand surges, and Texas data center doubts are a big reason why. A reported Pennsylvania nuclear deal with a familiar customer could shift the story, but only if investors read the fine print correctly.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2382,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.951,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T01:57:21+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon loses NYC delivery fight, warns of potential $5 fee",
+   "summary": "A landmark 41-8 vote could reshape Amazon’s delivery network, with potential consequences for shoppers beyond New York.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=28fbfd83068aa007b97043644b0d5177fdcb7c616f228ed57be2b1712f7e41a9",
+   "published_utc": "2026-12-20T00:37:00+00:00",
+   "sentiment_text": "A landmark 41-8 vote could reshape Amazon’s delivery network, with potential consequences for shoppers beyond New York.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0772,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.729,
+   "models_agree": 0,
+   "collected_at": "2026-12-20T01:57:21+00:00"
   }
  ]
 }
