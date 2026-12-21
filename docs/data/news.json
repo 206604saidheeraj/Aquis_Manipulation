@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T01:46:01+00:00",
+  "generated_at": "2026-12-21T03:05:47+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1623,
+  "total_articles": 1626,
   "runs": [
+   {
+    "collected_at": "2026-12-21T03:05:46+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-21T01:46:01+00:00",
     "count": 11
@@ -26565,6 +26569,54 @@
    "finbert_confidence": 0.901,
    "models_agree": 0,
    "collected_at": "2026-12-21T01:46:01+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
+   "summary": "Nvidia and chip stocks rebounded, but the AI rally still needs to prove durable; hyperscalers could recover toward prior highs in January and February.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=15cb63eb7409e6ea53291928e987db6954db5c544958f34407fc4effe1033002",
+   "published_utc": "2026-12-20T21:41:44+00:00",
+   "sentiment_text": "Nvidia and chip stocks rebounded, but the AI rally still needs to prove durable; hyperscalers could recover toward prior highs in January and February.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.938,
+   "models_agree": 0,
+   "collected_at": "2026-12-21T03:05:46+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
+   "summary": "Index funds had to buy Anthropic before Monday, and the stock ran hard into the deadline. History shows what often happens to Nasdaq-100 newcomers once the forced buyers finish, and a lock-up calendar could make this debut harder.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ea6d136787c375c55bc0ad1488a1caefe28c127d1170963a2940776ab1eb2b07",
+   "published_utc": "2026-12-20T15:23:03+00:00",
+   "sentiment_text": "Index funds had to buy Anthropic before Monday, and the stock ran hard into the deadline. History shows what often happens to Nasdaq-100 newcomers once the forced buyers finish, and a lock-up calendar could make this debut harder.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5267,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.941,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T03:05:46+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+   "summary": "Key TakeawaysIn a Bank of America survey of 110 enterprise AI decision-makers, 63% expect Anthropic to capture the biggest share of their new AI spending. That’s great news for Amazon, which owns 14.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=951fc2e0d9b25fd35097b591540a780c7ed0cfcece83181996d65d65648f7c3a",
+   "published_utc": "2026-12-20T15:06:26+00:00",
+   "sentiment_text": "Key TakeawaysIn a Bank of America survey of 110 enterprise AI decision-makers, 63% expect Anthropic to capture the biggest share of their new AI spending. That’s great news for Amazon, which owns 14.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7906,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.916,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T03:05:46+00:00"
   }
  ]
 }
