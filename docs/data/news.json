@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T03:05:47+00:00",
+  "generated_at": "2026-12-21T04:10:26+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1626,
+  "total_articles": 1628,
   "runs": [
+   {
+    "collected_at": "2026-12-21T04:10:26+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-21T03:05:46+00:00",
     "count": 3
@@ -26617,6 +26621,38 @@
    "finbert_confidence": 0.916,
    "models_agree": 1,
    "collected_at": "2026-12-21T03:05:46+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Tracking Philippe Laffont's Coatue Management Portfolio - Q3 2026 Update",
+   "summary": "Coatue Management's 13F portfolio rose from approximately $48.6 billion to $54.5 billion in Q3 2026; its five largest positions made up roughly 33%.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=477da7537a171f3e0e3efe0362bd4646fe2e7ab21dc3cf4e92aa4cb6f4de7cd9",
+   "published_utc": "2026-12-20T22:22:32+00:00",
+   "sentiment_text": "Coatue Management's 13F portfolio rose from approximately $48.6 billion to $54.5 billion in Q3 2026; its five largest positions made up roughly 33%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.948,
+   "models_agree": 0,
+   "collected_at": "2026-12-21T04:10:26+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+   "summary": "Amazon's profit line is leaning on a stock it doesn't control, and the gains may be flattering more than its core business. Before the next earnings report, one number will show whether the strength is real or just paper.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b65f6e22cedb16f8fa5093f96e44d79db7c3bbda3ed47458a75c3424cea69fc8",
+   "published_utc": "2026-12-20T15:38:30+00:00",
+   "sentiment_text": "Amazon's profit line is leaning on a stock it doesn't control, and the gains may be flattering more than its core business. Before the next earnings report, one number will show whether the strength is real or just paper.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8779,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.844,
+   "models_agree": 0,
+   "collected_at": "2026-12-21T04:10:26+00:00"
   }
  ]
 }
