@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T05:15:00+00:00",
+  "generated_at": "2026-12-21T06:16:20+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1634,
+  "total_articles": 1635,
   "runs": [
+   {
+    "collected_at": "2026-12-21T06:16:20+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-21T05:15:00+00:00",
     "count": 6
@@ -26753,6 +26757,22 @@
    "finbert_confidence": 0.745,
    "models_agree": 0,
    "collected_at": "2026-12-21T05:15:00+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’",
+   "summary": "Microsoft Corp. (NASDAQ:MSFT) CEO Satya Nadella warned that defenders cannot keep up as artificial intelligence makes cyberattacks cheaper and faster, and called for a structural edge to close the gap. Attackers Move Faster Than Fixes In a post on X Sunday, Nadella pointed to JPMorgan Chase & Co. CEO Jamie Dimon‘s comparison of paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.” The remark reflects a question that worries him, Nadella said, whether AI is",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=862ceac1d5f786625fe558693d9f82e74211e263f26e4d1c6c8ac81501d1cdfc",
+   "published_utc": "2026-12-21T04:13:27+00:00",
+   "sentiment_text": "Microsoft Corp. (NASDAQ:MSFT) CEO Satya Nadella warned that defenders cannot keep up as artificial intelligence makes cyberattacks cheaper and faster, and called for a structural edge to close the gap. Attackers Move Faster Than Fixes In a post on X Sunday, Nadella pointed to JPMorgan Chase & Co. CEO Jamie Dimon‘s comparison of paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.” The remark reflects a question that worries him, Nadella said, whether AI is",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.7269,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.612,
+   "models_agree": 0,
+   "collected_at": "2026-12-21T06:16:20+00:00"
   }
  ]
 }
