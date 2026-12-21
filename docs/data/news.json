@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T07:47:43+00:00",
+  "generated_at": "2026-12-21T09:18:44+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1635,
+  "total_articles": 1638,
   "runs": [
+   {
+    "collected_at": "2026-12-21T09:18:44+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-21T06:16:20+00:00",
     "count": 1
@@ -26773,6 +26777,54 @@
    "finbert_confidence": 0.612,
    "models_agree": 0,
    "collected_at": "2026-12-21T06:16:20+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+   "summary": "Founder of investment firm Arbiter Partners and hedge fund veteran Paul Isaac said that the markets now felt reminiscent of 1999’s dotcom bubble.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6c124acb1ac892e5b490fc7dbfb4ba7386fd4b4b89e63ec7dc68f995688922b5",
+   "published_utc": "2026-12-21T06:47:47+00:00",
+   "sentiment_text": "Founder of investment firm Arbiter Partners and hedge fund veteran Paul Isaac said that the markets now felt reminiscent of 1999’s dotcom bubble.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.551,
+   "models_agree": 0,
+   "collected_at": "2026-12-21T09:18:44+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
+   "summary": "Key TakeawaysElon Musk says Grok 4. 9, built on SpaceX’s 1.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e582fb952bb4b75a9270f8a48aa5376f7767e758c2e73fbf4e684ecf0219609e",
+   "published_utc": "2026-12-20T21:04:55+00:00",
+   "sentiment_text": "Key TakeawaysElon Musk says Grok 4. 9, built on SpaceX’s 1.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.533,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T09:18:44+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "‘Why Buy Fire Extinguisher From Arsonists?’ Microsoft CEO Calls for Affordable AI Access As Cyber Risks Grow — Bill Ackman Calls It ‘Compelling Case’",
+   "summary": "Satya Nadella warned that rising protection costs could turn AI into a permanent tax on businesses.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=31d68f131b2bdfffbb486aa8a3cc2e458104554cd08ef948ccf6809a3c58b8b6",
+   "published_utc": "2026-12-21T07:01:14+00:00",
+   "sentiment_text": "Satya Nadella warned that rising protection costs could turn AI into a permanent tax on businesses.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.954,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T09:18:44+00:00"
   }
  ]
 }
