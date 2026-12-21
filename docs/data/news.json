@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T04:10:26+00:00",
+  "generated_at": "2026-12-21T05:15:00+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1628,
+  "total_articles": 1634,
   "runs": [
+   {
+    "collected_at": "2026-12-21T05:15:00+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-21T04:10:26+00:00",
     "count": 2
@@ -26653,6 +26657,102 @@
    "finbert_confidence": 0.844,
    "models_agree": 0,
    "collected_at": "2026-12-21T04:10:26+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon’s drone delivery bet raises a new dilemma for NYC",
+   "summary": "The retail giant is partnering with Walmart’s drone delivery partner as regulations threaten traditional delivery operations.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6068ea00964367888bbf804466d0dd882e9962493ccd145ff078017f0f426e79",
+   "published_utc": "2026-12-21T04:33:00+00:00",
+   "sentiment_text": "The retail giant is partnering with Walmart’s drone delivery partner as regulations threaten traditional delivery operations.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3818,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.915,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T05:15:00+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+   "summary": "Last week, U.S. markets turned green, with the Nasdaq Composite surging 5.51%, while the S&P 500 gained 3.33% and the Dow added more than 1%.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=940e41a050a267213bbfaf4a96ca7c665e3b682e4e62b46ee23a9c807738421e",
+   "published_utc": "2026-12-21T04:01:33+00:00",
+   "sentiment_text": "Last week, U.S. markets turned green, with the Nasdaq Composite surging 5.51%, while the S&P 500 gained 3.33% and the Dow added more than 1%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.916,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T05:15:00+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+   "summary": "Investing.com -- Asian stocks edged higher on Monday, tracking Wall Street’s recovery as renewed optimism around artificial intelligence supported technology shares, while investors largely looked past fresh US efforts to restrict China’s access to advanced chips.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6ce538ddf2f13a726013f874c4b8938772cbf85ee3749e71dcf309b6f15af0d3",
+   "published_utc": "2026-12-21T03:42:04+00:00",
+   "sentiment_text": "Investing.com -- Asian stocks edged higher on Monday, tracking Wall Street’s recovery as renewed optimism around artificial intelligence supported technology shares, while investors largely looked past fresh US efforts to restrict China’s access to advanced chips.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8957,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.939,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T05:15:00+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Asian stocks start week on front foot to extend rebound",
+   "summary": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a strong Friday on Wall Street that saw the Nasdaq pile on almost two percent and the Dow and S&P 500 spike, Asia enjoyed a healthy start to the new week fuelling hopes for a Santa Claus rally.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=81a6efab57fa355ab7056750913843703183a0a05701c21e5fc642025b13e96c",
+   "published_utc": "2026-12-21T02:38:47+00:00",
+   "sentiment_text": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a strong Friday on Wall Street that saw the Nasdaq pile on almost two percent and the Dow and S&P 500 spike, Asia enjoyed a healthy start to the new week fuelling hopes for a Santa Claus rally.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8934,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.939,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T05:15:00+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
+   "summary": "Constellation and Vistra could both gain as AI lifts electricity demand, but their different strategies may lead to different outcomes for investors.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f5b90104002d0bd20debea5c850717e685a6776aefd6dd7292609be624ea00ce",
+   "published_utc": "2026-12-20T17:35:02+00:00",
+   "sentiment_text": "Constellation and Vistra could both gain as AI lifts electricity demand, but their different strategies may lead to different outcomes for investors.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2382,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.841,
+   "models_agree": 1,
+   "collected_at": "2026-12-21T05:15:00+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
+   "summary": "A retiree with $400,000 wants a paycheck that lands every month, but this fund's checks have swung by hundreds of dollars within a single year. What does the payout really look like, and what does the big number leave out?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1388af26b99642d998d5d72d6f24e47d8cf6a1afb90957bc771a8b07cf44611c",
+   "published_utc": "2026-12-20T17:03:01+00:00",
+   "sentiment_text": "A retiree with $400,000 wants a paycheck that lands every month, but this fund's checks have swung by hundreds of dollars within a single year. What does the payout really look like, and what does the big number leave out?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5883,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.745,
+   "models_agree": 0,
+   "collected_at": "2026-12-21T05:15:00+00:00"
   }
  ]
 }
