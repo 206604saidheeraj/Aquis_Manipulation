@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T06:00:46+00:00",
+  "generated_at": "2026-12-22T07:28:16+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1790,
+  "total_articles": 1794,
   "runs": [
+   {
+    "collected_at": "2026-12-22T07:28:16+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-22T05:04:37+00:00",
     "count": 3
@@ -29301,6 +29305,70 @@
    "finbert_confidence": 0.792,
    "models_agree": 1,
    "collected_at": "2026-12-22T05:04:37+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle",
+   "summary": "According to Koyfin, 12 analysts covering X-Energy have a 12-month average price target of $20.45, implying a potential upside of 96.82% from the last close.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9e81c67ad06751783e314f90e5a1b22b8b26c9243888a7d47da4a7dc090f0883",
+   "published_utc": "2026-12-22T05:42:34+00:00",
+   "sentiment_text": "According to Koyfin, 12 analysts covering X-Energy have a 12-month average price target of $20.45, implying a potential upside of 96.82% from the last close.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.938,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T07:28:16+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal",
+   "summary": "X-Energy Inc. (NASDAQ:XE) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. X-Energy rallied for a third consecutive day on Monday, surging 9.25 percent to finish at $10.39 apiece, after bagging a 1-GW small modular reactor project in Shippingport, Pennsylvania. In a statement on the same day, X-Energy Inc. (NASDAQ:XE) said that […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e03df02cccc9dd7cfc05171ae5cd86dd6675cc837ab8f42bdfa94fb221aa9bde",
+   "published_utc": "2026-12-22T04:22:12+00:00",
+   "sentiment_text": "X-Energy Inc. (NASDAQ:XE) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. X-Energy rallied for a third consecutive day on Monday, surging 9.25 percent to finish at $10.39 apiece, after bagging a 1-GW small modular reactor project in Shippingport, Pennsylvania. In a statement on the same day, X-Energy Inc. (NASDAQ:XE) said that […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3182,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.903,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T07:28:16+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
+   "summary": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. Agility Robotics extended its winning streak to a third consecutive day on Monday, surging 19.87 percent to finish at $16.17 apiece after being added to Morgan Stanley’s Top 100 Humanoid robots list. The stock was already up 57 percent […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9b4f2bbfaf216d7d6a077c8e6e092ac166d9ccd1473e4883f730397ec8e0e7ea",
+   "published_utc": "2026-12-22T04:09:06+00:00",
+   "sentiment_text": "Agility Robotics Inc. (NASDAQ:AGLT) is one of the 10 Stocks Delivering Huge Christmas Treats to Investors. Agility Robotics extended its winning streak to a third consecutive day on Monday, surging 19.87 percent to finish at $16.17 apiece after being added to Morgan Stanley’s Top 100 Humanoid robots list. The stock was already up 57 percent […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7579,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.922,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T07:28:16+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
+   "summary": "Through its ARK Innovation ETF, Cathie Wood’s asset management firm purchased 570,260 shares in Archer Aviation worth $1.7 million on Monday.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=85f26fedd2d0fe703b5f4ff1f9df34b79fcccb82304d7211388352f6d131cf2b",
+   "published_utc": "2026-12-22T04:07:20+00:00",
+   "sentiment_text": "Through its ARK Innovation ETF, Cathie Wood’s asset management firm purchased 570,260 shares in Archer Aviation worth $1.7 million on Monday.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.802,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.893,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T07:28:16+00:00"
   }
  ]
 }
