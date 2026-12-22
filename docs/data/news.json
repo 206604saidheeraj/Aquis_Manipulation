@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T07:28:16+00:00",
+  "generated_at": "2026-12-22T09:03:16+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1794,
+  "total_articles": 1797,
   "runs": [
+   {
+    "collected_at": "2026-12-22T09:03:16+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-22T07:28:16+00:00",
     "count": 4
@@ -29369,6 +29373,54 @@
    "finbert_confidence": 0.893,
    "models_agree": 0,
    "collected_at": "2026-12-22T07:28:16+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Zacks Industry Outlook Highlights Planet Labs, Telesat and Satellogic",
+   "summary": "PL, SATL and TSAT offer exposure to growing satellite imagery, defense spending and space-based connectivity, despite execution and financial risks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c3aa9d8d21040acea5d1c4e5c34671aea63d2215001c667c8a70a9b639b35507",
+   "published_utc": "2026-12-22T06:32:00+00:00",
+   "sentiment_text": "PL, SATL and TSAT offer exposure to growing satellite imagery, defense spending and space-based connectivity, despite execution and financial risks.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.864,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T09:03:16+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+   "summary": "Micron surged 180% in 2026 but fell 23% from the day Burry shorted it and gained 10% after Eisman disclosed ownership.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=bb5625bc99120e43cbee3f0bb4aca6d8cffb415391190623d884a68820131906",
+   "published_utc": "2026-12-22T06:15:06+00:00",
+   "sentiment_text": "Micron surged 180% in 2026 but fell 23% from the day Burry shorted it and gained 10% after Eisman disclosed ownership.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5267,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.956,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T09:03:16+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
+   "summary": "Key TakeawaysMicrosoft (MSFT) is already demonstrating earnings growth, with adjusted EPS rising 18% in its fiscal first quarter against analysts’ expectations of 16% growth for the full fiscal year. Meta Platforms (META) has more to prove, with analysts expecting 21% earnings growth in 2027 despite mounting capital expenditures.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d6a19cb4e211b2565e59acedcfcbb2d22035bff9118f8d0e9480a06035cc7892",
+   "published_utc": "2026-12-22T05:56:55+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft (MSFT) is already demonstrating earnings growth, with adjusted EPS rising 18% in its fiscal first quarter against analysts’ expectations of 16% growth for the full fiscal year. Meta Platforms (META) has more to prove, with analysts expecting 21% earnings growth in 2027 despite mounting capital expenditures.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7783,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.957,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T09:03:16+00:00"
   }
  ]
 }
