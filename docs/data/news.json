@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T10:59:11+00:00",
+  "generated_at": "2026-12-22T11:57:29+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1810,
+  "total_articles": 1814,
   "runs": [
+   {
+    "collected_at": "2026-12-22T11:57:29+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-22T10:59:11+00:00",
     "count": 11
@@ -29637,6 +29641,70 @@
    "finbert_confidence": 0.946,
    "models_agree": 0,
    "collected_at": "2026-12-22T10:59:11+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "CrowdStrike Jumped 6% After Doubling In A Year",
+   "summary": "CrowdStrike rose 5.8% to $255 on Friday, the day Microsoft moved its target for new encryption in its critical products from 2029 to the end of 2027; the stock is up 114% in a year. Since December 2021, when CrowdStrike and seven other security stocks jumped 5% or more in a day after a rise of 80% or more in a year, 15 of 24 cases were lower three months later, though CrowdStrike itself was lower in only three of its eight. The most recent jumps faded fast: after all seven rose on Dec 8, six wer",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=717d8527a523d53ec036e2659452eaf0cdea25bfe7c71e52e46fdb4e78a9a314",
+   "published_utc": "2026-12-22T11:00:21+00:00",
+   "sentiment_text": "CrowdStrike rose 5.8% to $255 on Friday, the day Microsoft moved its target for new encryption in its critical products from 2029 to the end of 2027; the stock is up 114% in a year. Since December 2021, when CrowdStrike and seven other security stocks jumped 5% or more in a day after a rise of 80% or more in a year, 15 of 24 cases were lower three months later, though CrowdStrike itself was lower in only three of its eight. The most recent jumps faded fast: after all seven rose on Dec 8, six wer",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5106,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.673,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T11:57:29+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Goldman Sees AI Capex Growth “Peak and Then Decelerate” in 2027. That’s a Bigger Problem for Nvidia Than for the Economy",
+   "summary": "Key TakeawaysGoldman Sachs expects AI capex growth to stay positive in 2027 but to peak and then slow, which it says may be harder on markets than on the economy. Nvidia’s stock trades on how fast AI spending grows, so a slower rate can hurt it even while Microsoft, Alphabet, Amazon and Meta keep spending more.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=070ef27beb309a87da9750496e73709b8a812a057494bc0beadd1d58917f62b8",
+   "published_utc": "2026-12-22T10:50:35+00:00",
+   "sentiment_text": "Key TakeawaysGoldman Sachs expects AI capex growth to stay positive in 2027 but to peak and then slow, which it says may be harder on markets than on the economy. Nvidia’s stock trades on how fast AI spending grows, so a slower rate can hurt it even while Microsoft, Alphabet, Amazon and Meta keep spending more.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1154,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.944,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T11:57:29+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
+   "summary": "Among Apple, Alphabet, Nvidia, Microsoft, Amazon, Meta Platforms, and Tesla, there’s one seemingly surefire winner in 2027 and two historically expensive brand-name stocks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=59b4eb7a970f103d52b71c9b2c46d51d8a0b9ca1e45fc7a05341c945bbd40f46",
+   "published_utc": "2026-12-22T10:21:01+00:00",
+   "sentiment_text": "Among Apple, Alphabet, Nvidia, Microsoft, Amazon, Meta Platforms, and Tesla, there’s one seemingly surefire winner in 2027 and two historically expensive brand-name stocks.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7579,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.877,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T11:57:29+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Big Tech's AI spending kept growing this year: Chart",
+   "summary": "Big Tech's AI spending big started off the year bigger than ever — and it managed to grow even bigger over the course of the year, adding $55 billion to an already huge bill.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=abfaf17b74ae0da08bc33f964624a64c15afe9e9245205fbbfb72621c22d5082",
+   "published_utc": "2026-12-22T10:00:00+00:00",
+   "sentiment_text": "Big Tech's AI spending big started off the year bigger than ever — and it managed to grow even bigger over the course of the year, adding $55 billion to an already huge bill.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3182,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.905,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T11:57:29+00:00"
   }
  ]
 }
