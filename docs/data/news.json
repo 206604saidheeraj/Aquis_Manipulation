@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T01:23:27+00:00",
+  "generated_at": "2026-12-22T03:04:50+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1782,
+  "total_articles": 1787,
   "runs": [
+   {
+    "collected_at": "2026-12-22T03:04:50+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-22T01:23:26+00:00",
     "count": 11
@@ -29165,6 +29169,86 @@
    "finbert_confidence": 0.95,
    "models_agree": 1,
    "collected_at": "2026-12-22T01:23:26+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+   "summary": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=888dcddc40509b74a9cbc8b09b3427634d2a562840a74338403bbbea86298604",
+   "published_utc": "2026-12-22T01:20:02+00:00",
+   "sentiment_text": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.83,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T03:04:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+   "summary": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4d07fb48ead3de3dba6b28a441978796157502dd22bd3ac24270f62c417e925c",
+   "published_utc": "2026-12-22T01:43:02+00:00",
+   "sentiment_text": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1522,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.701,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T03:04:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+   "summary": "Primoris Services has seen sharp swings in recent years, and the current share price now raises a clear question for investors who care most about cash flows. After such a volatile run, the issue is whether the cash the business can generate over time lines up with where the stock trades today. Over the past 5 years the stock has gained 215.8%, which puts a lot of weight on whether the underlying cash generation can support that kind of value creation. Primoris Services has been linked to...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3ef9fe24134d0a5f58b52856d2be65da076b9f1e3fc4082b30d840bfab3a5355",
+   "published_utc": "2026-12-22T00:13:03+00:00",
+   "sentiment_text": "Primoris Services has seen sharp swings in recent years, and the current share price now raises a clear question for investors who care most about cash flows. After such a volatile run, the issue is whether the cash the business can generate over time lines up with where the stock trades today. Over the past 5 years the stock has gained 215.8%, which puts a lot of weight on whether the underlying cash generation can support that kind of value creation. Primoris Services has been linked to...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9383,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.564,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T03:04:50+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+   "summary": "Microsoft AI chief Mustafa Suleyman said Britain should \"massively increase inheritance tax\" so most people start \"broadly afresh.\" Under U.S. law today, a 68-year-old widow with $2 million owes no federal estate tax, and her two children's main tax is about $264,000 of income tax on her IRA, spread over 10 years.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=bfa7ff0a82192099b830b1ad2171d73a82855239006e281f70c4c458e9977034",
+   "published_utc": "2026-12-22T01:17:00+00:00",
+   "sentiment_text": "Microsoft AI chief Mustafa Suleyman said Britain should \"massively increase inheritance tax\" so most people start \"broadly afresh.\" Under U.S. law today, a 68-year-old widow with $2 million owes no federal estate tax, and her two children's main tax is about $264,000 of income tax on her IRA, spread over 10 years.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.838,
+   "models_agree": 1,
+   "collected_at": "2026-12-22T03:04:50+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
+   "summary": "AI-driven cyber threats are moving faster than many defenses, and Microsoft’s public push for tougher rules and “verification by design” has turned cybersecurity and software verification from a niche interest into front-page risk. Investors are now watching which businesses could benefit from that surge in focus, and which might feel pressure on pricing power. This article walks through three stocks exposed to that story and why each deserves a closer look. The stocks highlighted below are...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2393e12aeef343dc2d98d101774f544e7fee9e411aefa3eef00af4be0abf36e7",
+   "published_utc": "2026-12-22T01:09:32+00:00",
+   "sentiment_text": "AI-driven cyber threats are moving faster than many defenses, and Microsoft’s public push for tougher rules and “verification by design” has turned cybersecurity and software verification from a niche interest into front-page risk. Investors are now watching which businesses could benefit from that surge in focus, and which might feel pressure on pricing power. This article walks through three stocks exposed to that story and why each deserves a closer look. The stocks highlighted below are...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.25,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.898,
+   "models_agree": 0,
+   "collected_at": "2026-12-22T03:04:50+00:00"
   }
  ]
 }
