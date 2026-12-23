@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T10:59:41+00:00",
+  "generated_at": "2026-12-23T11:56:33+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1989,
+  "total_articles": 1992,
   "runs": [
+   {
+    "collected_at": "2026-12-23T11:56:33+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-23T10:59:41+00:00",
     "count": 8
@@ -32557,6 +32561,54 @@
    "finbert_confidence": 0.918,
    "models_agree": 1,
    "collected_at": "2026-12-23T10:59:41+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple: Great Products, Terrible Price",
+   "summary": "Apple's loyal user base and Services strength contrast with rising memory costs and a 36â40x multiple on fiscal 2026 diluted EPS of $8.98.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=be1a2a94f7e9d85e8640d4feb98baff40beb31e2f5db5e77882c9a8f84346085",
+   "published_utc": "2026-12-23T06:02:06+00:00",
+   "sentiment_text": "Apple's loyal user base and Services strength contrast with rising memory costs and a 36â40x multiple on fiscal 2026 diluted EPS of $8.98.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.743,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.836,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T11:56:33+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "S&P 500: The Crash To Resume In January",
+   "summary": "The bear case on the S&P 500: a trade truce could expire, and the Fed is likely to hike in January; hyperscalers are expected to guide AI capex lower.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=8eeabb2db5861ffd7011415348d35e2c36deeffb052d31acb54d55d7b2a27892",
+   "published_utc": "2026-12-23T05:48:59+00:00",
+   "sentiment_text": "The bear case on the S&P 500: a trade truce could expire, and the Fed is likely to hike in January; hyperscalers are expected to guide AI capex lower.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.296,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.952,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T11:56:33+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "AMD: The CPU Business Is Changing",
+   "summary": "AMD expects server CPU revenue to double in 2027, while lower-margin GPU growth could blunt CPU gains; consensus 2028 estimates require 31.6% net margin.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=13a447272c76a2c6b91f853642c66c23be1e9792d459bd1e3fc59b957e7fed8b",
+   "published_utc": "2026-12-23T06:02:35+00:00",
+   "sentiment_text": "AMD expects server CPU revenue to double in 2027, while lower-margin GPU growth could blunt CPU gains; consensus 2028 estimates require 31.6% net margin.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6124,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.954,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T11:56:33+00:00"
   }
  ]
 }
