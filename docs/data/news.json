@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T09:04:05+00:00",
+  "generated_at": "2026-12-23T10:02:46+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1979,
+  "total_articles": 1981,
   "runs": [
+   {
+    "collected_at": "2026-12-23T10:02:46+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-23T09:04:05+00:00",
     "count": 7
@@ -32389,6 +32393,38 @@
    "finbert_confidence": 0.935,
    "models_agree": 1,
    "collected_at": "2026-12-23T09:04:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
+   "summary": "The bull case for Alphabet (GOOGL) stock: Q3 revenue rose 25% and Cloud grew about 100%, while Search deceleration and heavy CapEx obscure its economic moats.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=0f1fa7596fa39123839732856027a230d1a0d117e68e8e80feda867a696286e5",
+   "published_utc": "2026-12-23T04:18:12+00:00",
+   "sentiment_text": "The bull case for Alphabet (GOOGL) stock: Q3 revenue rose 25% and Cloud grew about 100%, while Search deceleration and heavy CapEx obscure its economic moats.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.951,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T10:02:46+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+   "summary": "Shares slid with AI and chip names on lighter-than-usual volume, today, Dec. 22, 2026.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=85ee1b74aa1d753a91a961ffaac272a3b1276e4543d69ce5ad0c4f4b49ed69af",
+   "published_utc": "2026-12-22T22:28:02+00:00",
+   "sentiment_text": "Shares slid with AI and chip names on lighter-than-usual volume, today, Dec. 22, 2026.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.967,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T10:02:46+00:00"
   }
  ]
 }
