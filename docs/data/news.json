@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T07:27:31+00:00",
+  "generated_at": "2026-12-23T09:04:05+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1972,
+  "total_articles": 1979,
   "runs": [
+   {
+    "collected_at": "2026-12-23T09:04:05+00:00",
+    "count": 7
+   },
    {
     "collected_at": "2026-12-23T07:27:31+00:00",
     "count": 6
@@ -32273,6 +32277,118 @@
    "finbert_confidence": 0.933,
    "models_agree": 0,
    "collected_at": "2026-12-23T07:27:31+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "McDermott completes expanded subsea campaign in Brazil",
+   "summary": "The work included rigid pipeline installation, subsea infrastructure activity and the replacement of a gas pipeline in the Campos Basin.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=69211c7dca5ec75141840a109930b904ea393dfd7fbff7c00b650e05229944de",
+   "published_utc": "2026-12-23T07:27:53+00:00",
+   "sentiment_text": "The work included rigid pipeline installation, subsea infrastructure activity and the replacement of a gas pipeline in the Campos Basin.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.128,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.834,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T09:04:05+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "X Energy (XE) Stock Still Looks Expensive After Its 66% Slump",
+   "summary": "X-Energy has seen its shares swing sharply this year, and the recent moves now put a spotlight on whether the current valuation still lines up with the sales the business is generating. With fresh nuclear power partnerships in the headlines, the question for anyone tracking X-Energy stock is how much of that story is already reflected in the price. The share price is down 66.3% year to date, which puts extra weight on the question of whether the current market value is now more closely tied...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ff257695e95b24591b6e79ba4d9fbf1e3f0c188d08fd6fb5c6d31d12298cda7c",
+   "published_utc": "2026-12-23T06:09:34+00:00",
+   "sentiment_text": "X-Energy has seen its shares swing sharply this year, and the recent moves now put a spotlight on whether the current valuation still lines up with the sales the business is generating. With fresh nuclear power partnerships in the headlines, the question for anyone tracking X-Energy stock is how much of that story is already reflected in the price. The share price is down 66.3% year to date, which puts extra weight on the question of whether the current market value is now more closely tied...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7964,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.967,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T09:04:05+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=fa366fd32b0cd620afd4cef7c6402d2328b24f1e3b4db7d8305ad9e98f777efc",
+   "published_utc": "2026-12-23T01:27:22+00:00",
+   "sentiment_text": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3612,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.854,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T09:04:05+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+   "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a6f9e2e98ef896fd86979d3eb38349d80b0ac41f6ffd2729b577cf235b2cd494",
+   "published_utc": "2026-12-23T00:36:01+00:00",
+   "sentiment_text": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.834,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T09:04:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Phrasly Relaunches Human Auto Typer Chrome Extension with AI Humanizer and AI Detector",
+   "summary": "Checking, rewriting, typing and screenshot explanations now happen in a single Chrome popup over the document.DOVER, DE / ACCESS Newswire / December 23, 2026 / Phrasly, an AI writing platform used by more than 5 million users, has relaunched its Human Auto Typer as a free Chrome extension with an AI Humanizer and an AI Detector built in.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=73f294ba3ad9f1fb89f6da68bc118b57823e3c18ad46562ff0e59a1b0584df6d",
+   "published_utc": "2026-12-23T07:50:00+00:00",
+   "sentiment_text": "Checking, rewriting, typing and screenshot explanations now happen in a single Chrome popup over the document.DOVER, DE / ACCESS Newswire / December 23, 2026 / Phrasly, an AI writing platform used by more than 5 million users, has relaunched its Human Auto Typer as a free Chrome extension with an AI Humanizer and an AI Detector built in.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5106,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.714,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T09:04:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "5 Most Valuable Companies in the World Right Now",
+   "summary": "Technology’s rise, fueled by artificial intelligence, digital services and demand for more computing power, has dominated stock market performance over the past decade, leading to a reshuffling among the world’s biggest listed companies with winners and losers. A decade ago there was not one company worth a trillion dollars anywhere in the world. Today, there […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=10d8eff31d3c2ff3600c7b811e2b7cd64ddef8f831551d6f0b3319a6d36c8fc4",
+   "published_utc": "2026-12-22T23:16:30+00:00",
+   "sentiment_text": "Technology’s rise, fueled by artificial intelligence, digital services and demand for more computing power, has dominated stock market performance over the past decade, leading to a reshuffling among the world’s biggest listed companies with winners and losers. A decade ago there was not one company worth a trillion dollars anywhere in the world. Today, there […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1615,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.849,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T09:04:05+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+   "summary": "Investing.com -- Tencent shares jumped 4.4% and Alibaba gained 2.6% in Hong Kong on Wednesday morning after Reuters reported they are among Chinese customers that have committed to buy more than 2 million of Intel’s new AI chips, a potential $16 billion to $22 billion deal, though no firm orders have been placed.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4549c3d92116ffe126386b60a87512de8e2ef2992e43792defe09ff1dddcc41a",
+   "published_utc": "2026-12-23T07:02:22+00:00",
+   "sentiment_text": "Investing.com -- Tencent shares jumped 4.4% and Alibaba gained 2.6% in Hong Kong on Wednesday morning after Reuters reported they are among Chinese customers that have committed to buy more than 2 million of Intel’s new AI chips, a potential $16 billion to $22 billion deal, though no firm orders have been placed.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5719,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.935,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T09:04:05+00:00"
   }
  ]
 }
