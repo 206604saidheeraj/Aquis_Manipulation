@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T19:09:35+00:00",
+  "generated_at": "2026-12-23T19:57:08+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -34043,7 +34043,7 @@
    "published_utc": "2026-12-23T16:09:04+00:00",
    "sentiment_text": "If you own Tencent Holdings directly, you carry its specific risks on your own. Simply Wall St highlights that limits on how Tencent Holdings can return cash to investors could restrict its flexibility and reduce net profit. Buying an ETF that holds Tencent alongside many other businesses spreads that single company risk across a broader mix of enterprises, and spreads any upside too. Right now, Tencent is tied into proposed commitments for some of Intel’s new chips, part of a wider US$22b...",
    "text_type": "finnhub_summary",
-   "vader_score": -0.0,
+   "vader_score": 0.0,
    "vader_label": "neutral",
    "finbert_label": "negative",
    "finbert_confidence": 0.773,
