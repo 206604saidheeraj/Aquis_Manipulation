@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T04:05:44+00:00",
+  "generated_at": "2026-12-23T05:06:00+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1963,
+  "total_articles": 1966,
   "runs": [
+   {
+    "collected_at": "2026-12-23T05:06:00+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-23T03:01:21+00:00",
     "count": 6
@@ -32121,6 +32125,54 @@
    "finbert_confidence": 0.686,
    "models_agree": 0,
    "collected_at": "2026-12-23T03:01:21+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "5 Stocks I'm Most Excited to Own in 2027",
+   "summary": "Amazon, Royal Caribbean, Ulta Beauty, Starbucks, and Home Depot each have a clear reason to earn a spot in a portfolio built for 2027.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a339588f8b1db6742c47a203fa6e22525aa09f13e57b0315739357bc1d9d2217",
+   "published_utc": "2026-12-23T02:50:02+00:00",
+   "sentiment_text": "Amazon, Royal Caribbean, Ulta Beauty, Starbucks, and Home Depot each have a clear reason to earn a spot in a portfolio built for 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7964,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.632,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T05:06:00+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Tech giant files plans for massive LA development in bold expansion",
+   "summary": "The company filed an application to build a 268,000-square-foot office and production facility on part of its 12-acre site",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=dfed3e7a48b7b8925d17adc7ee4f822762a2ee8dcc4eab4c559a436223fd1e36",
+   "published_utc": "2026-12-23T02:04:10+00:00",
+   "sentiment_text": "The company filed an application to build a 268,000-square-foot office and production facility on part of its 12-acre site",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.793,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T05:06:00+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
+   "summary": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=72d61921057e063fba20adf07756d581fa65a800a290391a8195978e71a50a17",
+   "published_utc": "2026-12-23T02:20:02+00:00",
+   "sentiment_text": "Intel grew revenue about 12.1% in the 12 months ended Sept. 26, 2026, while Qualcomm posted GAAP net income of about $13.6 billion.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.79,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T05:06:00+00:00"
   }
  ]
 }
