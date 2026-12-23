@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T01:25:25+00:00",
+  "generated_at": "2026-12-23T03:01:21+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 1957,
+  "total_articles": 1963,
   "runs": [
+   {
+    "collected_at": "2026-12-23T03:01:21+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-23T01:25:25+00:00",
     "count": 15
@@ -32021,6 +32025,102 @@
    "finbert_confidence": 0.744,
    "models_agree": 1,
    "collected_at": "2026-12-23T01:25:25+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=fa366fd32b0cd620afd4cef7c6402d2328b24f1e3b4db7d8305ad9e98f777efc",
+   "published_utc": "2026-12-23T01:27:22+00:00",
+   "sentiment_text": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3612,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.854,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T03:01:21+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+   "summary": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a6f9e2e98ef896fd86979d3eb38349d80b0ac41f6ffd2729b577cf235b2cd494",
+   "published_utc": "2026-12-23T00:36:01+00:00",
+   "sentiment_text": "The last time the iPhone maker finished first, it dropped to last the next year -- and its stock still soared.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.834,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T03:01:21+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
+   "summary": "Quick Read President Donald Trump is urging data center developers to pursue projects in Alabama, Louisiana and West Virginia, saying the states are ready to support new investment. Major tech companies are already expanding in the region. Google has announced...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c0cc6575e1a60ed7cb148f9e7427a2c31ddbcd9dc51506f3e8f391591eb9cc51",
+   "published_utc": "2026-12-22T23:30:07+00:00",
+   "sentiment_text": "Quick Read President Donald Trump is urging data center developers to pursue projects in Alabama, Louisiana and West Virginia, saying the states are ready to support new investment. Major tech companies are already expanding in the region. Google has announced...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6369,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.902,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T03:01:21+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+   "summary": "Apple generated about $136.1 billion in free cash flow in its latest fiscal year, while Broadcom's revenue grew roughly 66.7%.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=292a1e4fc8b3c5dd5c94ed6f71c960d5c16138b1a98a8222ab4c6e1f9e8a5083",
+   "published_utc": "2026-12-23T00:36:01+00:00",
+   "sentiment_text": "Apple generated about $136.1 billion in free cash flow in its latest fiscal year, while Broadcom's revenue grew roughly 66.7%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5106,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.816,
+   "models_agree": 1,
+   "collected_at": "2026-12-23T03:01:21+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+   "summary": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e0a54e09a6a2f5693bf6d97cfa124025ea73104641259dcd44ac619ebfd2a9ac",
+   "published_utc": "2026-12-22T21:01:21+00:00",
+   "sentiment_text": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3612,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.948,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T03:01:21+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "He Was Nearly Kicked Out of College for Stealing a Pig, and a Professor Saved Him. In 1968 He Offered the School a Stake in His Start-Up. Today, That Start-Up Is Known as Intel",
+   "summary": "A stolen 25-pound pig nearly ended Robert Noyce's education, and the farmer wanted him in court. Twenty years later, the favor that saved him came back as a bet on his new company, and the man who made it called the sale a huge mistake.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1f3a7a3d724d437814996b6eb77fd17c22ff6fc6a82d5793376b4107f41ce6b4",
+   "published_utc": "2026-12-23T01:26:02+00:00",
+   "sentiment_text": "A stolen 25-pound pig nearly ended Robert Noyce's education, and the farmer wanted him in court. Twenty years later, the favor that saved him came back as a bet on his new company, and the man who made it called the sale a huge mistake.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.686,
+   "models_agree": 0,
+   "collected_at": "2026-12-23T03:01:21+00:00"
   }
  ]
 }
