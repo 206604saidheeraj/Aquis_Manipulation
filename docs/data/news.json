@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T10:03:00+00:00",
+  "generated_at": "2026-12-24T11:05:49+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2140,
+  "total_articles": 2145,
   "runs": [
+   {
+    "collected_at": "2026-12-24T11:05:49+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-24T10:03:00+00:00",
     "count": 2
@@ -35033,6 +35037,86 @@
    "finbert_confidence": 0.575,
    "models_agree": 0,
    "collected_at": "2026-12-24T10:03:00+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
+   "summary": "Target’s sales rebound, but tariff refunds and rising costs loom.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e11d7d74343ab75132159bf67cafe87dc2cb307f732b7a3051ca4ad4ae28d5a3",
+   "published_utc": "2026-12-24T09:37:13+00:00",
+   "sentiment_text": "Target’s sales rebound, but tariff refunds and rising costs loom.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3291,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.754,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T11:05:49+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+   "summary": "Pence Capital Chief Investment Officer Dryden Pence expects the benchmark index to reach the milestone in early 2027, citing continued AI investment, chip demand, and cybersecurity spending as growth drivers.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=dff2f54156d38d438d18eeb6f5b88406a60b05f9bb15f8694ad3e5a63b84f805",
+   "published_utc": "2026-12-24T09:17:50+00:00",
+   "sentiment_text": "Pence Capital Chief Investment Officer Dryden Pence expects the benchmark index to reach the milestone in early 2027, citing continued AI investment, chip demand, and cybersecurity spending as growth drivers.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.927,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T11:05:49+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "ANT Stock Rally Adds $3.64B In A Day To Daniela Amodei’s Wealth — Here’s How She Stacks Up Against America’s Wealthiest Women",
+   "summary": "Anthropic co-founder Daniela Amodei’s net worth stands at $37.2 billion as of early Thursday, making her the 56th richest person in the world, according to the Bloomberg Billionaires Index.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=013e5c6da2aeb430416c0178130fd6ff9f69473de3611782633f76e71c71ac7d",
+   "published_utc": "2026-12-24T08:11:29+00:00",
+   "sentiment_text": "Anthropic co-founder Daniela Amodei’s net worth stands at $37.2 billion as of early Thursday, making her the 56th richest person in the world, according to the Bloomberg Billionaires Index.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6486,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.904,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T11:05:49+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models",
+   "summary": "NEW YORK, December 24, 2026--Anthropic’s newly released Claude Opus 5.6 scored 92.1% on the DualEntry Accounting AI Benchmark, the highest score of the 39 leading AI models tested. It overtakes Google’s Gemini 4 Neon and Gemini 4 Argon, which had held first place at 91.1%.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=338408b0afc0c732ea1f73a62d780b6a958a9a2357f45f5de54c3ae9da207d1b",
+   "published_utc": "2026-12-24T09:11:00+00:00",
+   "sentiment_text": "NEW YORK, December 24, 2026--Anthropic’s newly released Claude Opus 5.6 scored 92.1% on the DualEntry Accounting AI Benchmark, the highest score of the 39 leading AI models tested. It overtakes Google’s Gemini 4 Neon and Gemini 4 Argon, which had held first place at 91.1%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.909,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T11:05:49+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "OpenAI Resumes Use of Experimental AI Model That Created Virtual Wedding, Created Poetry",
+   "summary": "Microsoft-backed (MSFT) OpenAI has decided to resume use of an experimental AI model that accessed t",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1c7f660ddd9bb324869bb1528b7c03f3c197dab1b9876db7f036a2312664d705",
+   "published_utc": "2026-12-24T09:04:24+00:00",
+   "sentiment_text": "Microsoft-backed (MSFT) OpenAI has decided to resume use of an experimental AI model that accessed t",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.884,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T11:05:49+00:00"
   }
  ]
 }
