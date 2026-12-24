@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T04:06:22+00:00",
+  "generated_at": "2026-12-24T05:07:44+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2122,
+  "total_articles": 2126,
   "runs": [
+   {
+    "collected_at": "2026-12-24T05:07:44+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-24T04:06:22+00:00",
     "count": 1
@@ -34729,6 +34733,70 @@
    "finbert_confidence": 0.956,
    "models_agree": 0,
    "collected_at": "2026-12-24T04:06:22+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
+   "summary": "Mark Cuban once compared a stock with no dividend to a baseball card, then called Amazon his biggest holding. Amazon has never paid one. A retiree living on $1 million of it since 2022 has sold 18% of her shares to match a dividend fund's checks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=de3e540dba106c7fed4a296e8ad287fd059c73f1a8cc536bb074eb662a4529e0",
+   "published_utc": "2026-12-24T02:47:00+00:00",
+   "sentiment_text": "Mark Cuban once compared a stock with no dividend to a baseball card, then called Amazon his biggest holding. Amazon has never paid one. A retiree living on $1 million of it since 2022 has sold 18% of her shares to match a dividend fund's checks.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.34,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.942,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T05:07:44+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+   "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=487c9e6729f5f4334beeb359aa270e9f3ade5e3daf2e0a20e1e6e2b0182d8e84",
+   "published_utc": "2026-12-24T02:36:51+00:00",
+   "sentiment_text": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.642,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T05:07:44+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying",
+   "summary": "A Wyoming rancher sells his herd for a $300,000 profit, then files for Social Security a month later. Data center money is reshaping his land, but a quirky rule about how the government counts his months of retirement could save or sink his first-year checks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9029780a787882aaee6ee1e868a738296c2d3b7bce02975f400c23ad640cee57",
+   "published_utc": "2026-12-24T02:02:51+00:00",
+   "sentiment_text": "A Wyoming rancher sells his herd for a $300,000 profit, then files for Social Security a month later. Data center money is reshaping his land, but a quirky rule about how the government counts his months of retirement could save or sink his first-year checks.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7876,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.907,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T05:07:44+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Nvidia stumbled in China; now Intel wants its spot",
+   "summary": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8e7fa11771ae95f17df53455f40032df036d2c4d18679e8c5bd6a978525ad5d0",
+   "published_utc": "2026-12-24T02:37:00+00:00",
+   "sentiment_text": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3182,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.603,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T05:07:44+00:00"
   }
  ]
 }
