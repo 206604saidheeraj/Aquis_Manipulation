@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T06:01:38+00:00",
+  "generated_at": "2026-12-24T07:27:15+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2126,
+  "total_articles": 2131,
   "runs": [
+   {
+    "collected_at": "2026-12-24T07:27:15+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-24T05:07:44+00:00",
     "count": 4
@@ -34797,6 +34801,86 @@
    "finbert_confidence": 0.603,
    "models_agree": 0,
    "collected_at": "2026-12-24T05:07:44+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Doba Launches Direct Amazon Listing With ASIN Matching and AI-Assisted Listing Optimization",
+   "summary": "Amazon sellers can now source from Doba's U.S. supply network, list products and fulfill orders from one platformLEHI, Utah, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Doba, an AI-powered, U.S.-focused dropshipping operations platform, today launched direct product listing for Amazon. Sellers can now match Doba products to existing Amazon listings or create new listings and optimize them with AI, then manage inventory and order fulfillment from the same platform. Independent sellers account for more than",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=321111534504e29160161abdeb88a7a249623efd44d5ff7ef6ec3ae7e4cbc9ba",
+   "published_utc": "2026-12-24T05:39:00+00:00",
+   "sentiment_text": "Amazon sellers can now source from Doba's U.S. supply network, list products and fulfill orders from one platformLEHI, Utah, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Doba, an AI-powered, U.S.-focused dropshipping operations platform, today launched direct product listing for Amazon. Sellers can now match Doba products to existing Amazon listings or create new listings and optimize them with AI, then manage inventory and order fulfillment from the same platform. Independent sellers account for more than",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8957,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.859,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T07:27:15+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Stock vs. New York City's New Delivery Law: What Investors Need to Know",
+   "summary": "A first-of-its-kind city law puts a price on fast delivery, and the real cost may depend on who copies it.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ce91500c2210affe9858770360ac81b5343ce6466b62f7ae9f84a5ff0d4e569c",
+   "published_utc": "2026-12-24T04:20:03+00:00",
+   "sentiment_text": "A first-of-its-kind city law puts a price on fast delivery, and the real cost may depend on who copies it.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.831,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T07:27:15+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A ‘Toll Collector’ On The ‘AI Highway’, Sees 17% Upside",
+   "summary": "AI monetization, strong iPhone demand and U.S. manufacturing investments support Apple’s growth.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7d2b96da4248aba715a584d1e843b7d87596f8db47c02ef311885c76cb339c50",
+   "published_utc": "2026-12-24T05:22:47+00:00",
+   "sentiment_text": "AI monetization, strong iPhone demand and U.S. manufacturing investments support Apple’s growth.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7964,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.935,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T07:27:15+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+   "summary": "HONG KONG (AP) — Asian shares mostly climbed Thursday after U. stocks rose and the Trump administration said Washington and Beijing agreed to extend their trade truce for six months until July.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a3ef6be75c5ed0c701d66f33630bd0503a52d667177452dd5c3a4372327fc8aa",
+   "published_utc": "2026-12-24T05:03:47+00:00",
+   "sentiment_text": "HONG KONG (AP) — Asian shares mostly climbed Thursday after U. stocks rose and the Trump administration said Washington and Beijing agreed to extend their trade truce for six months until July.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6124,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.927,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T07:27:15+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
+   "summary": "How well the company's new AI chip sells in the U.S. could have a major effect on its sales in China.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=74666777afa0a8f573a385c0d6f04532fb1ca3ee52ec0c677bb39e19330cb35b",
+   "published_utc": "2026-12-24T04:54:02+00:00",
+   "sentiment_text": "How well the company's new AI chip sells in the U.S. could have a major effect on its sales in China.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2732,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.552,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T07:27:15+00:00"
   }
  ]
 }
