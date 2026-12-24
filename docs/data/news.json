@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T09:05:57+00:00",
+  "generated_at": "2026-12-24T10:03:00+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2138,
+  "total_articles": 2140,
   "runs": [
+   {
+    "collected_at": "2026-12-24T10:03:00+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-24T09:05:56+00:00",
     "count": 7
@@ -34997,6 +35001,38 @@
    "finbert_confidence": 0.685,
    "models_agree": 0,
    "collected_at": "2026-12-24T09:05:56+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade)",
+   "summary": "The bull case for Alphabet: Google Cloud rose 103% year over year with a $561B backlog, while off-balance-sheet commitments push cash flow negative.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788",
+   "published_utc": "2026-12-24T04:01:44+00:00",
+   "sentiment_text": "The bull case for Alphabet: Google Cloud rose 103% year over year with a $561B backlog, while off-balance-sheet commitments push cash flow negative.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4939,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.922,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T10:03:00+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Most-Active S&P 500 Stocks: NVIDIA Leads Volume, SMCI Top Gainer on December 23",
+   "summary": "NVIDIA led S&P 500 trading volume on December 23 at 125.47 million shares, while SMCI rose 4.62% as the largest gainer and Micron fell 0.64% as the steepest loser.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=2b0ecbac3b515720bb7b08b4f4d0a55634f17dfc0d2aa7eb76d6d9009b4f0d75",
+   "published_utc": "2026-12-23T19:05:40+00:00",
+   "sentiment_text": "NVIDIA led S&P 500 trading volume on December 23 at 125.47 million shares, while SMCI rose 4.62% as the largest gainer and Micron fell 0.64% as the steepest loser.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.296,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.575,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T10:03:00+00:00"
   }
  ]
 }
