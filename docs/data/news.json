@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T03:03:18+00:00",
+  "generated_at": "2026-12-24T04:06:22+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2121,
+  "total_articles": 2122,
   "runs": [
+   {
+    "collected_at": "2026-12-24T04:06:22+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-24T03:03:18+00:00",
     "count": 1
@@ -34709,6 +34713,22 @@
    "finbert_confidence": 0.574,
    "models_agree": 1,
    "collected_at": "2026-12-24T03:03:18+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Tracking Li Lu's Himalaya Capital Management 13F Portfolio - Q3 2026 Update",
+   "summary": "Himalaya Capital's Q3 2026 13F portfolio rose from approximately $3.70B to $3.78B across seven holdings; Tencent Music's position rose 125% to 3.11%.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=5edd920d0a127fc14a92529d02bc8020367ad5a4d6ab7b6d4ccc845968a89ec3",
+   "published_utc": "2026-12-23T21:59:31+00:00",
+   "sentiment_text": "Himalaya Capital's Q3 2026 13F portfolio rose from approximately $3.70B to $3.78B across seven holdings; Tencent Music's position rose 125% to 3.11%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.956,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T04:06:22+00:00"
   }
  ]
 }
