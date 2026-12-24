@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T23:51:45+00:00",
+  "generated_at": "2026-12-24T01:23:06+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2114,
+  "total_articles": 2120,
   "runs": [
+   {
+    "collected_at": "2026-12-24T01:23:06+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-23T23:51:45+00:00",
     "count": 1
@@ -34589,6 +34593,102 @@
    "finbert_confidence": 0.717,
    "models_agree": 1,
    "collected_at": "2026-12-23T23:51:45+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+   "summary": "Ark’s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=14217db1c822bfcf808736a13a10aef9ce845a3f0386b478e004ca1140ac29b7",
+   "published_utc": "2026-12-23T23:39:20+00:00",
+   "sentiment_text": "Ark’s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.88,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T01:23:06+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+   "summary": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=677bda5a15b03d5cb0154ef71cba7b47d987be99e41b6d678654eb9344c13509",
+   "published_utc": "2026-12-23T22:26:40+00:00",
+   "sentiment_text": "Dan Ives was among the analysts backing Anthropic as the shares gained ground in the session, today, Dec. 23, 2026.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5994,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.685,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T01:23:06+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "How Solid Is First Solar's 58% Margin?",
+   "summary": "First Solar is selling a higher share of panels made in its U.S. factories, and that has lifted its gross margin, the share of sales left after production costs, to about 58% in the three months to September. Yet the stock has lost about 46% over the past year, and sales fell 23% in that quarter. So how solid is that margin gain.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4c011ea849cb5c44b4b0e3efabfed059ad60e8c0787c24d917bc1d5561e7b670",
+   "published_utc": "2026-12-23T21:43:56+00:00",
+   "sentiment_text": "First Solar is selling a higher share of panels made in its U.S. factories, and that has lifted its gross margin, the share of sales left after production costs, to about 58% in the three months to September. Yet the stock has lost about 46% over the past year, and sales fell 23% in that quarter. So how solid is that margin gain.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.507,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.641,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T01:23:06+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "ChatGPT faces backlash over a change to its $20 subscription",
+   "summary": "Frustrated subscribers are questioning what they’re paying for.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f51581eb77b6e6731f27adb5f410528102a9a98c3d85a2a2b06b9baeea12e47a",
+   "published_utc": "2026-12-23T22:47:00+00:00",
+   "sentiment_text": "Frustrated subscribers are questioning what they’re paying for.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5859,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.931,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T01:23:06+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft CEO flags a costly new threat facing businesses",
+   "summary": "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a49b19d1af9b7a270081793dce773a19f444ef49b4b9e1642394d4b38c393e5d",
+   "published_utc": "2026-12-23T22:17:00+00:00",
+   "sentiment_text": "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3612,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.957,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T01:23:06+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+   "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5e359869b877e61db7b120a0194f0190ed61e5a9b1b93f198df09dc8af31f146",
+   "published_utc": "2026-12-23T23:21:20+00:00",
+   "sentiment_text": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4754,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.924,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T01:23:06+00:00"
   }
  ]
 }
