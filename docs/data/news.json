@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T01:23:06+00:00",
+  "generated_at": "2026-12-24T03:03:18+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2120,
+  "total_articles": 2121,
   "runs": [
+   {
+    "collected_at": "2026-12-24T03:03:18+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-24T01:23:06+00:00",
     "count": 6
@@ -34689,6 +34693,22 @@
    "finbert_confidence": 0.924,
    "models_agree": 0,
    "collected_at": "2026-12-24T01:23:06+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+   "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=850ea28cf4d788ba08caf93fb03828bb12aa8eca57b0638d12ca1832d4425342",
+   "published_utc": "2026-12-24T01:20:02+00:00",
+   "sentiment_text": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6705,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.574,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T03:03:18+00:00"
   }
  ]
 }
