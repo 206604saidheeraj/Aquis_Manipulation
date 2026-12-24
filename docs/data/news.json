@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T21:52:42+00:00",
+  "generated_at": "2026-12-24T22:57:23+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2238,
+  "total_articles": 2247,
   "runs": [
+   {
+    "collected_at": "2026-12-24T22:57:23+00:00",
+    "count": 9
+   },
    {
     "collected_at": "2026-12-24T20:56:33+00:00",
     "count": 11
@@ -36625,6 +36629,150 @@
    "finbert_confidence": 0.972,
    "models_agree": 0,
    "collected_at": "2026-12-24T20:56:33+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Beloved toy retailer's comeback draws cheers from billionaire twins",
+   "summary": "Winklevoss twins cheer on as a once-bankrupt toy retailer stages comeback.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b842703540164d9e9c0a5c003347d9fead2db811ca8b0de14d20221ef3b01833",
+   "published_utc": "2026-12-24T20:00:00+00:00",
+   "sentiment_text": "Winklevoss twins cheer on as a once-bankrupt toy retailer stages comeback.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5106,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.485,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+   "summary": "All the leading players work with this powerhouse tech stock.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65",
+   "published_utc": "2026-12-24T21:20:02+00:00",
+   "sentiment_text": "All the leading players work with this powerhouse tech stock.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.802,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+   "summary": "iPhones got more expensive this year, and I think Apple's new leasing program could be the quiet reason longtime owners keep upgrading anyway.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a0a824887eb4a250eef9865f546b1c8f5227c2081daf5e8eed7dd8c6dd535ee1",
+   "published_utc": "2026-12-24T21:20:02+00:00",
+   "sentiment_text": "iPhones got more expensive this year, and I think Apple's new leasing program could be the quiet reason longtime owners keep upgrading anyway.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.813,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+   "summary": "Apple (NasdaqGS:AAPL) has reclaimed the title of world's most valuable company, according to market data referenced on 24 Dec 2026. Analysts now project Apple could reach a market valuation of US$6t by August 2025, subject to market pricing at that time. Commentary around the projection cites continued demand for Apple hardware and services alongside a relatively conservative spend on AI initiatives. Apple regaining the top valuation slot and the US$6t projection only capture part of this...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6ef18e86ec746682386222922953a4a2d324bd6dec9a54c050dcbaa3a58c68ee",
+   "published_utc": "2026-12-24T21:10:23+00:00",
+   "sentiment_text": "Apple (NasdaqGS:AAPL) has reclaimed the title of world's most valuable company, according to market data referenced on 24 Dec 2026. Analysts now project Apple could reach a market valuation of US$6t by August 2025, subject to market pricing at that time. Commentary around the projection cites continued demand for Apple hardware and services alongside a relatively conservative spend on AI initiatives. Apple regaining the top valuation slot and the US$6t projection only capture part of this...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5849,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.885,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
+   "summary": "Apple Inc. (AAPL) stock inched higher in Thursday’s pre-market trading as Yorkville Ives analyst Daniel Ives sees further growth from the company’s AI plans and iPhone business. The 5-star analyst reaffirmed his Outperform rating and $400 price target, implying nearly 17% upside from the December 23 closing price of $342.43. Ives calls Apple the “toll collector on the consumer AI highway.” He believes its large installed base and high-margin Services business give it an advantage as AI becomes p",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=005ebc5db09239f8865dab939b7e038fd1165832ab6695d8b7eb7b2e258741d8",
+   "published_utc": "2026-12-24T20:04:46+00:00",
+   "sentiment_text": "Apple Inc. (AAPL) stock inched higher in Thursday’s pre-market trading as Yorkville Ives analyst Daniel Ives sees further growth from the company’s AI plans and iPhone business. The 5-star analyst reaffirmed his Outperform rating and $400 price target, implying nearly 17% upside from the December 23 closing price of $342.43. Ives calls Apple the “toll collector on the consumer AI highway.” He believes its large installed base and high-margin Services business give it an advantage as AI becomes p",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5574,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.954,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet (GOOGL), Why Is It Drawing Fresh Attention Now?",
+   "summary": "Alphabet (GOOGL) is back in focus after FP Markets widened trading hours for its Alphabet share CFDs, giving traders a much longer window to react to earnings headlines and AI related announcements. The share price has slipped over the past three months, with a 90 day share price return down 15.46% and year to date performance down 8.16%, even though the 7 day share price return is up 8.80% and the 3 year total shareholder return is 108.31%, which points to long term holders still sitting on...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=815acd3c0f9cd32807272c46ad7ac0e07c4e4a6d2f254604eec793bf6c46d2af",
+   "published_utc": "2026-12-24T20:16:50+00:00",
+   "sentiment_text": "Alphabet (GOOGL) is back in focus after FP Markets widened trading hours for its Alphabet share CFDs, giving traders a much longer window to react to earnings headlines and AI related announcements. The share price has slipped over the past three months, with a 90 day share price return down 15.46% and year to date performance down 8.16%, even though the 7 day share price return is up 8.80% and the 3 year total shareholder return is 108.31%, which points to long term holders still sitting on...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8481,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.976,
+   "models_agree": 0,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Palantir Stock Hinges On Contracts, Not Sales Growth",
+   "summary": "The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=26f740228c487b2b995fb77f26833a0f6fc42dcfb8048466136de5f527bd1b17",
+   "published_utc": "2026-12-24T19:45:15+00:00",
+   "sentiment_text": "The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time. Yet the value of new U.S. commercial contracts signed in that quarter grew only 11%. We think what could push the stock meaningfully higher from here is Palantir turning its new AI deals into longer,",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.34,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.906,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+   "summary": "Google's custom chips are becoming a business in their own right.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4412a5c4fd4ec6e94bcc085d43a8e3373692e273f2e392fe207a3abdcae1b86a",
+   "published_utc": "2026-12-24T17:38:44+00:00",
+   "sentiment_text": "Google's custom chips are becoming a business in their own right.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.832,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T22:57:23+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Own Amazon For Anthropic? Its Stock Has Paid Little",
+   "summary": "If you own Amazon.com and wonder whether its stock will go up with Anthropic, the five weeks since Anthropic listed say it mostly hasn't. Anthropic's stock is up about 57% since its first close on Nov 19, while Amazon is up about 6%, barely ahead of the market. Amazon owns a big slice of Anthropic, yet its share price has handed you very little of that rise, and there are solid reasons the market is holding back.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ed442f39c197d9aa251c1e16ede3dcf8ac006051aeecb928c3500ca095e6a696",
+   "published_utc": "2026-12-24T17:35:04+00:00",
+   "sentiment_text": "If you own Amazon.com and wonder whether its stock will go up with Anthropic, the five weeks since Anthropic listed say it mostly hasn't. Anthropic's stock is up about 57% since its first close on Nov 19, while Amazon is up about 6%, barely ahead of the market. Amazon owns a big slice of Anthropic, yet its share price has handed you very little of that rise, and there are solid reasons the market is holding back.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6369,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.537,
+   "models_agree": 1,
+   "collected_at": "2026-12-24T22:57:23+00:00"
   }
  ]
 }
