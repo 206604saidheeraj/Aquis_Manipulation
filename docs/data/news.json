@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T17:50:44+00:00",
+  "generated_at": "2026-12-25T19:00:25+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2307,
+  "total_articles": 2314,
   "runs": [
+   {
+    "collected_at": "2026-12-25T19:00:25+00:00",
+    "count": 7
+   },
    {
     "collected_at": "2026-12-25T16:56:03+00:00",
     "count": 8
@@ -37773,6 +37777,118 @@
    "finbert_confidence": 0.93,
    "models_agree": 1,
    "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+   "summary": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6cbba4336fbf70bdf2c15e3e4c948c0b9c4eadd6d50b3f213753218b1d6a3f7f",
+   "published_utc": "2026-12-25T16:28:08+00:00",
+   "sentiment_text": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8481,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.949,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T19:00:25+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Prediction: This Stock Could Double by the End of 2027",
+   "summary": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=92fcd289aef0cc00b6c89c9ae69cecc1ea6e4d168fb42a65d4ba23d8ed23dfab",
+   "published_utc": "2026-12-25T17:04:15+00:00",
+   "sentiment_text": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.912,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T19:00:25+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+   "summary": "Key TakeawaysInvestor Rick Heitzman expects hyperscalers to start buying smaller public security companies like Okta (OKTA:NASDAQ) in 2027. CrowdStrike has already agreed to buy a security company for about $43.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9595467d4ab56b3a530f2ae1f209d46196adc07720c11b1a866ed727e67e3800",
+   "published_utc": "2026-12-25T16:07:57+00:00",
+   "sentiment_text": "Key TakeawaysInvestor Rick Heitzman expects hyperscalers to start buying smaller public security companies like Okta (OKTA:NASDAQ) in 2027. CrowdStrike has already agreed to buy a security company for about $43.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8126,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.743,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T19:00:25+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+   "summary": "A dividend growth fund with one-seventh of Vanguard's assets pays investors twelve times a year and quietly outran the giant for over a decade. Before you switch, check what the monthly checks cost you and where the risks hide.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4c354741c7dd5fb4610486d8a1546ebfc28d7bf53ed5e99aea1bc63fc777f6fd",
+   "published_utc": "2026-12-25T17:33:18+00:00",
+   "sentiment_text": "A dividend growth fund with one-seventh of Vanguard's assets pays investors twelve times a year and quietly outran the giant for over a decade. Before you switch, check what the monthly checks cost you and where the risks hide.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.128,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.922,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T19:00:25+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
+   "summary": "Key TakeawaysMicrosoft (MSFT:NASDAQ) CEO Satya Nadella warned that AI is making cyber defense “a permanent tax on the world,” and cybersecurity stocks hit a record this week. Specialists like Palo Alto Networks (PANW:NASDAQ) and CrowdStrike (CRWD:NASDAQ) collect that tax as their whole business.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0735112c6a1aed3b6616da68a9bc9192359f106742e4c14dd1aae30b69df6b3c",
+   "published_utc": "2026-12-25T16:07:10+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft (MSFT:NASDAQ) CEO Satya Nadella warned that AI is making cyber defense “a permanent tax on the world,” and cybersecurity stocks hit a record this week. Specialists like Palo Alto Networks (PANW:NASDAQ) and CrowdStrike (CRWD:NASDAQ) collect that tax as their whole business.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2263,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.484,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T19:00:25+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
+   "summary": "Key TakeawaysOpenAI CEO Sam Altman said OpenAI has “substantially slowed” its capability improvement to focus on safety, and he wants a federal agency to oversee frontier AI. That’s a problem for Microsoft (MSFT:NASDAQ), since OpenAI already trails Anthropic (ANT:NASDAQ) and made up about 45% of Microsoft’s commercial backlog at the end of 2025.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=048b56cef2e4586f389ff4b0b1fa02c3581f3e73025168f4d3402b118c7e8d1d",
+   "published_utc": "2026-12-25T15:50:30+00:00",
+   "sentiment_text": "Key TakeawaysOpenAI CEO Sam Altman said OpenAI has “substantially slowed” its capability improvement to focus on safety, and he wants a federal agency to oversee frontier AI. That’s a problem for Microsoft (MSFT:NASDAQ), since OpenAI already trails Anthropic (ANT:NASDAQ) and made up about 45% of Microsoft’s commercial backlog at the end of 2025.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4767,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.858,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T19:00:25+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "6% of Households Pay for AI, PNC Says. That’s “Doubling Every 11 Months.” Alphabet and Microsoft Have Room to Sell",
+   "summary": "Key TakeawaysPNC’s card data shows that approximately 6% of households pay for an AI subscription, with that share doubling roughly every 11 months. Alphabet (GOOG) has reached 1 billion Gemini users, while Microsoft (MSFT) reported 17% growth in Microsoft 365 consumer cloud revenue.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2f46f113890478cc3564bbd9a37e52207db0d7c9ef962c186d726ca045f7d9cc",
+   "published_utc": "2026-12-25T12:36:23+00:00",
+   "sentiment_text": "Key TakeawaysPNC’s card data shows that approximately 6% of households pay for an AI subscription, with that share doubling roughly every 11 months. Alphabet (GOOG) has reached 1 billion Gemini users, while Microsoft (MSFT) reported 17% growth in Microsoft 365 consumer cloud revenue.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5859,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.821,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T19:00:25+00:00"
   }
  ]
 }
