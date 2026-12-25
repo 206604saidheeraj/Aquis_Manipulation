@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T14:57:27+00:00",
+  "generated_at": "2026-12-25T15:56:14+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2297,
+  "total_articles": 2299,
   "runs": [
+   {
+    "collected_at": "2026-12-25T15:56:14+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-25T14:57:27+00:00",
     "count": 16
@@ -37605,6 +37609,38 @@
    "finbert_confidence": 0.835,
    "models_agree": 0,
    "collected_at": "2026-12-25T14:57:27+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "EXCLUSIVE: America Is ‘Far Too Dependent’ on Elon Musk’s SpaceX — Expert Warns Starship Transition Could Create New Risks",
+   "summary": "SPCX&#39;s dominance may deepen U.S. dependence, while Starship’s shift could cause launch shortages for Starlink rivals and satellite operators.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=53632dcd17ae5077088e44bfd68f86644427156fe1b869dd9fb2f4ced6941883",
+   "published_utc": "2026-12-25T11:00:05+00:00",
+   "sentiment_text": "SPCX&#39;s dominance may deepen U.S. dependence, while Starship’s shift could cause launch shortages for Starlink rivals and satellite operators.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0516,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.962,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T15:56:14+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Telecom Bubble Ended With Excess Capacity, but Cathie Wood Says AI Boom Faces a Different Problem — What It Means for Chip Stocks",
+   "summary": "Cathie Wood says AI chip shortages distinguish today&#39;s boom from the telecom bubble, with GPU and CPU demand potentially outpacing supply.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=18c0b672e7d433cd35971523e99867030b6af56dddd8c9f541e5a3e658414d16",
+   "published_utc": "2026-12-25T02:31:38+00:00",
+   "sentiment_text": "Cathie Wood says AI chip shortages distinguish today&#39;s boom from the telecom bubble, with GPU and CPU demand potentially outpacing supply.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.933,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T15:56:14+00:00"
   }
  ]
 }
