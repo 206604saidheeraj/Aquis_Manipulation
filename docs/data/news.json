@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T01:23:59+00:00",
+  "generated_at": "2026-12-25T03:02:58+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2256,
+  "total_articles": 2257,
   "runs": [
+   {
+    "collected_at": "2026-12-25T03:02:58+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-25T01:23:59+00:00",
     "count": 9
@@ -36921,6 +36925,22 @@
    "finbert_confidence": 0.869,
    "models_agree": 1,
    "collected_at": "2026-12-25T01:23:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Tracking Robert Vinall's RV Capital 13F Portfolio - Q3 2026 Update",
+   "summary": "RV Capital's 13F portfolio rose to about $404 million, with Carvana, Meta, and Credit Acceptance accounting for about 60% of holdings.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=5388b99c3245bc0e082d27432c14d495e4d38e9abf3f9855cd3a29c796210d0c",
+   "published_utc": "2026-12-24T21:31:56+00:00",
+   "sentiment_text": "RV Capital's 13F portfolio rose to about $404 million, with Carvana, Meta, and Credit Acceptance accounting for about 60% of holdings.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6808,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.943,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T03:02:58+00:00"
   }
  ]
 }
