@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T06:05:33+00:00",
+  "generated_at": "2026-12-25T07:27:31+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2261,
+  "total_articles": 2263,
   "runs": [
+   {
+    "collected_at": "2026-12-25T07:27:31+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-25T05:10:40+00:00",
     "count": 4
@@ -37009,6 +37013,38 @@
    "finbert_confidence": 0.909,
    "models_agree": 1,
    "collected_at": "2026-12-25T05:10:40+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
+   "summary": "Google stock is set for its first losing year since 2022 as Alphabet's AI spending strains cash heading into 2027.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=41c5d55f84a822bbe28a533787a836cc89bb552c101c3d6aa13fee1c162e7dac",
+   "published_utc": "2026-12-25T03:45:03+00:00",
+   "sentiment_text": "Google stock is set for its first losing year since 2022 as Alphabet's AI spending strains cash heading into 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5859,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.973,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T07:27:31+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+   "summary": "President Donald Trump signed a presidential memorandum on Thursday directing his administration to identify measures that could discourage or prohibit white-collar job offshoring by federal contractors and subcontractors. The directive calls for an assessment of the economic impact of overseas outsourcing, including potential losses in U.S. employment and wages. It also seeks to identify presidential authorities that could be used to restrict the practice. Kroger’s Overseas Expansion Puts Corpo",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=aa8a40f7d8400de21ae4f1d5914ddb967fcb241bf253358ad112fb3ab8ce8878",
+   "published_utc": "2026-12-25T04:42:40+00:00",
+   "sentiment_text": "President Donald Trump signed a presidential memorandum on Thursday directing his administration to identify measures that could discourage or prohibit white-collar job offshoring by federal contractors and subcontractors. The directive calls for an assessment of the economic impact of overseas outsourcing, including potential losses in U.S. employment and wages. It also seeks to identify presidential authorities that could be used to restrict the practice. Kroger’s Overseas Expansion Puts Corpo",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.7964,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.555,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T07:27:31+00:00"
   }
  ]
 }
