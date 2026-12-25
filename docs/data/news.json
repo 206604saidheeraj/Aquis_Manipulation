@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T10:00:16+00:00",
+  "generated_at": "2026-12-25T10:58:41+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2264,
+  "total_articles": 2268,
   "runs": [
+   {
+    "collected_at": "2026-12-25T10:58:41+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-25T10:00:15+00:00",
     "count": 1
@@ -37065,6 +37069,70 @@
    "finbert_confidence": 0.581,
    "models_agree": 0,
    "collected_at": "2026-12-25T10:00:15+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+   "summary": "Some of America's most valuable technology stocks are more attractive than others heading into the new year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=49aae45b95a90359970511dcb4d5681f2700f0a2e33b749b2444b1bdd83b7433",
+   "published_utc": "2026-12-25T09:30:02+00:00",
+   "sentiment_text": "Some of America's most valuable technology stocks are more attractive than others heading into the new year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.764,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.723,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T10:58:41+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Bull of the Day: Marvell Technology (MRVL)",
+   "summary": "With analysts continuing to raise their earnings expectations, Marvell stock deserves a closer look as a potential AI infrastructure rebound candidate.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a82b9b9002ba4099bfd1f30bc7d32ea0d634f5163b22e7c291374645c0875e3c",
+   "published_utc": "2026-12-25T08:00:00+00:00",
+   "sentiment_text": "With analysts continuing to raise their earnings expectations, Marvell stock deserves a closer look as a potential AI infrastructure rebound candidate.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.917,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T10:58:41+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
+   "summary": "Key TakeawaysNvidia’s George Grigorev said on the MTS podcast that Nvidia will release a flagship model of about 2 trillion parameters, 100 billion of them active, later next year. The model puts Nvidia up against Anthropic and Alphabet, two AI model makers that use its systems.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3f0905a8225ad24e1ee7cf84866bf4803e0f2add9de82933d08746dd0091bcbf",
+   "published_utc": "2026-12-25T07:34:40+00:00",
+   "sentiment_text": "Key TakeawaysNvidia’s George Grigorev said on the MTS podcast that Nvidia will release a flagship model of about 2 trillion parameters, 100 billion of them active, later next year. The model puts Nvidia up against Anthropic and Alphabet, two AI model makers that use its systems.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4767,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.824,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T10:58:41+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
+   "summary": "She bought Microsoft in 1996, and now she wants out of the risk without paying the IRS a fortune her children would never owe. Three strategies promise relief, but each one hides a catch that could cost her more than the sale.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b1b03bf1998a6d88dca4533b3a9d18f1ed85049b9bb1257d9d3600c1abfc5ffc",
+   "published_utc": "2026-12-25T09:12:17+00:00",
+   "sentiment_text": "She bought Microsoft in 1996, and now she wants out of the risk without paying the IRS a fortune her children would never owe. Three strategies promise relief, but each one hides a catch that could cost her more than the sale.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.569,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T10:58:41+00:00"
   }
  ]
 }
