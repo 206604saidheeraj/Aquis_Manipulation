@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T19:53:46+00:00",
+  "generated_at": "2026-12-25T20:53:13+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2314,
+  "total_articles": 2319,
   "runs": [
+   {
+    "collected_at": "2026-12-25T20:53:12+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-25T19:00:25+00:00",
     "count": 7
@@ -37889,6 +37893,86 @@
    "finbert_confidence": 0.821,
    "models_agree": 1,
    "collected_at": "2026-12-25T19:00:25+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "“The Bulk Power Overhang Is Over”: Why Generac Stock Keeps Surging",
+   "summary": "A Washington proposal just lifted Generac to its best close in months, but the rally hides a margin squeeze and a steep valuation gap. Two checkpoints will decide whether the data center boom delivers or disappoints.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e59d5da0dc9a90348f5e0031d68c72f458ba7657a56584d1bfeed3d87e25da50",
+   "published_utc": "2026-12-25T18:02:49+00:00",
+   "sentiment_text": "A Washington proposal just lifted Generac to its best close in months, but the rally hides a margin squeeze and a steep valuation gap. Two checkpoints will decide whether the data center boom delivers or disappoints.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.431,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.628,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T20:53:12+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Michael Burry is buying a chip supplier to Google",
+   "summary": "Burry’s latest buy works behind the scenes for some of tech’s biggest spenders. He thinks the market is missing where its sales are headed.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4b6197a265dab3fae4287f775eb9a2a4790052a1bbf386656f98a297342a1918",
+   "published_utc": "2026-12-25T18:47:00+00:00",
+   "sentiment_text": "Burry’s latest buy works behind the scenes for some of tech’s biggest spenders. He thinks the market is missing where its sales are headed.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.296,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.859,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T20:53:12+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+   "summary": "One of Berkshire’s core businesses could help it capitalize on the AI boom.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=60823f91c131495bccce4ad34b0034220bd8f57d8d192afcb5d83ff9f4fe36c0",
+   "published_utc": "2026-12-25T18:35:02+00:00",
+   "sentiment_text": "One of Berkshire’s core businesses could help it capitalize on the AI boom.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.785,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T20:53:12+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+   "summary": "Event-driven interest in Microsoft stock Microsoft (MSFT) has expanded its work with Robert Bosch GmbH to push artificial intelligence deeper into vehicles through Bosch’s Ally.Cockpit assistant, tying in-car functions directly to the tech group’s cloud and productivity tools. The collaboration links Microsoft’s generative AI and data platforms with Bosch’s cockpit computing, infotainment and driver assistance systems, creating a single conversational interface that can interact with both...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0edfffdf21d90f4a2d0311bf54ee1d8dcdb1d43804af4992a16dad169e1cc488",
+   "published_utc": "2026-12-25T19:07:40+00:00",
+   "sentiment_text": "Event-driven interest in Microsoft stock Microsoft (MSFT) has expanded its work with Robert Bosch GmbH to push artificial intelligence deeper into vehicles through Bosch’s Ally.Cockpit assistant, tying in-car functions directly to the tech group’s cloud and productivity tools. The collaboration links Microsoft’s generative AI and data platforms with Bosch’s cockpit computing, infotainment and driver assistance systems, creating a single conversational interface that can interact with both...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8074,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.681,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T20:53:12+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+   "summary": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=43a3ff4307056dbfc8a21fbdb3f6711a6dc5278e5b05f247c25b4f15250a97ee",
+   "published_utc": "2026-12-25T17:47:51+00:00",
+   "sentiment_text": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4215,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.753,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T20:53:12+00:00"
   }
  ]
 }
