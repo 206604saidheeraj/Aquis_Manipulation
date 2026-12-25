@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T15:56:14+00:00",
+  "generated_at": "2026-12-25T16:56:03+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2299,
+  "total_articles": 2307,
   "runs": [
+   {
+    "collected_at": "2026-12-25T16:56:03+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2026-12-25T15:56:14+00:00",
     "count": 2
@@ -37641,6 +37645,134 @@
    "finbert_confidence": 0.933,
    "models_agree": 1,
    "collected_at": "2026-12-25T15:56:14+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+   "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=bc340de4ab04d4e10f24afb253f81f9c84bbd82cf158897c9d476ccb6703416f",
+   "published_utc": "2026-12-25T15:38:42+00:00",
+   "sentiment_text": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5267,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.925,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
+   "summary": "X-Energy won an NRC construction permit ahead of schedule, signed a 12-unit development deal with AEP, and ended the quarter with $1.8 billion in cash and investments.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ac4329a4aab994702451e011055c7d4ebc4ab8fa6f8713d266074b6acde24a7d",
+   "published_utc": "2026-12-25T15:35:31+00:00",
+   "sentiment_text": "X-Energy won an NRC construction permit ahead of schedule, signed a 12-unit development deal with AEP, and ended the quarter with $1.8 billion in cash and investments.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5719,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.858,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+   "summary": "Both tech giants are expanding their AI businesses, but one has a big lead in AI models.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6d336ddff08fec7a0bba964446678494b59ab06cf085c4821621fe5db1856fb0",
+   "published_utc": "2026-12-25T14:26:01+00:00",
+   "sentiment_text": "Both tech giants are expanding their AI businesses, but one has a big lead in AI models.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.761,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+   "summary": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3659a65e03df6519f3c02e3f6648efaa427399e6997c05a36e8afe71f1154922",
+   "published_utc": "2026-12-25T14:34:01+00:00",
+   "sentiment_text": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.912,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "NIQ Q3: Google Partnership and a New Buyback",
+   "summary": "NIQ raised its 2026 outlook, partnered with Google on agentic commerce, and cut net leverage to 2.9 times a quarter ahead of plan.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=32fca14a3bc73cc21f243db595be225fdeff5809044346349462b3a169a341ad",
+   "published_utc": "2026-12-25T14:42:49+00:00",
+   "sentiment_text": "NIQ raised its 2026 outlook, partnered with Google on agentic commerce, and cut net leverage to 2.9 times a quarter ahead of plan.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.89,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+   "summary": "Key TakeawaysAnthropic (ANT) reached a record $161. 87 a share on Dec.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=96d25e8c8e1837791a1f86438e7d3bf7486826f051eeecad79d790c4050735ee",
+   "published_utc": "2026-12-25T14:37:19+00:00",
+   "sentiment_text": "Key TakeawaysAnthropic (ANT) reached a record $161. 87 a share on Dec.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.682,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+   "summary": "Most investors buy Alphabet for Search and Cloud, yet two blockbuster IPOs now sit quietly inside every share. Those stakes distort earnings, tie Google to a key customer, and could shrink fast if one stock reverses.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8eef26f54124a40c1f6e4f0c76ee4955d2e429980941ce7770d0797fd97ccd8a",
+   "published_utc": "2026-12-25T14:22:52+00:00",
+   "sentiment_text": "Most investors buy Alphabet for Search and Cloud, yet two blockbuster IPOs now sit quietly inside every share. Those stakes distort earnings, tie Google to a key customer, and could shrink fast if one stock reverses.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5859,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.957,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T16:56:03+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+   "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=aaa0c4b811b0f94981a5a40d70edad8e7d80181029d5cd7d64ef4ac50d774a10",
+   "published_utc": "2026-12-25T14:50:45+00:00",
+   "sentiment_text": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Core Equity Fund.” A copy of the letter can be downloaded here. During the quarter, the S&P 500 advanced modestly amid resilient U.S. economic growth, strong corporate earnings, rising oil prices, and persistent inflation. The Federal Reserve raised interest rates, […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.872,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.93,
+   "models_agree": 1,
+   "collected_at": "2026-12-25T16:56:03+00:00"
   }
  ]
 }
