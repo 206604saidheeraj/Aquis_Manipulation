@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T09:01:10+00:00",
+  "generated_at": "2026-12-25T10:00:16+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2263,
+  "total_articles": 2264,
   "runs": [
+   {
+    "collected_at": "2026-12-25T10:00:15+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-25T07:27:31+00:00",
     "count": 2
@@ -37045,6 +37049,22 @@
    "finbert_confidence": 0.555,
    "models_agree": 1,
    "collected_at": "2026-12-25T07:27:31+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Most-Active S&P 500 Stocks on December 24",
+   "summary": "Most-active S&P 500 stocks on December 24 include NVIDIA, Sandisk, Intel, Ford, Netflix, Micron, Robinhood, Rocket, Walmart and Super Micro, with volume and price moves.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=61e626562926ae261d9d19a2a205a115bd0756a917c8c58109e71cf670527aec",
+   "published_utc": "2026-12-24T19:05:43+00:00",
+   "sentiment_text": "Most-active S&P 500 stocks on December 24 include NVIDIA, Sandisk, Intel, Ford, Netflix, Micron, Robinhood, Rocket, Walmart and Super Micro, with volume and price moves.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5994,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.581,
+   "models_agree": 0,
+   "collected_at": "2026-12-25T10:00:15+00:00"
   }
  ]
 }
