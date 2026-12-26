@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T19:48:20+00:00",
+  "generated_at": "2026-12-26T20:50:26+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2386,
+  "total_articles": 2390,
   "runs": [
+   {
+    "collected_at": "2026-12-26T20:50:26+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-26T18:58:24+00:00",
     "count": 14
@@ -39097,6 +39101,70 @@
    "finbert_confidence": 0.8,
    "models_agree": 0,
    "collected_at": "2026-12-26T18:58:24+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+   "summary": "Key TakeawaysTesla delivered its first Cybercab to an outside customer on Dec. 23, eight days ahead of its end-of-2026 target.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=85bb0f973ea7167d125c24399430176845f334f957dcd63ad785bb3d4ea0ac07",
+   "published_utc": "2026-12-26T18:06:48+00:00",
+   "sentiment_text": "Key TakeawaysTesla delivered its first Cybercab to an outside customer on Dec. 23, eight days ahead of its end-of-2026 target.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.721,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T20:50:26+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Robotaxis Will Need a 'Major Real Estate Build-Out,' Uber's President Says. Few Manhattan Sites Could Charge 500 at Once",
+   "summary": "Quick Read Uber President Andrew Macdonald says the expansion of autonomous vehicles will require substantial investments in parking lots, warehouses, charging facilities and electrical grids. Blackstone Infrastructure Strategies CEO Greg Blank estimates that the infrastructure needed to support autonomous vehicles...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=679f3c8e99bea64a4a0c1769027bfcef0bd65728219605316c07fef751b65f7a",
+   "published_utc": "2026-12-26T17:00:06+00:00",
+   "sentiment_text": "Quick Read Uber President Andrew Macdonald says the expansion of autonomous vehicles will require substantial investments in parking lots, warehouses, charging facilities and electrical grids. Blackstone Infrastructure Strategies CEO Greg Blank estimates that the infrastructure needed to support autonomous vehicles...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5423,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.783,
+   "models_agree": 1,
+   "collected_at": "2026-12-26T20:50:26+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+   "summary": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=40ac8dbcbf301b322f053334f32da49d0c179c29159b5ab1035b9078ebce9266",
+   "published_utc": "2026-12-26T19:03:41+00:00",
+   "sentiment_text": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5423,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.686,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T20:50:26+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel (INTC), Why Is This Fresh Development Drawing So Much Attention?",
+   "summary": "The Trump administration’s decision to take a 10% equity stake in Intel (INTC) has put the chipmaker in the middle of US industrial policy, raising fresh questions about political influence, capital allocation, and long term ownership risks. Intel’s equity deal with Washington lands on a stock that has swung sharply this year, with the share price at US$57.07 after a 30 day share price return of 4.77% but a 90 day share price decline of 53.60%, while the 1 year total shareholder return of...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0860430f869567ff8ec36db4882d56906b91585235492229234de6efd4fb3d9f",
+   "published_utc": "2026-12-26T18:05:59+00:00",
+   "sentiment_text": "The Trump administration’s decision to take a 10% equity stake in Intel (INTC) has put the chipmaker in the middle of US industrial policy, raising fresh questions about political influence, capital allocation, and long term ownership risks. Intel’s equity deal with Washington lands on a stock that has swung sharply this year, with the share price at US$57.07 after a 30 day share price return of 4.77% but a 90 day share price decline of 53.60%, while the 1 year total shareholder return of...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.779,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T20:50:26+00:00"
   }
  ]
 }
