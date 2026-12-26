@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T14:50:04+00:00",
+  "generated_at": "2026-12-26T15:48:27+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2351,
+  "total_articles": 2353,
   "runs": [
+   {
+    "collected_at": "2026-12-26T15:48:27+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-26T14:50:03+00:00",
     "count": 5
@@ -38525,6 +38529,38 @@
    "finbert_confidence": 0.852,
    "models_agree": 0,
    "collected_at": "2026-12-26T14:50:03+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban On Glasses & More",
+   "summary": "President Donald Trump questions whether advanced chip export restrictions could hurt the U.S. semiconductor industry as Congress approves new legislation.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=db7f038d9705a265f13ebaeb47ed829939c177e9cecea464a20266557dea24cc",
+   "published_utc": "2026-12-26T09:58:24+00:00",
+   "sentiment_text": "President Donald Trump questions whether advanced chip export restrictions could hurt the U.S. semiconductor industry as Congress approves new legislation.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0772,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.8,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T15:48:27+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Benzinga Bulls and Bears: Anthropic, Intel, KB Home",
+   "summary": "Benzinga examined the prospects for many investors’ favorite stocks over the last week — here’s a look at some of our top stories.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=ebaf78842ec6e1117744f105638bb08d573d688f0c8e57fe03b473c8d6fe6468",
+   "published_utc": "2026-12-26T09:00:06+00:00",
+   "sentiment_text": "Benzinga examined the prospects for many investors’ favorite stocks over the last week — here’s a look at some of our top stories.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7184,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.916,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T15:48:27+00:00"
   }
  ]
 }
