@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T05:54:10+00:00",
+  "generated_at": "2026-12-26T07:17:06+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2332,
+  "total_articles": 2335,
   "runs": [
+   {
+    "collected_at": "2026-12-26T07:17:06+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-26T04:59:17+00:00",
     "count": 4
@@ -38193,6 +38197,54 @@
    "finbert_confidence": 0.925,
    "models_agree": 0,
    "collected_at": "2026-12-26T04:59:17+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+   "summary": "Amazon’s sudden push into online car shopping is not just about selling vehicles. It turns its massive traffic into a magnet for ad dollars and shopper data. That shift in attention can redirect marketing budgets toward platforms that sit closest to the checkout button, and away from older channels. This article breaks down three stocks exposed to that Amazon Autos story, and why that matters for your watchlist today. The stocks highlighted below are just a sample, and the full screen...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c2dec3e9fd674e87036a88a2b0f847d666e95c543ce998e25917601165e54f52",
+   "published_utc": "2026-12-26T05:10:35+00:00",
+   "sentiment_text": "Amazon’s sudden push into online car shopping is not just about selling vehicles. It turns its massive traffic into a magnet for ad dollars and shopper data. That shift in attention can redirect marketing budgets toward platforms that sit closest to the checkout button, and away from older channels. This article breaks down three stocks exposed to that Amazon Autos story, and why that matters for your watchlist today. The stocks highlighted below are just a sample, and the full screen...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.128,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.853,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T07:17:06+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+   "summary": "The Google parent's growing share count could make a surprisingly big difference to investors.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7d281ff4711a621ada5a8614b2517a22e7ebf6e3448ccaf21a965f55823aa045",
+   "published_utc": "2026-12-26T05:44:02+00:00",
+   "sentiment_text": "The Google parent's growing share count could make a surprisingly big difference to investors.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.909,
+   "models_agree": 1,
+   "collected_at": "2026-12-26T07:17:06+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+   "summary": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6cbba4336fbf70bdf2c15e3e4c948c0b9c4eadd6d50b3f213753218b1d6a3f7f",
+   "published_utc": "2026-12-25T16:28:08+00:00",
+   "sentiment_text": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8481,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.949,
+   "models_agree": 1,
+   "collected_at": "2026-12-26T07:17:06+00:00"
   }
  ]
 }
