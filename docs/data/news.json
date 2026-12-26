@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T09:52:14+00:00",
+  "generated_at": "2026-12-26T10:48:12+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2337,
+  "total_articles": 2338,
   "runs": [
+   {
+    "collected_at": "2026-12-26T10:48:12+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-26T09:52:14+00:00",
     "count": 1
@@ -38285,6 +38289,22 @@
    "finbert_confidence": 0.902,
    "models_agree": 0,
    "collected_at": "2026-12-26T09:52:14+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "A $9.4 Billion Fund Has 18% of Its Stock Portfolio in Berkshire Hathaway, Which Is Up 18% Since Sept. 30",
+   "summary": "Key TakeawaysOn its Sept. 30 13F, a $9.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=586d627b05d4f18463dd51495408e3ffcdad8ee3372af0fffe4af403f4b89e50",
+   "published_utc": "2026-12-26T08:11:04+00:00",
+   "sentiment_text": "Key TakeawaysOn its Sept. 30 13F, a $9.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.894,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T10:48:12+00:00"
   }
  ]
 }
