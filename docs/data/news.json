@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T03:59:41+00:00",
+  "generated_at": "2026-12-26T04:59:18+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2328,
+  "total_articles": 2332,
   "runs": [
+   {
+    "collected_at": "2026-12-26T04:59:17+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-26T01:19:59+00:00",
     "count": 5
@@ -38125,6 +38129,70 @@
    "finbert_confidence": 0.743,
    "models_agree": 0,
    "collected_at": "2026-12-26T01:19:59+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+   "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=31447ca91ae73a93431a8438e16816d1ca38d0fbe7f0e7c3dc710c17726abd00",
+   "published_utc": "2026-12-26T01:51:02+00:00",
+   "sentiment_text": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3612,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.852,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T04:59:17+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple shoppers face a surprising deadline after Christmas",
+   "summary": "Americans who received an iPhone, iPad or AirPods for Christmas could have considerably less time to return their gifts than they realize.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=63a169a2ec138123ba36da7dcd9a916e5b850c0e1d3de4fa126242f143c0e7f1",
+   "published_utc": "2026-12-26T02:37:00+00:00",
+   "sentiment_text": "Americans who received an iPhone, iPad or AirPods for Christmas could have considerably less time to return their gifts than they realize.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.561,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T04:59:17+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+   "summary": "Alphabet (NasdaqGS:GOOGL) unit Waymo faces a proposed US$2.5 million fine from California regulators over unaccompanied minors in its robotaxis. State officials allege Waymo allowed children to ride without adult supervision in autonomous vehicles, contrary to current California rules. Waymo has indicated it plans to contest the proposed penalty and participate in upcoming rulemaking on autonomous vehicle passenger policies. The proposed fine over unaccompanied minors in Waymo robotaxis is...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a",
+   "published_utc": "2026-12-26T02:05:39+00:00",
+   "sentiment_text": "Alphabet (NasdaqGS:GOOGL) unit Waymo faces a proposed US$2.5 million fine from California regulators over unaccompanied minors in its robotaxis. State officials allege Waymo allowed children to ride without adult supervision in autonomous vehicles, contrary to current California rules. Waymo has indicated it plans to contest the proposed penalty and participate in upcoming rulemaking on autonomous vehicle passenger policies. The proposed fine over unaccompanied minors in Waymo robotaxis is...",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1027,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.913,
+   "models_agree": 1,
+   "collected_at": "2026-12-26T04:59:17+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+   "summary": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=bc340de4ab04d4e10f24afb253f81f9c84bbd82cf158897c9d476ccb6703416f",
+   "published_utc": "2026-12-25T15:38:42+00:00",
+   "sentiment_text": "Headlines compare a Georgia congresswoman's massive stock disclosure to Nancy Pelosi's trading, but the paperwork tells a different story. Look closer at the dates, the accounts, and who actually manages them before you accept the label.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5267,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.925,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T04:59:17+00:00"
   }
  ]
 }
