@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T21:48:03+00:00",
+  "generated_at": "2026-12-26T22:47:41+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2390,
+  "total_articles": 2393,
   "runs": [
+   {
+    "collected_at": "2026-12-26T22:47:41+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-26T20:50:26+00:00",
     "count": 4
@@ -39165,6 +39169,54 @@
    "finbert_confidence": 0.779,
    "models_agree": 0,
    "collected_at": "2026-12-26T20:50:26+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+   "summary": "Taiwan Semiconductor might be the best AI stock you can buy.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0dcb24e09efd6f4084cba586ea714e78fe9a352764f152962eb9ee2e8f178e40",
+   "published_utc": "2026-12-26T20:35:02+00:00",
+   "sentiment_text": "Taiwan Semiconductor might be the best AI stock you can buy.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6369,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.822,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T22:47:41+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+   "summary": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=40ac8dbcbf301b322f053334f32da49d0c179c29159b5ab1035b9078ebce9266",
+   "published_utc": "2026-12-26T19:03:41+00:00",
+   "sentiment_text": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5423,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.686,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T22:47:41+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+   "summary": "Berkshire's massive stock portfolio, worth roughly $347 billion, is incredibly diverse.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1e3827a9d20f2d842329c70b9fc8d6f2e74a9283c7523ee6c62f8f34ef0fa82a",
+   "published_utc": "2026-12-26T15:35:02+00:00",
+   "sentiment_text": "Berkshire's massive stock portfolio, worth roughly $347 billion, is incredibly diverse.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2263,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.913,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T22:47:41+00:00"
   }
  ]
 }
