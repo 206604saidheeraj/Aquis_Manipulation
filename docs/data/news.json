@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T08:07:52+00:00",
+  "generated_at": "2026-12-26T08:56:14+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2335,
+  "total_articles": 2336,
   "runs": [
+   {
+    "collected_at": "2026-12-26T08:56:14+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-26T07:17:06+00:00",
     "count": 3
@@ -38245,6 +38249,22 @@
    "finbert_confidence": 0.949,
    "models_agree": 1,
    "collected_at": "2026-12-26T07:17:06+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
+   "summary": "Burry has turned more optimistic about Broadcom, citing shifting dynamics in the artificial intelligence chip market.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2354ceb493fb5e1cfb751017d67cc45ca2bd2a91b9ecd146e90198f9a477aa03",
+   "published_utc": "2026-12-26T07:19:53+00:00",
+   "sentiment_text": "Burry has turned more optimistic about Broadcom, citing shifting dynamics in the artificial intelligence chip market.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7778,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.386,
+   "models_agree": 0,
+   "collected_at": "2026-12-26T08:56:14+00:00"
   }
  ]
 }
