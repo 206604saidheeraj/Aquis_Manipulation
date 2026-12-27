@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T05:56:12+00:00",
+  "generated_at": "2026-12-27T07:15:42+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2396,
+  "total_articles": 2397,
   "runs": [
+   {
+    "collected_at": "2026-12-27T07:15:41+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-27T05:02:41+00:00",
     "count": 2
@@ -39273,6 +39277,22 @@
    "finbert_confidence": 0.507,
    "models_agree": 0,
    "collected_at": "2026-12-27T05:02:41+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "3 Export Stocks With Limited China Exposure as Recession Fears Rise",
+   "summary": "China’s government bond yields are sliding toward record lows, growth worries are flaring, and global funds are suddenly talking about a China recession risk again. That kind of stress can reset where money flows next. Exporters with limited direct exposure to Chinese demand may end up on more watchlists. This article walks through three stocks from that group and how this backdrop might influence their investment story. The three exporters in focus below are just a small sample, and the full...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=af68cb26011f5023d02f5238357a1e77fc7fc0ab4a570e89640d10bd23eb7e8e",
+   "published_utc": "2026-12-27T04:09:25+00:00",
+   "sentiment_text": "China’s government bond yields are sliding toward record lows, growth worries are flaring, and global funds are suddenly talking about a China recession risk again. That kind of stress can reset where money flows next. Exporters with limited direct exposure to Chinese demand may end up on more watchlists. This article walks through three stocks from that group and how this backdrop might influence their investment story. The three exporters in focus below are just a small sample, and the full...",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.8858,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.62,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T07:15:41+00:00"
   }
  ]
 }
