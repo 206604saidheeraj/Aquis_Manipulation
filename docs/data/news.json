@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T13:06:58+00:00",
+  "generated_at": "2026-12-27T13:56:55+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2403,
+  "total_articles": 2404,
   "runs": [
+   {
+    "collected_at": "2026-12-27T13:56:54+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-27T13:06:58+00:00",
     "count": 3
@@ -39397,6 +39401,22 @@
    "finbert_confidence": 0.511,
    "models_agree": 1,
    "collected_at": "2026-12-27T13:06:58+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesla’s Cost Lead",
+   "summary": "Key TakeawaysJason Calacanis said on Christmas that Waymo pays a tariff above 100% on the Chinese-built cars behind its newest robotaxis. US import declarations value each van at roughly $38,000, so the tariff alone costs more than Tesla’s $29,990 Cybercab.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3e070aae92e6e5700f09eb51ed712338ab283da54bbc671a73fd939a666305ad",
+   "published_utc": "2026-12-27T12:45:00+00:00",
+   "sentiment_text": "Key TakeawaysJason Calacanis said on Christmas that Waymo pays a tariff above 100% on the Chinese-built cars behind its newest robotaxis. US import declarations value each van at roughly $38,000, so the tariff alone costs more than Tesla’s $29,990 Cybercab.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0352,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.821,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T13:56:54+00:00"
   }
  ]
 }
