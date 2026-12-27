@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T23:46:20+00:00",
+  "generated_at": "2026-12-27T01:19:33+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2393,
+  "total_articles": 2394,
   "runs": [
+   {
+    "collected_at": "2026-12-27T01:19:33+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-26T22:47:41+00:00",
     "count": 3
@@ -39217,6 +39221,22 @@
    "finbert_confidence": 0.913,
    "models_agree": 0,
    "collected_at": "2026-12-26T22:47:41+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+   "summary": "This Vanguard ETF has obliterated the S&P 500 since it was established in 2007.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e6a25614c990f2891cd007bb209664ff0ff212b0e9e56c87cf502fb097c2c681",
+   "published_utc": "2026-12-26T22:35:02+00:00",
+   "sentiment_text": "This Vanguard ETF has obliterated the S&P 500 since it was established in 2007.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4767,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.919,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T01:19:33+00:00"
   }
  ]
 }
