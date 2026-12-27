@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T14:50:40+00:00",
+  "generated_at": "2026-12-27T15:48:44+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2413,
+  "total_articles": 2415,
   "runs": [
+   {
+    "collected_at": "2026-12-27T15:48:44+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-27T14:50:40+00:00",
     "count": 9
@@ -39565,6 +39569,38 @@
    "finbert_confidence": 0.745,
    "models_agree": 1,
    "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Dominates the Magnificent Seven as Dan Ives Spots a Bigger AI Prize: This Week in Appleverse",
+   "summary": "Apple headlines spotlight its 2026 stock performance, expanding AI ambitions and security warnings affecting select iPhone users.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=728632923a0919b678ef816cb70018186a2a50143a4451a3bd7a7fdee55c55d2",
+   "published_utc": "2026-12-27T08:00:08+00:00",
+   "sentiment_text": "Apple headlines spotlight its 2026 stock performance, expanding AI ambitions and security warnings affecting select iPhone users.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0516,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.886,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T15:48:44+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "‘No More Data Centers’: Robert Reich Calls for National Moratorium on AI Data Centers, Says Americans Are ‘Rising Up’ Against Big Tech",
+   "summary": "Robert Reich urges a moratorium on new AI data centers, citing public opposition, environmental costs and Big Tech’s lack of accountability.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=1ab248c0713a7eae80cac7406880b0d12178c5b9b44b8f5d75a8a5878649ab3a",
+   "published_utc": "2026-12-27T04:36:14+00:00",
+   "sentiment_text": "Robert Reich urges a moratorium on new AI data centers, citing public opposition, environmental costs and Big Tech’s lack of accountability.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3182,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.944,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T15:48:44+00:00"
   }
  ]
 }
