@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T11:52:34+00:00",
+  "generated_at": "2026-12-27T13:06:58+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2400,
+  "total_articles": 2403,
   "runs": [
+   {
+    "collected_at": "2026-12-27T13:06:58+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-27T10:50:37+00:00",
     "count": 3
@@ -39345,6 +39349,54 @@
    "finbert_confidence": 0.507,
    "models_agree": 0,
    "collected_at": "2026-12-27T10:50:37+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
+   "summary": "The S&P 500 is set for a ho-hum 2026. These three stocks could leave it in the dust next year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=63b1a30992aa759baa60ab74f20bd77d9ce15d5508a084860b0158fe848e5176",
+   "published_utc": "2026-12-27T10:45:02+00:00",
+   "sentiment_text": "The S&P 500 is set for a ho-hum 2026. These three stocks could leave it in the dust next year.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0516,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.743,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T13:06:58+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards",
+   "summary": "CTS Eventim KGaA has delivered a 28.2% share price gain over the past three years, helped by a strong ticketing and live events franchise. With the stock last closing at €75.75, the live entertainment group now invites a sharper question about whether its current market value lines up with the cash flows it is expected to generate. The 28.2% return over three years puts real weight on whether CTS Eventim's current share price can be supported by the cash the business produces over...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=526d1565e9d0b60d67b1f7a627421b67664a8c19776beace11cd53cc1a95aec3",
+   "published_utc": "2026-12-27T10:05:05+00:00",
+   "sentiment_text": "CTS Eventim KGaA has delivered a 28.2% share price gain over the past three years, helped by a strong ticketing and live events franchise. With the stock last closing at €75.75, the live entertainment group now invites a sharper question about whether its current market value lines up with the cash flows it is expected to generate. The 28.2% return over three years puts real weight on whether CTS Eventim's current share price can be supported by the cash the business produces over...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9485,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.923,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T13:06:58+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Uber: How It Can Still Win In A Robotaxis World (Rating Upgrade)",
+   "summary": "The bull case for Uber: fewer than 15% of people in its top 10 markets use ride-hailing monthly, leaving room to grow despite robotaxi competition.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=1023ca35e32b3a757875214efbaeb901b9f07cfb4ab4694c3f3491f3ffdf256d",
+   "published_utc": "2026-12-27T07:23:36+00:00",
+   "sentiment_text": "The bull case for Uber: fewer than 15% of people in its top 10 markets use ride-hailing monthly, leaving room to grow despite robotaxi competition.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.511,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T13:06:58+00:00"
   }
  ]
 }
