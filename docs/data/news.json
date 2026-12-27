@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T19:50:25+00:00",
+  "generated_at": "2026-12-27T20:50:43+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2440,
+  "total_articles": 2443,
   "runs": [
+   {
+    "collected_at": "2026-12-27T20:50:43+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-27T18:58:58+00:00",
     "count": 17
@@ -40009,6 +40013,54 @@
    "finbert_confidence": 0.877,
    "models_agree": 0,
    "collected_at": "2026-12-27T18:58:58+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "5 Smartest Consumer Stocks to Buy as Tech Stocks Stumble",
+   "summary": "Technology stocks are facing mounting pressure from elevated valuations, profit-taking, and growing concerns about whether massive AI investments will generate sufficient returns. But as investors reconsider their exposure to high-growth technology companies, established consumer businesses offering attractive valuations and resilient fundamentals are gaining attention. Unlike technology companies, whose valuations often depend on future growth expectations, […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1ee140d0aee1424be6ff9ff340875c30cd39c887cda2231441a0c71696508617",
+   "published_utc": "2026-12-27T19:16:09+00:00",
+   "sentiment_text": "Technology stocks are facing mounting pressure from elevated valuations, profit-taking, and growing concerns about whether massive AI investments will generate sufficient returns. But as investors reconsider their exposure to high-growth technology companies, established consumer businesses offering attractive valuations and resilient fundamentals are gaining attention. Unlike technology companies, whose valuations often depend on future growth expectations, […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8934,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.721,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T20:50:43+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Where Will Micron Stock Be in 5 Years?",
+   "summary": "A record quarter and a new deal with Apple raised the bar for Micron, but memory prices move in cycles.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b228725b1d5cd96c3490e9975e6ec3b6e530183f7ee2c79cb0f78edd14550a20",
+   "published_utc": "2026-12-27T18:23:02+00:00",
+   "sentiment_text": "A record quarter and a new deal with Apple raised the bar for Micron, but memory prices move in cycles.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.821,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T20:50:43+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Lenders Fear Anthropic “Negative YoY Revenues Growth,” X User Says. TeraWulf’s $19.29 Billion of Projected Rent Has One Tenant",
+   "summary": "Key TakeawaysTeraWulf (WULF) priced $5. 25 billion of senior secured notes to finance a Kentucky data center campus leased to Anthropic (ANT), with $19.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=857e251b4b12b33dde6f1641dcaf385b67aa25c5e58e6c47d7a23991d11da047",
+   "published_utc": "2026-12-27T18:32:29+00:00",
+   "sentiment_text": "Key TakeawaysTeraWulf (WULF) priced $5. 25 billion of senior secured notes to finance a Kentucky data center campus leased to Anthropic (ANT), with $19.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.503,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T20:50:43+00:00"
   }
  ]
 }
