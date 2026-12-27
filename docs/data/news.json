@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T21:48:04+00:00",
+  "generated_at": "2026-12-27T22:50:24+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2443,
+  "total_articles": 2452,
   "runs": [
+   {
+    "collected_at": "2026-12-27T22:50:24+00:00",
+    "count": 9
+   },
    {
     "collected_at": "2026-12-27T20:50:43+00:00",
     "count": 3
@@ -40061,6 +40065,150 @@
    "finbert_confidence": 0.503,
    "models_agree": 1,
    "collected_at": "2026-12-27T20:50:43+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
+   "summary": "Key TakeawaysMicrosoft is down 1. 3% in 2026, while Amazon has gained 21.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=bd46ff772d4d45d74bfc407f878fe1c7af75b94b38605a11f6a9f0b8458b6860",
+   "published_utc": "2026-12-27T20:20:33+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft is down 1. 3% in 2026, while Amazon has gained 21.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5106,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.974,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "JPMorgan Maps a $595 Billion Hole in Big Tech’s Cash Flow. Bond Buyers Will Have to Help Fill It",
+   "summary": "Key TakeawaysJPMorgan projects a $595 billion funding gap for five hyperscalers across 2027 and 2028. Amazon (AMZN) faces two years of projected negative free cash flow, while Meta Platforms (META) spent $69.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=cb5890a302b70069de8ed18cc1743bb98899afed239a32886a50520f21fbb1a9",
+   "published_utc": "2026-12-27T19:48:31+00:00",
+   "sentiment_text": "Key TakeawaysJPMorgan projects a $595 billion funding gap for five hyperscalers across 2027 and 2028. Amazon (AMZN) faces two years of projected negative free cash flow, while Meta Platforms (META) spent $69.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0772,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.971,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+   "summary": "A White House text calls a Chinese attack on Taiwan inevitable. Here is what is at stake for Nvidia, Apple and US stocks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1a385fcb3251053488bb441f0a6a7379b5d9d84d55bad55d52804edef1831f4d",
+   "published_utc": "2026-12-27T21:45:00+00:00",
+   "sentiment_text": "A White House text calls a Chinese attack on Taiwan inevitable. Here is what is at stake for Nvidia, Apple and US stocks.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4767,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.715,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
+   "summary": "I'd be happy to hold all three stocks for decades, but only two look worth buying at today's prices.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=290de1b7d6b827aa90c091b68dfb74cbb2d718136b67c1b3cc14f90d85589717",
+   "published_utc": "2026-12-27T20:43:02+00:00",
+   "sentiment_text": "I'd be happy to hold all three stocks for decades, but only two look worth buying at today's prices.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5719,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.937,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
+   "summary": "Key TakeawaysBarclays estimates quarterly revenue growth at Anthropic (ANT) slowed from 47% to 14%. SpaceX (SPCX) initially secured $1.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1a8864003c0154188f098eb1b3871f148e5600454d3b7348ae1e5f701f668aa2",
+   "published_utc": "2026-12-27T20:37:17+00:00",
+   "sentiment_text": "Key TakeawaysBarclays estimates quarterly revenue growth at Anthropic (ANT) slowed from 47% to 14%. SpaceX (SPCX) initially secured $1.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6486,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.908,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
+   "summary": "Key TakeawaysBarclays estimates Anthropic’s revenue will grow about 14% in the fourth quarter from the third, after 47% growth in the third quarter. About $9.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=37645a48ea0f97eefc9b4e438191bd87c468a8227f49faca649274b652a68774",
+   "published_utc": "2026-12-27T20:20:39+00:00",
+   "sentiment_text": "Key TakeawaysBarclays estimates Anthropic’s revenue will grow about 14% in the fourth quarter from the third, after 47% growth in the third quarter. About $9.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.929,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+   "summary": "Alphabet's investments in two of the market's hottest stocks are worth around $365 billion. I crunched the numbers to see how much they could actually move the needle for my portfolio.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=87145897d52ec37f0f0aa6ed03e9327d9bc65235d2580bda1fd0087c4e5ef446",
+   "published_utc": "2026-12-27T19:53:01+00:00",
+   "sentiment_text": "Alphabet's investments in two of the market's hottest stocks are worth around $365 billion. I crunched the numbers to see how much they could actually move the needle for my portfolio.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2263,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.893,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
+   "summary": "Today's big story: The AI Build-Out.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4169f5e3ad7b171dc2936459bfdaa3efa2ee237e0d5b2deae4221f12dfb59bab",
+   "published_utc": "2026-12-27T16:00:05+00:00",
+   "sentiment_text": "Today's big story: The AI Build-Out.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.689,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
+   "summary": "Key TakeawaysBernstein sees server CPUs becoming a $223 billion market by 2030 as AI data centers move toward one CPU for every GPU. That’s great news for AMD, whose management sees about the same market, and for Arm, which Masayoshi Son says is becoming a chip producer.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9e85d98cb6eb8b8c3fbb0d38cfb7c87a889b442c6466bbacc6c86794176f3e81",
+   "published_utc": "2026-12-27T19:01:49+00:00",
+   "sentiment_text": "Key TakeawaysBernstein sees server CPUs becoming a $223 billion market by 2030 as AI data centers move toward one CPU for every GPU. That’s great news for AMD, whose management sees about the same market, and for Arm, which Masayoshi Son says is becoming a chip producer.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.766,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T22:50:24+00:00"
   }
  ]
 }
