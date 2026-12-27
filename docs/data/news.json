@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T13:56:55+00:00",
+  "generated_at": "2026-12-27T14:50:40+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2404,
+  "total_articles": 2413,
   "runs": [
+   {
+    "collected_at": "2026-12-27T14:50:40+00:00",
+    "count": 9
+   },
    {
     "collected_at": "2026-12-27T13:56:54+00:00",
     "count": 1
@@ -39417,6 +39421,150 @@
    "finbert_confidence": 0.821,
    "models_agree": 1,
    "collected_at": "2026-12-27T13:56:54+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
+   "summary": "Key TakeawaysGoldman Sachs estimates automation could cut Amazon’s cost to serve each unit from about $6. 38 today to about $5.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7bca204201e439faeedc160f3ae8caa59a21af0b68dab389ca210d02436781dc",
+   "published_utc": "2026-12-27T12:29:07+00:00",
+   "sentiment_text": "Key TakeawaysGoldman Sachs estimates automation could cut Amazon’s cost to serve each unit from about $6. 38 today to about $5.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.918,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
+   "summary": "Key TakeawaysBarclays estimates that Anthropic’s quarter-over-quarter revenue growth slowed to about 14% in the fourth quarter of 2026, down from about 47% in the third, and says the fourth quarter is the low point. That’s bad news for Broadcom because Anthropic is on track to be its largest custom-chip customer in 2027, and analysts’ $30.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=120bb0dbe6ceb0dfc6c6846727287587e9ed05f486ee63a1eb4dff4d753d148e",
+   "published_utc": "2026-12-27T12:20:19+00:00",
+   "sentiment_text": "Key TakeawaysBarclays estimates that Anthropic’s quarter-over-quarter revenue growth slowed to about 14% in the fourth quarter of 2026, down from about 47% in the third, and says the fourth quarter is the low point. That’s bad news for Broadcom because Anthropic is on track to be its largest custom-chip customer in 2027, and analysts’ $30.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4588,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.975,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
+   "summary": "Key TakeawaysBarclays estimates Anthropic’s quarter-over-quarter revenue growth is slowing from about 47% in the third quarter to about 14% in the fourth, and it calls the fourth quarter the trough. Analysts’ 2027 estimates already count on that rebound.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c43eea9b2aa26d25900143f28c4ae04b27c37948115cd06c2f94635a0d1fb973",
+   "published_utc": "2026-12-27T11:12:04+00:00",
+   "sentiment_text": "Key TakeawaysBarclays estimates Anthropic’s quarter-over-quarter revenue growth is slowing from about 47% in the third quarter to about 14% in the fourth, and it calls the fourth quarter the trough. Analysts’ 2027 estimates already count on that rebound.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.974,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "‘What makes companies money tends to stick’: Top economist Nick Bloom says hybrid work survived the return-to-office wave because it pays",
+   "summary": "From Lego’s unassigned desks to ‘core weeks’ at the maker of Uncrustables, companies are still working out what the office is for.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=51761ed46826effd386c7f3b1fa10a574e8e3e6f6d8947a4a0bbd150d48a9f39",
+   "published_utc": "2026-12-27T09:30:00+00:00",
+   "sentiment_text": "From Lego’s unassigned desks to ‘core weeks’ at the maker of Uncrustables, companies are still working out what the office is for.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.935,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Will Be “Eventually Swallowed by the Digital Singularity,” per Naval Ravikant. Can Its Premium Survive?",
+   "summary": "Key TakeawaysAngelList co-founder Naval Ravikant said on Christmas Eve that Apple will be “eventually swallowed by the digital singularity,” and that AI will wipe out apps like Adobe’s Photoshop and Booking Holdings’ Kayak. Apple trades at 37x forward earnings, above its 29x five-year average, though analysts expect EPS growth of about 5% in fiscal 2027.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ac965e2246b23fd37affba2b92ad6d5504729d4aceee067de373cbed0ad75c94",
+   "published_utc": "2026-12-27T13:02:18+00:00",
+   "sentiment_text": "Key TakeawaysAngelList co-founder Naval Ravikant said on Christmas Eve that Apple will be “eventually swallowed by the digital singularity,” and that AI will wipe out apps like Adobe’s Photoshop and Booking Holdings’ Kayak. Apple trades at 37x forward earnings, above its 29x five-year average, though analysts expect EPS growth of about 5% in fiscal 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.477,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+   "summary": "This Vanguard ETF has obliterated the S&P 500 since it was established in 2007.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e6a25614c990f2891cd007bb209664ff0ff212b0e9e56c87cf502fb097c2c681",
+   "published_utc": "2026-12-26T22:35:02+00:00",
+   "sentiment_text": "This Vanguard ETF has obliterated the S&P 500 since it was established in 2007.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4767,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.919,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.",
+   "summary": "Buying Alphabet stock at today’s price seems like a great idea. Or is it?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=f1974ab5e15e81ffee1453927833aa768dc89f3fee97b7a03776cb2f3a221f29",
+   "published_utc": "2026-12-27T13:22:01+00:00",
+   "sentiment_text": "Buying Alphabet stock at today’s price seems like a great idea. Or is it?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.765,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.914,
+   "models_agree": 0,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "He Leases His Permian Ranch for Wastewater Wells at 68 and Collects $200,000 a Year as Data Centers Eye the Water. The Payday Turns 85% of His Social Security Check Taxable",
+   "summary": "A Permian rancher's wastewater lease looks like a windfall, but the IRS and Medicare both want a cut. The real damage hides in places most retirees never check until a bill arrives two years later.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9437eb30b1350517bb71bc11209f0d7cf3f7dacae4d75381ee6393010cd833c8",
+   "published_utc": "2026-12-27T13:32:08+00:00",
+   "sentiment_text": "A Permian rancher's wastewater lease looks like a windfall, but the IRS and Medicare both want a cut. The real damage hides in places most retirees never check until a bill arrives two years later.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.7783,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.931,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T14:50:40+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+   "summary": "The chip maker you remember from math class is quietly outrunning the biggest names in tech, while an AI giant that doubled its sales has little to show for it. So why does one look pricey and the other look cheap?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=705fb6a2fa700f56ad7e7a9f6fade91372f64509a08744ccb2eb14d29d7dd749",
+   "published_utc": "2026-12-26T16:27:35+00:00",
+   "sentiment_text": "The chip maker you remember from math class is quietly outrunning the biggest names in tech, while an AI giant that doubled its sales has little to show for it. So why does one look pricey and the other look cheap?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.745,
+   "models_agree": 1,
+   "collected_at": "2026-12-27T14:50:40+00:00"
   }
  ]
 }
