@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T03:03:06+00:00",
+  "generated_at": "2026-12-28T04:16:12+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2462,
+  "total_articles": 2468,
   "runs": [
+   {
+    "collected_at": "2026-12-28T04:16:12+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-28T03:03:05+00:00",
     "count": 3
@@ -40377,6 +40381,102 @@
    "finbert_confidence": 0.811,
    "models_agree": 1,
    "collected_at": "2026-12-28T03:03:05+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’",
+   "summary": "Infinex founder Kain Warwick argues that more competition between AI labs makes things worse, because the incentives reward rushing and protecting a lead over safety. From Unchained, the no-hype resource for all things crypto.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a7bc6c41ca27c94e9e87cf622e7a54bd2745e06fa861e75ba1e5451108e738d4",
+   "published_utc": "2026-12-28T02:15:00+00:00",
+   "sentiment_text": "Infinex founder Kain Warwick argues that more competition between AI labs makes things worse, because the incentives reward rushing and protecting a lead over safety. From Unchained, the no-hype resource for all things crypto.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4767,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.756,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T04:16:12+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+   "summary": "Orbital history, agentic commerce turf wars, smart-glasses privacy rulings, and China chip diplomacy dominated last week.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=86964a056f92decc4097bc080c66a36cb15bca2ff3dc105ba5d493f33eee41ba",
+   "published_utc": "2026-12-28T02:13:45+00:00",
+   "sentiment_text": "Orbital history, agentic commerce turf wars, smart-glasses privacy rulings, and China chip diplomacy dominated last week.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5574,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.931,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T04:16:12+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
+   "summary": "Three companies that start with the same letter were highly profitable long before generative AI took off.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c3e4db47e78b5e47be804a12532d184674641def2a9822c24e5c5620a3147050",
+   "published_utc": "2026-12-27T17:20:03+00:00",
+   "sentiment_text": "Three companies that start with the same letter were highly profitable long before generative AI took off.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4927,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.879,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T04:16:12+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft's $360 AI proposition faces an uncomfortable test",
+   "summary": "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting for their money.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=070f03b1c8602a13a54e4ee36caddb48d0f5cad73d467ff288cf26cb81fe9e5b",
+   "published_utc": "2026-12-28T02:47:00+00:00",
+   "sentiment_text": "Businesses are spending heavily on artificial intelligence, but fresh scrutiny of workplace adoption raises questions about what they’re getting for their money.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6124,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.585,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T04:16:12+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus",
+   "summary": "U.S. President Donald Trump said late Sunday that he would not sign the export control bill on advanced AI chips aimed at curtailing China’s access to them, but would let the legislation move forward without his signature.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=95c14c43f8d603571e10045332c01b937962d08d3c7d46e8c764492bf49de9bf",
+   "published_utc": "2026-12-28T03:26:35+00:00",
+   "sentiment_text": "U.S. President Donald Trump said late Sunday that he would not sign the export control bill on advanced AI chips aimed at curtailing China’s access to them, but would let the legislation move forward without his signature.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.128,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.606,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T04:16:12+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+   "summary": "In a post on Truth Social, U.S. President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 “because it is not necessary,” and would cause serious damage to the country’s relationship with China.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=27ed6ebd4cae4181b3c31fcac6e4ccd8c74cb061b4de48f3ddbf405a647d76fa",
+   "published_utc": "2026-12-28T01:52:20+00:00",
+   "sentiment_text": "In a post on Truth Social, U.S. President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 “because it is not necessary,” and would cause serious damage to the country’s relationship with China.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.296,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.852,
+   "models_agree": 1,
+   "collected_at": "2026-12-28T04:16:12+00:00"
   }
  ]
 }
