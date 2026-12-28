@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T23:46:03+00:00",
+  "generated_at": "2026-12-28T01:28:59+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2452,
+  "total_articles": 2459,
   "runs": [
+   {
+    "collected_at": "2026-12-28T01:28:59+00:00",
+    "count": 7
+   },
    {
     "collected_at": "2026-12-27T22:50:24+00:00",
     "count": 9
@@ -40209,6 +40213,118 @@
    "finbert_confidence": 0.766,
    "models_agree": 1,
    "collected_at": "2026-12-27T22:50:24+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech",
+   "summary": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=dcafca1686fccd3f07d434a31f8d20e7cc141ef6aef5b83c6ca22859b377ae72",
+   "published_utc": "2026-12-27T22:00:00+00:00",
+   "sentiment_text": "One year of AI chip life could cost Big Tech $36 billion in profit. See why the Cerebras lawsuit puts it in question.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.25,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.547,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T01:28:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+   "summary": "Investing.com -- Alphabet’s Google said Sunday it has begun rolling out safeguards to stop people from using its Gemini artificial intelligence models to crack the encryption that protects online banking, private messages and much of the internet.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=fb38549659fbe696ff6db02a33dc621645b01c6bca4b1e61ad03034068a47183",
+   "published_utc": "2026-12-27T23:00:09+00:00",
+   "sentiment_text": "Investing.com -- Alphabet’s Google said Sunday it has begun rolling out safeguards to stop people from using its Gemini artificial intelligence models to crack the encryption that protects online banking, private messages and much of the internet.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6808,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.87,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T01:28:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
+   "summary": "Key TakeawaysTusk Ventures CEO Bradley Tusk said OpenAI can’t really compete with Meta and Alphabet’s Google in consumer agents or ads, and may have to accept a $700 billion valuation instead of $1. 25 trillion.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=fbb767e1d8193d5d3f69f3f2b029a12ba9ff92806d5168e7d57f37cb0536c75a",
+   "published_utc": "2026-12-27T22:20:41+00:00",
+   "sentiment_text": "Key TakeawaysTusk Ventures CEO Bradley Tusk said OpenAI can’t really compete with Meta and Alphabet’s Google in consumer agents or ads, and may have to accept a $700 billion valuation instead of $1. 25 trillion.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.81,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T01:28:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January",
+   "summary": "Key TakeawaysOn Dec. 24, Elon Musk said SpaceX’s 3.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7af9e669f930c42a80b6933d943b2be6bdbd65d270ca257118280f7e622d3ae6",
+   "published_utc": "2026-12-27T22:20:36+00:00",
+   "sentiment_text": "Key TakeawaysOn Dec. 24, Elon Musk said SpaceX’s 3.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.799,
+   "models_agree": 1,
+   "collected_at": "2026-12-28T01:28:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200",
+   "summary": "Zoom still runs a huge share of the workday, yet its stock tells a different story. Pandemic hype, Microsoft and Google bundling, and a surprising cash machine all collide in this look at who actually won.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e10efdebe91abd19c5182752b6ef9d4686f20e832f30b5101081c5debc0658d2",
+   "published_utc": "2026-12-27T22:14:57+00:00",
+   "sentiment_text": "Zoom still runs a huge share of the workday, yet its stock tells a different story. Pandemic hype, Microsoft and Google bundling, and a surprising cash machine all collide in this look at who actually won.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8402,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.92,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T01:28:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
+   "summary": "On 27 December 2026, the Trump administration issued a memorandum targeting Microsoft (NasdaqGS:MSFT) and other major federal contractors over white-collar job offshoring. The White House ordered an economic review of offshoring practices tied to federal contracts, focusing on roles that could otherwise be based in the U.S. Agencies have been instructed to assess how reliance on overseas white-collar labor may affect eligibility for future federal contract awards. Microsoft's exposure to...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7a1f46f99a7ba262e2815f316460db3485b87b1ebb65f63cc7bc31cb74b9e959",
+   "published_utc": "2026-12-28T00:17:36+00:00",
+   "sentiment_text": "On 27 December 2026, the Trump administration issued a memorandum targeting Microsoft (NasdaqGS:MSFT) and other major federal contractors over white-collar job offshoring. The White House ordered an economic review of offshoring practices tied to federal contracts, focusing on roles that could otherwise be based in the U.S. Agencies have been instructed to assess how reliance on overseas white-collar labor may affect eligibility for future federal contract awards. Microsoft's exposure to...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4588,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.836,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T01:28:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+   "summary": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion. Here is what the same money did in Microsoft stock, and what a retiree can take from it.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1ce791995e2c43850045d7460e36f0c1d7306975d30102dd73ac5dc98dcd58ab",
+   "published_utc": "2026-12-27T22:23:00+00:00",
+   "sentiment_text": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion. Here is what the same money did in Microsoft stock, and what a retiree can take from it.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.296,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.937,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T01:28:59+00:00"
   }
  ]
 }
