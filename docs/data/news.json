@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T05:29:27+00:00",
+  "generated_at": "2026-12-28T07:45:49+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2468,
+  "total_articles": 2470,
   "runs": [
+   {
+    "collected_at": "2026-12-28T07:45:48+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-28T04:16:12+00:00",
     "count": 6
@@ -40477,6 +40481,38 @@
    "finbert_confidence": 0.852,
    "models_agree": 1,
    "collected_at": "2026-12-28T04:16:12+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft CEO Satya Nadella Questions Whether AI Is Actually Making People’s Lives Better – Warns ‘Golden Ages’ Need Agency",
+   "summary": "Microsoft CEO Satya Nadella urged the AI industry to improve lives today, calling for practical impact and human control over agents.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e4053c06be44f32ce8147f8dd702889b5c0813abec1e3de0a1c36fe5ae25a10e",
+   "published_utc": "2026-12-28T03:52:51+00:00",
+   "sentiment_text": "Microsoft CEO Satya Nadella urged the AI industry to improve lives today, calling for practical impact and human control over agents.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4404,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.808,
+   "models_agree": 1,
+   "collected_at": "2026-12-28T07:45:48+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+   "summary": "If earnings estimates hold, investors may begin paying higher multiples for chip stocks again, WTS said in a note.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d29ef3ed486934fea9abb14ef155793ba01db31bc543d721fbbb4fe64b4f0fe1",
+   "published_utc": "2026-12-28T05:10:36+00:00",
+   "sentiment_text": "If earnings estimates hold, investors may begin paying higher multiples for chip stocks again, WTS said in a note.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.601,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T07:45:48+00:00"
   }
  ]
 }
