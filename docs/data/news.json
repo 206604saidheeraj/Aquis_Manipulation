@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T07:45:49+00:00",
+  "generated_at": "2026-12-28T09:20:19+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2470,
+  "total_articles": 2474,
   "runs": [
+   {
+    "collected_at": "2026-12-28T09:20:19+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-28T07:45:48+00:00",
     "count": 2
@@ -40513,6 +40517,70 @@
    "finbert_confidence": 0.601,
    "models_agree": 0,
    "collected_at": "2026-12-28T07:45:48+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Zacks Investment Ideas feature highlights: MP Materials, Delek US, General Motors and Apple",
+   "summary": "MP Materials, Delek US, General Motors and Apple have been highlighted in this Investment Ideas article.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a44286e4a68b8e18e0675ea97944cd8fc5b050649678706f08676a6b6391ae6e",
+   "published_utc": "2026-12-28T06:09:00+00:00",
+   "sentiment_text": "MP Materials, Delek US, General Motors and Apple have been highlighted in this Investment Ideas article.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.947,
+   "models_agree": 1,
+   "collected_at": "2026-12-28T09:20:19+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
+   "summary": "The last time Alphabet stock rebounded from a losing year, investors were paying considerably less for each dollar of the company's earnings.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8921ea79f0b6f903a51090ba68bfd53395aa7a4e5931465e3a13f52021da4c4c",
+   "published_utc": "2026-12-28T07:29:01+00:00",
+   "sentiment_text": "The last time Alphabet stock rebounded from a losing year, investors were paying considerably less for each dollar of the company's earnings.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3818,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.828,
+   "models_agree": 1,
+   "collected_at": "2026-12-28T09:20:19+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers",
+   "summary": "Many companies released smaller and specialized models to supplement their own applications.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=456bfd3125a3f6178ce7fc1c40c1b6ae9c4f27e060301cb8d97043bf72f98e71",
+   "published_utc": "2026-12-28T07:05:20+00:00",
+   "sentiment_text": "Many companies released smaller and specialized models to supplement their own applications.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.902,
+   "models_agree": 1,
+   "collected_at": "2026-12-28T09:20:19+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "AvePoint Can Find Your AI Agents, Getting Paid For Them Is The Hard Part",
+   "summary": "AvePoint's Q3 ARR rose 27%, but adjusted operating margin fell to 16.8% from 22%, while paid AI licensing remains unproven.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=6639f629c444b47a212a2949bdaf91d229c7fd9396c6167e7dcc5ea6a3dcd5d7",
+   "published_utc": "2026-12-28T03:30:52+00:00",
+   "sentiment_text": "AvePoint's Q3 ARR rose 27%, but adjusted operating margin fell to 16.8% from 22%, while paid AI licensing remains unproven.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.973,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T09:20:19+00:00"
   }
  ]
 }
