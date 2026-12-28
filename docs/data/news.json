@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T09:20:19+00:00",
+  "generated_at": "2026-12-28T11:06:12+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2474,
+  "total_articles": 2475,
   "runs": [
+   {
+    "collected_at": "2026-12-28T11:06:12+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-28T09:20:19+00:00",
     "count": 4
@@ -40581,6 +40585,22 @@
    "finbert_confidence": 0.973,
    "models_agree": 0,
    "collected_at": "2026-12-28T09:20:19+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound",
+   "summary": "Dan Niles expects AI stocks to struggle in early 2027 amid regulatory and funding pressures but hopes for a recovery after.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ecc0f1edb556d5197e631e532a1e704ffbfa181ace6a0f7ab17412a2238f0865",
+   "published_utc": "2026-12-28T08:11:42+00:00",
+   "sentiment_text": "Dan Niles expects AI stocks to struggle in early 2027 amid regulatory and funding pressures but hopes for a recovery after.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.34,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.67,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T11:06:12+00:00"
   }
  ]
 }
