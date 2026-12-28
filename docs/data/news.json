@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T11:06:12+00:00",
+  "generated_at": "2026-12-28T11:59:23+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2475,
+  "total_articles": 2478,
   "runs": [
+   {
+    "collected_at": "2026-12-28T11:59:23+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-28T11:06:12+00:00",
     "count": 1
@@ -40601,6 +40605,54 @@
    "finbert_confidence": 0.67,
    "models_agree": 0,
    "collected_at": "2026-12-28T11:06:12+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+   "summary": "The AI trade will come back into style in 2027.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2bb7849560451a928143ea8ed6cb9bb9607de118063d71eefc5f7bceab77902a",
+   "published_utc": "2026-12-28T11:20:02+00:00",
+   "sentiment_text": "The AI trade will come back into style in 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.877,
+   "models_agree": 1,
+   "collected_at": "2026-12-28T11:59:23+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Anthropic Is “the Riskiest Superintelligence Company,” per David Sacks. That’s a Problem for Its Valuation",
+   "summary": "Key TakeawaysDavid Sacks called Anthropic an “emerging frontier intelligence monopoly” that Washington should be checking, three days after the stock closed at a record. His attack has moved from safety to market power, and that puts Anthropic’s pricing in play.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=429a0c227f612ae902501cd1aceed9a84319a15200d60325ae4868932f4af0de",
+   "published_utc": "2026-12-28T09:57:02+00:00",
+   "sentiment_text": "Key TakeawaysDavid Sacks called Anthropic an “emerging frontier intelligence monopoly” that Washington should be checking, three days after the stock closed at a record. His attack has moved from safety to market power, and that puts Anthropic’s pricing in play.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6369,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.603,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T11:59:23+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Anthropic's Biotech Bet Is Just One Reason I'm Bullish",
+   "summary": "The bull case for Anthropic: drugmakers use Claude in drug development, and BMY plans to expand its company-wide use in 2027.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=0de5d26dc8cdc77881af4a755881b4fa3c909aa6045627620b19e18e8a33580f",
+   "published_utc": "2026-12-28T06:15:25+00:00",
+   "sentiment_text": "The bull case for Anthropic: drugmakers use Claude in drug development, and BMY plans to expand its company-wide use in 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3182,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.623,
+   "models_agree": 0,
+   "collected_at": "2026-12-28T11:59:23+00:00"
   }
  ]
 }
