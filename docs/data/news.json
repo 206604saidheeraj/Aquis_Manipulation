@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T04:18:20+00:00",
+  "generated_at": "2026-12-29T06:39:05+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2611,
+  "total_articles": 2620,
   "runs": [
+   {
+    "collected_at": "2026-12-29T06:39:05+00:00",
+    "count": 9
+   },
    {
     "collected_at": "2026-12-29T04:18:20+00:00",
     "count": 6
@@ -42813,6 +42817,150 @@
    "finbert_confidence": 0.889,
    "models_agree": 1,
    "collected_at": "2026-12-29T04:18:20+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+   "summary": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4189bd6813d0055791573bade90c6ee18835bf58cf417d175c9d726e70dac488",
+   "published_utc": "2026-12-29T04:07:00+00:00",
+   "sentiment_text": "Cramer defers to Josh Brown on IBM, who says Big Blue is a quantum, cybersecurity, and AI implementation play.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.34,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.852,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Former Goldman Sachs VP Names 3 Stock Trades for 2027",
+   "summary": "A former Goldman Sachs VP is bullish on Apple and Delta but bets Nvidia stock stays stuck. See what could break the trade.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=af9fc8083752f7c39127dcecf3dc3b02acbd71c6bb275a7e2c7a2152f2686618",
+   "published_utc": "2026-12-29T04:00:00+00:00",
+   "sentiment_text": "A former Goldman Sachs VP is bullish on Apple and Delta but bets Nvidia stock stays stuck. See what could break the trade.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3612,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.503,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+   "summary": "Investing.com -- Chinese artificial intelligence startup Tipsy Chat has secured a valuation of more than $1 billion after attracting fresh venture capital, Bloomberg reported on Tuesday.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=06b0442e3e2688ddd6ef15d24c6f34642d9bbb7ac16aac404085a74ea9ff7908",
+   "published_utc": "2026-12-29T03:54:30+00:00",
+   "sentiment_text": "Investing.com -- Chinese artificial intelligence startup Tipsy Chat has secured a valuation of more than $1 billion after attracting fresh venture capital, Bloomberg reported on Tuesday.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8807,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.937,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+   "summary": "Beth Kindig said Google could match or surpass Nvidia’s AI chip shipments in 2027, with up to 10 million TPUs versus 8.8 million Rubin GPUs.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ae9916b9160a5f33974c0fcd9f730974cf5c11ebed2c6713a74d5c017e9d0194",
+   "published_utc": "2026-12-29T05:29:16+00:00",
+   "sentiment_text": "Beth Kindig said Google could match or surpass Nvidia’s AI chip shipments in 2027, with up to 10 million TPUs versus 8.8 million Rubin GPUs.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.947,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)",
+   "summary": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we’re not seeing any evidence of it yet.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6947ac88a5f510895ed46c1e00aca40efcbfe5c78f8b3e15cb793b859bff1213",
+   "published_utc": "2026-12-28T21:52:01+00:00",
+   "sentiment_text": "If AI cloud computing profits are going to be crimped by competition and cooling demand, we’re not seeing any evidence of it yet.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.34,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.857,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+   "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b08812f774f97d8791ccec04e87bf24ca1524b376723c23c747da6d382bf56f0",
+   "published_utc": "2026-12-29T00:07:17+00:00",
+   "sentiment_text": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.743,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.777,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
+   "summary": "IREN is betting heavily on AI infrastructure, backed by multibillion-dollar agreements with Microsoft and Nvidia and a $20.3 billion backlog.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=db997f8243faefaf896ce1c08e7a0e81e85be27aad240ac53c8c1db6cc2b44a6",
+   "published_utc": "2026-12-28T22:08:26+00:00",
+   "sentiment_text": "IREN is betting heavily on AI infrastructure, backed by multibillion-dollar agreements with Microsoft and Nvidia and a $20.3 billion backlog.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.501,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+   "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d4ec7c1d18dda769d4137090b7c474d144f960768986ffca22189740f3e0f2fb",
+   "published_utc": "2026-12-28T20:49:00+00:00",
+   "sentiment_text": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9454,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.65,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "The Trump Effect: 5 Things The President Said In 2026 That Moved Markets",
+   "summary": "From threats to impose tariffs on European countries over Greenland to comments on Intel and Nvidia, U.S. President Donald Trump’s remarks on Truth Social impacted markets in 2026.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=39f5324668460236747ceba6a8c467e99eeb41a1d66ad291660e407e0e69465d",
+   "published_utc": "2026-12-29T04:34:20+00:00",
+   "sentiment_text": "From threats to impose tariffs on European countries over Greenland to comments on Intel and Nvidia, U.S. President Donald Trump’s remarks on Truth Social impacted markets in 2026.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4019,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.825,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T06:39:05+00:00"
   }
  ]
 }
