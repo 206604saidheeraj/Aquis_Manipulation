@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T10:05:46+00:00",
+  "generated_at": "2026-12-29T11:03:36+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2625,
+  "total_articles": 2629,
   "runs": [
+   {
+    "collected_at": "2026-12-29T11:03:36+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2026-12-29T10:05:45+00:00",
     "count": 3
@@ -43049,6 +43053,70 @@
    "finbert_confidence": 0.965,
    "models_agree": 0,
    "collected_at": "2026-12-29T10:05:45+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
+   "summary": "Amazon Web Services is the key to Amazon's success.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=80bd0c7cc8719fbe9cf99022394d0c5f9e68d8591d093750dcc5b3bc902710d4",
+   "published_utc": "2026-12-29T09:16:02+00:00",
+   "sentiment_text": "Amazon Web Services is the key to Amazon's success.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6597,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.583,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T11:03:36+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "A $37 Billion Fund Bought These 3 Stocks Last Quarter",
+   "summary": "Key TakeawaysDragoneer Investment Group, a $37 billion firm, opened new positions in SK hynix and Intel last quarter and added 39% to its Amazon stake. SK hynix and Intel made up about half of its 13F stocks at Sept.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=cdb5b7d7a9bee4f9032d5d05355fe74eb3ba8eb62b764f5ba05ce3130f77e8b5",
+   "published_utc": "2026-12-29T08:10:59+00:00",
+   "sentiment_text": "Key TakeawaysDragoneer Investment Group, a $37 billion firm, opened new positions in SK hynix and Intel last quarter and added 39% to its Amazon stake. SK hynix and Intel made up about half of its 13F stocks at Sept.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.797,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T11:03:36+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Walmart Is “Basically Now a Tech Company,” Says Marissa Mayer. Its 3% Net Margin Doesn’t Look Like One Yet",
+   "summary": "Key TakeawaysWalmart director and former Yahoo CEO Marissa Mayer called Walmart “basically now a tech company,” pointing to its automated fulfillment centers. Walmart supplied about 87% of Symbotic’s revenue last fiscal year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9c0e5cd551b4cac4707a0c89d6e9552b955f7c4ff84cce3274ea8647f2846513",
+   "published_utc": "2026-12-29T05:50:37+00:00",
+   "sentiment_text": "Key TakeawaysWalmart director and former Yahoo CEO Marissa Mayer called Walmart “basically now a tech company,” pointing to its automated fulfillment centers. Walmart supplied about 87% of Symbotic’s revenue last fiscal year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.832,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T11:03:36+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple’s Record Pace. Time to Buy?",
+   "summary": "Key TakeawaysNvidia plans to spend the $227 billion left on its buyback over the next five quarters, at a pace about 1. 6x Apple’s record quarter.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=218eb642ed78903a87afe4d15bc6c81f42063809bc27e83dba6afc31b7c12528",
+   "published_utc": "2026-12-29T05:13:57+00:00",
+   "sentiment_text": "Key TakeawaysNvidia plans to spend the $227 billion left on its buyback over the next five quarters, at a pace about 1. 6x Apple’s record quarter.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.824,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T11:03:36+00:00"
   }
  ]
 }
