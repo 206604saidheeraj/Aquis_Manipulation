@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T02:05:09+00:00",
+  "generated_at": "2026-12-29T04:18:20+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2605,
+  "total_articles": 2611,
   "runs": [
+   {
+    "collected_at": "2026-12-29T04:18:20+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-29T02:05:08+00:00",
     "count": 14
@@ -42713,6 +42717,102 @@
    "finbert_confidence": 0.518,
    "models_agree": 1,
    "collected_at": "2026-12-29T02:05:08+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
+   "summary": "Why Synopsys Is Back In Focus Synopsys (SNPS) has moved back onto investors' radar after analysts highlighted the business as a preferred way to gain exposure to AI driven chip design heading into 2027. That renewed attention comes as the stock trades roughly flat over the past month, following a 12% decline over the past year. Recent trading tells a mixed story. Momentum has faded in the short term, with the share price down 11% over the past week and lower year to date, while the 5 year...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e5ac021c8733b424023d19daff6c6cf87c9017089ffa5c1954532b6dbe22074a",
+   "published_utc": "2026-12-29T03:08:06+00:00",
+   "sentiment_text": "Why Synopsys Is Back In Focus Synopsys (SNPS) has moved back onto investors' radar after analysts highlighted the business as a preferred way to gain exposure to AI driven chip design heading into 2027. That renewed attention comes as the stock trades roughly flat over the past month, following a 12% decline over the past year. Recent trading tells a mixed story. Momentum has faded in the short term, with the share price down 11% over the past week and lower year to date, while the 5 year...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5267,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.97,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T04:18:20+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+   "summary": "Apple has reportedly been testing CXMT's chips for devices sold in China.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=85ca1f03f25ce3e544d22ed6030bc762b34502dbe5ecf2b49bb7981452d89687",
+   "published_utc": "2026-12-29T02:21:43+00:00",
+   "sentiment_text": "Apple has reportedly been testing CXMT's chips for devices sold in China.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.65,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T04:18:20+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+   "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8e2f16592d6c85e1be8e6c54ca5c073492dae2e59a82a66f1002409a46169591",
+   "published_utc": "2026-12-29T01:26:23+00:00",
+   "sentiment_text": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4767,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.942,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T04:18:20+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
+   "summary": "Berkshire Hathaway (BRK.A) is ending Greg Abel’s first year as chief executive with investors focused on a busy 2026 that included Alphabet buys, an Occidental chemicals deal, and sizeable repurchases. Recent moves under Greg Abel, from Alphabet purchases to the Occidental chemicals agreement and renewed buybacks, sit against a firm share price backdrop, with a 90 day share price return of 17.45% and a 5 year total shareholder return of 94.76%, suggesting momentum has been building rather...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=877660e8d6846cf4ef883c6b5d8b531058c15b12122626bf5251c6404ff2e40d",
+   "published_utc": "2026-12-29T01:06:48+00:00",
+   "sentiment_text": "Berkshire Hathaway (BRK.A) is ending Greg Abel’s first year as chief executive with investors focused on a busy 2026 that included Alphabet buys, an Occidental chemicals deal, and sizeable repurchases. Recent moves under Greg Abel, from Alphabet purchases to the Occidental chemicals agreement and renewed buybacks, sit against a firm share price backdrop, with a 90 day share price return of 17.45% and a 5 year total shareholder return of 94.76%, suggesting momentum has been building rather...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8481,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.944,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T04:18:20+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+   "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d4ec7c1d18dda769d4137090b7c474d144f960768986ffca22189740f3e0f2fb",
+   "published_utc": "2026-12-28T20:49:00+00:00",
+   "sentiment_text": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.9454,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.65,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T04:18:20+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+   "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3dfaae2ebc3011a1bfc9d1de9c8aa70beb6b1fcadba420014388afe88c59ac05",
+   "published_utc": "2026-12-29T03:52:20+00:00",
+   "sentiment_text": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2732,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.889,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T04:18:20+00:00"
   }
  ]
 }
