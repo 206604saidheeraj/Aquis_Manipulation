@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T06:39:05+00:00",
+  "generated_at": "2026-12-29T08:18:42+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2620,
+  "total_articles": 2622,
   "runs": [
+   {
+    "collected_at": "2026-12-29T08:18:42+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-29T06:39:05+00:00",
     "count": 9
@@ -42961,6 +42965,38 @@
    "finbert_confidence": 0.825,
    "models_agree": 0,
    "collected_at": "2026-12-29T06:39:05+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Trump’s Power To Move Wall Street Is Fading, Says Analyst — Flags Bigger Threats To Markets In 2027",
+   "summary": "Futurum Group CEO Daniel Newman identified the Federal Reserve, inflation and the Iran conflict as bigger concerns than the Cuba strikes heading into 2027.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=da1077e4a0dff203bf0f3b7cb89cea9aba999b7445b4c5e2019682f46fe6859b",
+   "published_utc": "2026-12-29T06:30:13+00:00",
+   "sentiment_text": "Futurum Group CEO Daniel Newman identified the Federal Reserve, inflation and the Iran conflict as bigger concerns than the Cuba strikes heading into 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5859,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.55,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T08:18:42+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
+   "summary": "Key TakeawaysMicrosoft (MSFT) could benefit from slower AI spending as analysts project $33. 7 billion in fiscal 2027 free cash flow, while Meta Platforms (META) faces negative free cash flow of $49.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=783b0e62fdd0c245b71d7532176f7ce9113db398ff4d0c65e1f0e95b9af23b34",
+   "published_utc": "2026-12-29T07:36:57+00:00",
+   "sentiment_text": "Key TakeawaysMicrosoft (MSFT) could benefit from slower AI spending as analysts project $33. 7 billion in fiscal 2027 free cash flow, while Meta Platforms (META) faces negative free cash flow of $49.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7096,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.912,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T08:18:42+00:00"
   }
  ]
 }
