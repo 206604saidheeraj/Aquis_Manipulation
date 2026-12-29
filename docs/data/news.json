@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T14:16:04+00:00",
+  "generated_at": "2026-12-29T15:07:35+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2668,
+  "total_articles": 2674,
   "runs": [
+   {
+    "collected_at": "2026-12-29T15:07:35+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-29T14:16:04+00:00",
     "count": 21
@@ -43749,6 +43753,102 @@
    "finbert_confidence": 0.666,
    "models_agree": 1,
    "collected_at": "2026-12-29T14:16:04+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Chevron Owners Are Watching The Wrong Price",
+   "summary": "Most people who own Chevron think of it as an oil company, so they watch the price of crude. The stock returned about 47% with dividends over the past year, against about 8% for the S&P 500. But in the three months to September, Chevron's oil and gas fields earned less while its refineries earned more, and management expects refining margins to ease in time. So we think the next six months for Chevron turn on how long those refining profits last. Below are the events most likely to move Chevron",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=77d0ba72ea155c05b65934bf54d0fbea5d2bce266c450254423e7a2821517e8d",
+   "published_utc": "2026-12-29T13:25:24+00:00",
+   "sentiment_text": "Most people who own Chevron think of it as an oil company, so they watch the price of crude. The stock returned about 47% with dividends over the past year, against about 8% for the S&P 500. But in the three months to September, Chevron's oil and gas fields earned less while its refineries earned more, and management expects refining margins to ease in time. So we think the next six months for Chevron turn on how long those refining profits last. Below are the events most likely to move Chevron",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6956,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.457,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T15:07:35+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Opinion: OpenAI Could Be “the Last of the $3 Trillion IPOs.” Microsoft Holders Would Finally See Their Stake’s Worth",
+   "summary": "Key TakeawaysVenture investor Rory O’Driscoll predicts that OpenAI will go public in 2027 and end the run of trillion-dollar IPOs. A listing would price Microsoft’s roughly 24% stake, which its adjusted earnings leave out.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8149d32326af3957117f769b433d713fdc0bbd87ca93cdc740d9af8a345ac0cc",
+   "published_utc": "2026-12-29T12:20:27+00:00",
+   "sentiment_text": "Key TakeawaysVenture investor Rory O’Driscoll predicts that OpenAI will go public in 2027 and end the run of trillion-dollar IPOs. A listing would price Microsoft’s roughly 24% stake, which its adjusted earnings leave out.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0516,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.781,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T15:07:35+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
+   "summary": "Microsoft keeps beating earnings estimates, yet its stock keeps sliding while rivals Alphabet and Amazon climb. A record backlog backs the bulls, but one growing cost has investors wondering what the analysts might be underweighting.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9c1d87e7ff840897c200c48381b62e47f1ddffec20627279e6dcadf93b237061",
+   "published_utc": "2026-12-29T12:15:37+00:00",
+   "sentiment_text": "Microsoft keeps beating earnings estimates, yet its stock keeps sliding while rivals Alphabet and Amazon climb. A record backlog backs the bulls, but one growing cost has investors wondering what the analysts might be underweighting.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0772,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.946,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T15:07:35+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
+   "summary": "Key TakeawaysEconomist Ryan Cummings puts five hyperscalers at 92x forward earnings, up from 18x, once depreciation is reset to its long-run share of capex. Analysts expect Meta’s depreciation and amortization to more than triple from 2025 to 2028, with its operating margin falling to 33.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9a3958e106a644836938fd9ab9c8e80cffe26614de2a488db9709a7e8e0dfef7",
+   "published_utc": "2026-12-29T12:07:33+00:00",
+   "sentiment_text": "Key TakeawaysEconomist Ryan Cummings puts five hyperscalers at 92x forward earnings, up from 18x, once depreciation is reset to its long-run share of capex. Analysts expect Meta’s depreciation and amortization to more than triple from 2025 to 2028, with its operating margin falling to 33.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.973,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T15:07:35+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "America's Trade Gap Hit A Record $163 Billion. Should You Sell Your S&P 500 Fund?",
+   "summary": "If you own an S&P 500 fund, this sounds bad. America imported $163 billion more goods than it exported in November, the widest gap on record. Wide gaps can push up interest rates, and that can hurt stocks. Is your money in danger? Not from this alone.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3455a9fea7274c843ba221bc9b88b0c61849db6f9c8c166e2dc3c7c4b07c9a88",
+   "published_utc": "2026-12-29T12:05:41+00:00",
+   "sentiment_text": "If you own an S&P 500 fund, this sounds bad. America imported $163 billion more goods than it exported in November, the widest gap on record. Wide gaps can push up interest rates, and that can hurt stocks. Is your money in danger? Not from this alone.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.8608,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.919,
+   "models_agree": 1,
+   "collected_at": "2026-12-29T15:07:35+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "What's Going On With Intel Stock Tuesday?",
+   "summary": "Intel stock slips premarket as tighter U.S. chip export rules overshadow a potential $22 billion China sales opportunity.",
+   "source": "Benzinga",
+   "url": "https://finnhub.io/api/news?id=180269d35bcb030616664cb84afeb771e65d54b149092a60e77e7b6341455208",
+   "published_utc": "2026-12-29T08:13:05+00:00",
+   "sentiment_text": "Intel stock slips premarket as tighter U.S. chip export rules overshadow a potential $22 billion China sales opportunity.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4215,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.931,
+   "models_agree": 0,
+   "collected_at": "2026-12-29T15:07:35+00:00"
   }
  ]
 }
