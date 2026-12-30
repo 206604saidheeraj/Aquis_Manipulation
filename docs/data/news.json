@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T01:20:54+00:00",
+  "generated_at": "2026-12-30T03:03:23+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2764,
+  "total_articles": 2766,
   "runs": [
+   {
+    "collected_at": "2026-12-30T03:03:23+00:00",
+    "count": 2
+   },
    {
     "collected_at": "2026-12-30T01:20:53+00:00",
     "count": 15
@@ -45317,6 +45321,38 @@
    "finbert_confidence": 0.849,
    "models_agree": 1,
    "collected_at": "2026-12-30T01:20:53+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+   "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon reportedly received approximately $640 million in...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=aab7879c28f62afded73f7264bf7aa6d05d70a2f99611a1db9cbb6867324151b",
+   "published_utc": "2026-12-30T00:30:06+00:00",
+   "sentiment_text": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon reportedly received approximately $640 million in...",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.923,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T03:03:23+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+   "summary": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve’s interest-rate outlook.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=402063c2b84359470163601cce0964cf117244788b59971aef687dde0564e12a",
+   "published_utc": "2026-12-30T00:35:00+00:00",
+   "sentiment_text": "Investing.com-- U.S. stock futures were little changed on Tuesday evening after Wall Street ended lower for a second consecutive session, while investors looked ahead to fresh signals on the Federal Reserve’s interest-rate outlook.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.943,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T03:03:23+00:00"
   }
  ]
 }
