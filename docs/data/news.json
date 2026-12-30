@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T10:58:58+00:00",
+  "generated_at": "2026-12-30T11:55:40+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2796,
+  "total_articles": 2797,
   "runs": [
+   {
+    "collected_at": "2026-12-30T11:55:40+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-30T10:58:58+00:00",
     "count": 8
@@ -45849,6 +45853,22 @@
    "finbert_confidence": 0.842,
    "models_agree": 0,
    "collected_at": "2026-12-30T10:58:58+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
+   "summary": "Wall Street fell for a second day on December 29. Alphabet disclosed a hack of its Gemini code, Micron lost ground for a seventh session and a weak Treasury auction pushed yields up. Moderna and cybersecurity stocks went the other way.",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
+   "published_utc": "2026-12-30T10:52:33+00:00",
+   "sentiment_text": "Wall Street fell for a second day on December 29. Alphabet disclosed a hack of its Gemini code, Micron lost ground for a seventh session and a weak Treasury auction pushed yields up. Moderna and cybersecurity stocks went the other way.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.5267,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.963,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T11:55:40+00:00"
   }
  ]
 }
