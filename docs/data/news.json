@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T07:27:45+00:00",
+  "generated_at": "2026-12-30T09:04:32+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2779,
+  "total_articles": 2788,
   "runs": [
+   {
+    "collected_at": "2026-12-30T09:04:32+00:00",
+    "count": 9
+   },
    {
     "collected_at": "2026-12-30T07:27:45+00:00",
     "count": 7
@@ -45569,6 +45573,150 @@
    "finbert_confidence": 0.623,
    "models_agree": 1,
    "collected_at": "2026-12-30T07:27:45+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "AMZN, VZ, T Lead US Companies’ Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+   "summary": "Big Tech is borrowing heavily to build AI infrastructure, while telecom companies take on debt to upgrade their networks.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=98d8e7d35fe193bff492a220f42b70266c0ddf8fd2ea0f064011be09e376ab10",
+   "published_utc": "2026-12-30T07:02:29+00:00",
+   "sentiment_text": "Big Tech is borrowing heavily to build AI infrastructure, while telecom companies take on debt to upgrade their networks.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3612,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.783,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
+   "summary": "President Trump's investment team is betting big on a few tech leaders, and I'd be buying these two top stocks alongside him.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2301990480c1a0f15f37bcf6a7f5573f669cb63c7fcc45bd36391f00d37c5577",
+   "published_utc": "2026-12-30T07:20:02+00:00",
+   "sentiment_text": "President Trump's investment team is betting big on a few tech leaders, and I'd be buying these two top stocks alongside him.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.89,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
+   "summary": "Google’s Gemini 4 code theft is a reminder that the real battleground for AI sits inside data centers and security logs, not glossy product launches. Every high profile breach threat tests the defenses that protect cloud platforms and training clusters. For investors, that raises the stakes. This article walks through three cybersecurity providers exposed to this news, and how the incident could shape their potential opportunity or risk profile. The three stocks covered next are just a...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b5dd0d2d0710a643fc7e1f9208ad97d933cc997417d0475a0a98e50dfb839bf6",
+   "published_utc": "2026-12-30T07:08:36+00:00",
+   "sentiment_text": "Google’s Gemini 4 code theft is a reminder that the real battleground for AI sits inside data centers and security logs, not glossy product launches. Every high profile breach threat tests the defenses that protect cloud platforms and training clusters. For investors, that raises the stakes. This article walks through three cybersecurity providers exposed to this news, and how the incident could shape their potential opportunity or risk profile. The three stocks covered next are just a...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.916,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Will Alphabet Reach a $5 Trillion Valuation in 2027?",
+   "summary": "Alphabet hitting a $5 trillion valuation in 2027 is an aggressive timeline, but not impossible.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=96856f3b312a73ccacc06542a30debad56e05532f2f14687755ff96e912eb422",
+   "published_utc": "2026-12-30T06:50:02+00:00",
+   "sentiment_text": "Alphabet hitting a $5 trillion valuation in 2027 is an aggressive timeline, but not impossible.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0772,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.561,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Bill Ackman Flags ‘Massive Global Cyber Security Problem’ As Palantir Security Chief Posts Tips After Google Gemini AI Hack — CRWD, PANW, OKTA Inch Higher",
+   "summary": "Alphabet on Tuesday said a hacker stole copies of code for versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=66045a8c2b7a48c98feda2776f4147880c6a14268c45bcf87afe9cd94d655b41",
+   "published_utc": "2026-12-30T06:44:26+00:00",
+   "sentiment_text": "Alphabet on Tuesday said a hacker stole copies of code for versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.828,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft: Still A Quality Growth Stock",
+   "summary": "The bull case for Microsoft: Q1 revenue rose 19% and Copilot credit customers grew over 75% sequentially, while AI efficiencies could expand margins.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=631e2e488d283f5aa2845433c2c30223bc9a0808bc481edf09e45af4b15fc678",
+   "published_utc": "2026-12-30T03:10:30+00:00",
+   "sentiment_text": "The bull case for Microsoft: Q1 revenue rose 19% and Copilot credit customers grew over 75% sequentially, while AI efficiencies could expand margins.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7579,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.958,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel (INTC) Is Central To US Chip Supply Security",
+   "summary": "On 30 December 2026, experts highlighted Intel (NasdaqGS:INTC) as a key US chip producer in potential China Taiwan conflict scenarios. Analysts pointed to Intel's US based manufacturing footprint as a possible buffer if access to Taiwan linked chip output is disrupted. Commentary singled out Intel's role in supplying processors for data centers, PCs and industrial systems tied to Western demand. This fresh focus on Intel's role in a China Taiwan crisis fits into wider supply chain fault...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=cfa2f7b82ade2199e826a67c649382389aa1802b3effad324940a19a495ba343",
+   "published_utc": "2026-12-30T06:11:39+00:00",
+   "sentiment_text": "On 30 December 2026, experts highlighted Intel (NasdaqGS:INTC) as a key US chip producer in potential China Taiwan conflict scenarios. Analysts pointed to Intel's US based manufacturing footprint as a possible buffer if access to Taiwan linked chip output is disrupted. Commentary singled out Intel's role in supplying processors for data centers, PCs and industrial systems tied to Western demand. This fresh focus on Intel's role in a China Taiwan crisis fits into wider supply chain fault...",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.7891,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.595,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "An Author's View Of 2027 Investing",
+   "summary": "The 2027 investing view favors early-growth stocks over sector funds, citing Cirrus Logic's Apple content growth and Intel's CPU expansion.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=686f71267caae3c8035638116025315bc88a0737e6de73450dc8dd59a7570b95",
+   "published_utc": "2026-12-30T03:15:51+00:00",
+   "sentiment_text": "The 2027 investing view favors early-growth stocks over sector funds, citing Cirrus Logic's Apple content growth and Intel's CPU expansion.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5574,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.794,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T09:04:32+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+   "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=81bb52b393b75e55adec6964c8b3d1cb5fdaf186f52cf83ac2697b9c8b1cf703",
+   "published_utc": "2026-12-29T21:39:00+00:00",
+   "sentiment_text": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5719,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.704,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T09:04:32+00:00"
   }
  ]
 }
