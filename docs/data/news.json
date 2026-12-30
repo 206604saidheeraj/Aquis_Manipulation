@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T04:10:32+00:00",
+  "generated_at": "2026-12-30T05:12:09+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2766,
+  "total_articles": 2772,
   "runs": [
+   {
+    "collected_at": "2026-12-30T05:12:09+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2026-12-30T03:03:23+00:00",
     "count": 2
@@ -45353,6 +45357,102 @@
    "finbert_confidence": 0.943,
    "models_agree": 0,
    "collected_at": "2026-12-30T03:03:23+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+   "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ba9b1698b3b66c4c48b3ccec8439dab073bc3bfb9b05d943168fe6c6298d153a",
+   "published_utc": "2026-12-30T02:26:27+00:00",
+   "sentiment_text": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5267,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.642,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T05:12:09+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+   "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b7322d8b7043e497a1f4fe666235dc2d1aa8b3ccc375517a434da5194351e0c8",
+   "published_utc": "2026-12-30T02:05:34+00:00",
+   "sentiment_text": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5423,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.941,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T05:12:09+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
+   "summary": "Investors will be watching for the Federal Reserve’s latest minutes from its December meeting.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=01391259be6c2cb77eeed7e908d0b64a47858a4f0eae07ebbf75a89e7f8bfbd3",
+   "published_utc": "2026-12-30T03:47:23+00:00",
+   "sentiment_text": "Investors will be watching for the Federal Reserve’s latest minutes from its December meeting.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.914,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T05:12:09+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
+   "summary": "Nvidia is no longer the only AI hardware story on the screen. As giants like Google, Meta and Microsoft lean into their own accelerators and chip partnerships, attention is drifting toward other potential winners and possible traps. That shift creates a window for investors who do not want all their AI exposure tied to a single ticker. This article walks through three stocks exposed to this news that may benefit in different ways. The three stocks below are simply a sample set, while the full...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8b0dbac59f3bb4530613757ede8ba740a6f455610890be7357ce7f5da8206a87",
+   "published_utc": "2026-12-30T03:08:48+00:00",
+   "sentiment_text": "Nvidia is no longer the only AI hardware story on the screen. As giants like Google, Meta and Microsoft lean into their own accelerators and chip partnerships, attention is drifting toward other potential winners and possible traps. That shift creates a window for investors who do not want all their AI exposure tied to a single ticker. This article walks through three stocks exposed to this news that may benefit in different ways. The three stocks below are simply a sample set, while the full...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7893,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.916,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T05:12:09+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Oracle Stock Halved, Yet Buying Now May Be Early",
+   "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6fe0082ed51d0634cfb55202aad55c96be91b540ac98f1c0c95ac48f8d592a93",
+   "published_utc": "2026-12-29T21:58:34+00:00",
+   "sentiment_text": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.122,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.806,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T05:12:09+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Dear Intel Stock Fans, Mark Your Calendars for January 1",
+   "summary": "President Donald Trump has allowed new bipartisan chip export legislation to become law without his signature. Here’s why the development matters for Intel stock.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5a02640f7ffe5734b5050b21acb44392c06b86c6094ee7a89aa2f00c6daba780",
+   "published_utc": "2026-12-29T19:48:26+00:00",
+   "sentiment_text": "President Donald Trump has allowed new bipartisan chip export legislation to become law without his signature. Here’s why the development matters for Intel stock.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.933,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T05:12:09+00:00"
   }
  ]
 }
