@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T14:14:57+00:00",
+  "generated_at": "2026-12-30T15:07:09+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2830,
+  "total_articles": 2835,
   "runs": [
+   {
+    "collected_at": "2026-12-30T15:07:09+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2026-12-30T14:14:57+00:00",
     "count": 19
@@ -46405,6 +46409,86 @@
    "finbert_confidence": 0.646,
    "models_agree": 1,
    "collected_at": "2026-12-30T14:14:57+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
+   "summary": "A single unnamed executive says buyers are pulling back at the edge of Nvidia's sales channel, just as the chipmaker has $390 billion in supply promises to honor. Does the weakest Magnificent Seven stock have a real problem, or a bargain price?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=97e84f98cb5d9bb439fab1b02f1c413d460a6e74f566caad4059005d68c4476e",
+   "published_utc": "2026-12-30T13:37:34+00:00",
+   "sentiment_text": "A single unnamed executive says buyers are pulling back at the edge of Nvidia's sales channel, just as the chipmaker has $390 billion in supply promises to honor. Does the weakest Magnificent Seven stock have a real problem, or a bargain price?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6705,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.91,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T15:07:09+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Musk, Altman and Amodei to Face Congress Over AI Regulation",
+   "summary": "Lawmakers want greater oversight of an industry that has grown rapidly with few federal restrictions.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5610f7f8a2aff7a0e5b4523b9388356acd304b3c3baed8e25ef50a1c459b8891",
+   "published_utc": "2026-12-30T13:28:48+00:00",
+   "sentiment_text": "Lawmakers want greater oversight of an industry that has grown rapidly with few federal restrictions.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4215,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.813,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T15:07:09+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Oracle vs Microsoft: comparing AI valuations and investment cases",
+   "summary": "Investing.com -- For an AI-stock comparison, Microsoft Corporation (MSFT) offers the stronger risk-adjusted AI investment case. Oracle Corporation (ORCL) offers greater upside if its AI infrastructure expansion converts backlog into sustainable cash flow.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=19f85f8f403a058a519c27a0d0c1b0976d2b7195fac6ced774a29fe96e2a414c",
+   "published_utc": "2026-12-30T13:19:27+00:00",
+   "sentiment_text": "Investing.com -- For an AI-stock comparison, Microsoft Corporation (MSFT) offers the stronger risk-adjusted AI investment case. Oracle Corporation (ORCL) offers greater upside if its AI infrastructure expansion converts backlog into sustainable cash flow.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.916,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T15:07:09+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Own IBM? The Price Changed More Than The Company",
+   "summary": "If you own International Business Machines, or nearly bought it, the past three months may have made it look like a different company. The shares rose about 30% from the September 30 close to Tuesday's close, while the S&P 500 lost about 3%. The business has changed less than the price. IBM's October 21 results backed its view that a weak June quarter was a matter of timing, but they did not show a company growing faster than a year ago.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a2949176a2f1428a7d2753323098449407539e9ccafa7cc931736569fbe5d416",
+   "published_utc": "2026-12-30T13:05:38+00:00",
+   "sentiment_text": "If you own International Business Machines, or nearly bought it, the past three months may have made it look like a different company. The shares rose about 30% from the September 30 close to Tuesday's close, while the S&P 500 lost about 3%. The business has changed less than the price. IBM's October 21 results backed its view that a weak June quarter was a matter of timing, but they did not show a company growing faster than a year ago.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2263,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.81,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T15:07:09+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Cerebras Is Down 16% in Five Trading Sessions. What Will It Take to Get CBRS Stock Back to $140?",
+   "summary": "Key TakeawaysCerebras Systems (CBRS) fell 15. 9% over five trading sessions through December 29 amid concerns about U.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=be504bac9b50d1ac4b230502d1e7fc061b59d19a5c2a565c6193f4dcb7723532",
+   "published_utc": "2026-12-30T12:42:31+00:00",
+   "sentiment_text": "Key TakeawaysCerebras Systems (CBRS) fell 15. 9% over five trading sessions through December 29 amid concerns about U.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.976,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T15:07:09+00:00"
   }
  ]
 }
