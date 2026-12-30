@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T06:05:15+00:00",
+  "generated_at": "2026-12-30T07:27:45+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2772,
+  "total_articles": 2779,
   "runs": [
+   {
+    "collected_at": "2026-12-30T07:27:45+00:00",
+    "count": 7
+   },
    {
     "collected_at": "2026-12-30T05:12:09+00:00",
     "count": 6
@@ -45453,6 +45457,118 @@
    "finbert_confidence": 0.933,
    "models_agree": 1,
    "collected_at": "2026-12-30T05:12:09+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon sends a surprising signal to SpaceX stock investors",
+   "summary": "A bottleneck at Amazon has investors weighing what it means for Elon Musk’s firm.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c8c4ac73768276158a99278d83c5d82ac40a7776d3ffd60020a5e3ca5217816d",
+   "published_utc": "2026-12-30T05:03:00+00:00",
+   "sentiment_text": "A bottleneck at Amazon has investors weighing what it means for Elon Musk’s firm.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.936,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T07:27:45+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon’s low-price promise is about to go on trial",
+   "summary": "Investing.com -- The khakis were cheaper at Walmart, and Amazon had noticed.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=33d8f7c980544de49a8129e73f18d10e40ad5617f053d47e409d952a6a6336d7",
+   "published_utc": "2026-12-30T04:00:59+00:00",
+   "sentiment_text": "Investing.com -- The khakis were cheaper at Walmart, and Amazon had noticed.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.607,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T07:27:45+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
+   "summary": "Martin Varsavsky, a Google-backed serial entrepreneur, said in a post on X that if an investor had put $1 million into the Invesco QQQ Trust at the start of 2018, it would now be worth $4.6 million, implying around an 18.5% return a year.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e6c244f8116b01d3ef9e0564a47905875d3020a3b10f30930d80de93aab17dca",
+   "published_utc": "2026-12-30T04:40:59+00:00",
+   "sentiment_text": "Martin Varsavsky, a Google-backed serial entrepreneur, said in a post on X that if an investor had put $1 million into the Invesco QQQ Trust at the start of 2018, it would now be worth $4.6 million, implying around an 18.5% return a year.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6369,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.629,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T07:27:45+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
+   "summary": "Investing.com-- Asian stocks were mixed on Wednesday as semiconductor shares remained under pressure, tracking a decline on Wall Street, while investors awaited minutes from the Federal Reserve’s latest policy meeting.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2dca6dcf71abcacdb67971b039f11f4d20a5a39bb9197ba340eac1f709350dd4",
+   "published_utc": "2026-12-30T04:06:24+00:00",
+   "sentiment_text": "Investing.com-- Asian stocks were mixed on Wednesday as semiconductor shares remained under pressure, tracking a decline on Wall Street, while investors awaited minutes from the Federal Reserve’s latest policy meeting.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.963,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T07:27:45+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
+   "summary": "Alphabet's negative free cash flow and rising share count have changed its per-share economics, despite strong revenue growth.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=e5520ac22ae1d4834116a879c0b2382506ec6ed79869596e60889676931c6831",
+   "published_utc": "2026-12-30T00:58:13+00:00",
+   "sentiment_text": "Alphabet's negative free cash flow and rising share count have changed its per-share economics, despite strong revenue growth.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4742,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.965,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T07:27:45+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
+   "summary": "Microsoft's CEO and AI chief voiced unease about AI, but Azure growth may matter more for Microsoft stock.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=cfd542808c2fb3d91e3f95c1130d299c91d7cf76b43a56fe2e8ccbe30484161f",
+   "published_utc": "2026-12-30T04:28:38+00:00",
+   "sentiment_text": "Microsoft's CEO and AI chief voiced unease about AI, but Azure growth may matter more for Microsoft stock.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.715,
+   "models_agree": 0,
+   "collected_at": "2026-12-30T07:27:45+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5bc0478365850e0006f2d6648b8a26afc0a7bfaf4ba3c1c171a853a87137bc3b",
+   "published_utc": "2026-12-29T22:14:31+00:00",
+   "sentiment_text": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.7845,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.623,
+   "models_agree": 1,
+   "collected_at": "2026-12-30T07:27:45+00:00"
   }
  ]
 }
