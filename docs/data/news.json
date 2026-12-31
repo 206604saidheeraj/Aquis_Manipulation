@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T10:59:52+00:00",
+  "generated_at": "2026-12-31T11:56:04+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2959,
+  "total_articles": 2960,
   "runs": [
+   {
+    "collected_at": "2026-12-31T11:56:03+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-31T10:59:52+00:00",
     "count": 3
@@ -48517,6 +48521,22 @@
    "finbert_confidence": 0.953,
    "models_agree": 0,
    "collected_at": "2026-12-31T10:59:52+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet: Winning The AI Race Comes At A Price",
+   "summary": "Alphabet Inc. is winning in AI, but the cost is mounting: nine-month free cash flow fell to negative $4.8 billion. Search growth slowed to 12% in Q3.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=fe22fd72477e0e3d2a9944c7a475e4d08c699a8b6dd146a4345bce2fcb8473a5",
+   "published_utc": "2026-12-31T06:34:22+00:00",
+   "sentiment_text": "Alphabet Inc. is winning in AI, but the cost is mounting: nine-month free cash flow fell to negative $4.8 billion. Search growth slowed to 12% in Q3.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6124,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.976,
+   "models_agree": 0,
+   "collected_at": "2026-12-31T11:56:03+00:00"
   }
  ]
 }
