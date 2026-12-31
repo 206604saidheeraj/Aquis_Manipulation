@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T07:30:32+00:00",
+  "generated_at": "2026-12-31T09:02:07+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2955,
+  "total_articles": 2956,
   "runs": [
+   {
+    "collected_at": "2026-12-31T09:02:06+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2026-12-31T07:30:32+00:00",
     "count": 9
@@ -48445,6 +48449,22 @@
    "finbert_confidence": 0.79,
    "models_agree": 1,
    "collected_at": "2026-12-31T07:30:32+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft Is A Fortress Worth Owning",
+   "summary": "The bull case for Microsoft: M365 commercial cloud revenue outpaces license growth, and structural strengths support long-term compounding.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=2e957f8da71d9df8eec6eca0fc664ebf4dc2910ac4570be7be67528d5f1bc18f",
+   "published_utc": "2026-12-31T03:04:23+00:00",
+   "sentiment_text": "The bull case for Microsoft: M365 commercial cloud revenue outpaces license growth, and structural strengths support long-term compounding.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7906,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.94,
+   "models_agree": 1,
+   "collected_at": "2026-12-31T09:02:06+00:00"
   }
  ]
 }
