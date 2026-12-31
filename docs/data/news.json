@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T10:01:34+00:00",
+  "generated_at": "2026-12-31T10:59:52+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2956,
+  "total_articles": 2959,
   "runs": [
+   {
+    "collected_at": "2026-12-31T10:59:52+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2026-12-31T09:02:06+00:00",
     "count": 1
@@ -48465,6 +48469,54 @@
    "finbert_confidence": 0.94,
    "models_agree": 1,
    "collected_at": "2026-12-31T09:02:06+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Symbotic And Why The Walmart Dependency Doesn't Worry Me",
+   "summary": "Symbotic's $22.3 billion backlog and profitability progress are encouraging, although a 115.19 forward GAAP P/E leaves substantial growth priced in.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=f08e532bb70f3cef115150d2ad00ab589a1f5b9e861067517538b67ddeb5e62a",
+   "published_utc": "2026-12-31T04:58:53+00:00",
+   "sentiment_text": "Symbotic's $22.3 billion backlog and profitability progress are encouraging, although a 115.19 forward GAAP P/E leaves substantial growth priced in.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8934,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.956,
+   "models_agree": 1,
+   "collected_at": "2026-12-31T10:59:52+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Market Chatter: Anthropic Targeted in Hacking Attack Similar to Google",
+   "summary": "Anthropic (ANT) was targeted by hacking attempts similar to those announced Tuesday by Alphabet's (G",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=95192400975ae35ab393214e1b206a8e8fb295ef51c33a3b66842712b7f72a6d",
+   "published_utc": "2026-12-31T09:24:37+00:00",
+   "sentiment_text": "Anthropic (ANT) was targeted by hacking attempts similar to those announced Tuesday by Alphabet's (G",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.839,
+   "models_agree": 0,
+   "collected_at": "2026-12-31T10:59:52+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
+   "summary": "Washington is tightening its grip on AI exports while investors retreat in a holiday-shortened week.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=03ca560acc04c8da9f2b9caa1913c9218d3f9002f7d9d3bdc8c2eb68a172c890",
+   "published_utc": "2026-12-31T09:17:36+00:00",
+   "sentiment_text": "Washington is tightening its grip on AI exports while investors retreat in a holiday-shortened week.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2023,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.953,
+   "models_agree": 0,
+   "collected_at": "2026-12-31T10:59:52+00:00"
   }
  ]
 }
