@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T19:00:50+00:00",
+  "generated_at": "2026-12-31T19:56:02+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -49735,7 +49735,7 @@
    "published_utc": "2026-12-31T16:30:04+00:00",
    "sentiment_text": "This is for you if you own Apple and will soon retire and live on your savings, or already do. Apple has had a strong year and sits close to its high, so buying more can feel late. For the business, we think it is probably not too late. The bigger question is what being wrong would cost you, because a stock can be a good one and still be wrong for money you need soon.",
    "text_type": "finnhub_summary",
-   "vader_score": -0.0,
+   "vader_score": 0.0,
    "vader_label": "neutral",
    "finbert_label": "neutral",
    "finbert_confidence": 0.849,
