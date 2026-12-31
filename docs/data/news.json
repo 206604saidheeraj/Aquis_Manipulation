@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T04:08:00+00:00",
+  "generated_at": "2026-12-31T05:11:50+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 2939,
+  "total_articles": 2946,
   "runs": [
+   {
+    "collected_at": "2026-12-31T05:11:50+00:00",
+    "count": 7
+   },
    {
     "collected_at": "2026-12-31T02:15:59+00:00",
     "count": 10
@@ -48181,6 +48185,118 @@
    "finbert_confidence": 0.726,
    "models_agree": 1,
    "collected_at": "2026-12-31T02:15:59+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
+   "summary": "Ken Griffin’s dot-com confession warns retirement savers.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=15008deeb9359dd925d98f6a300cb4ac188a6ac9c3663d95c7196ddfbaeafe8c",
+   "published_utc": "2026-12-31T03:47:00+00:00",
+   "sentiment_text": "Ken Griffin’s dot-com confession warns retirement savers.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1027,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.638,
+   "models_agree": 1,
+   "collected_at": "2026-12-31T05:11:50+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Why AI hardware wins or loses before customers ever use it",
+   "summary": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=59440c03516e85fd7e68959cd1a8a094427a640aeab8f31d96d65339deaa241d",
+   "published_utc": "2026-12-31T02:03:00+00:00",
+   "sentiment_text": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.588,
+   "models_agree": 0,
+   "collected_at": "2026-12-31T05:11:50+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon: What I Got Wrong About AI Capex (Rating Upgrade)",
+   "summary": "The bull case for Amazon: AWS growth could top 40% in 2027 and 2028, with rising profits supporting higher data center returns.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=9bd8d001c4cd9db3cd7f3c8dc9e1f835b60097aaf77c558aa354cf0b4e082dec",
+   "published_utc": "2026-12-30T23:13:00+00:00",
+   "sentiment_text": "The bull case for Amazon: AWS growth could top 40% in 2027 and 2028, with rising profits supporting higher data center returns.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.872,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.949,
+   "models_agree": 1,
+   "collected_at": "2026-12-31T05:11:50+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon’s Instinct Deal Will Likely Have a Small Sales Impact, But It Offers Big Strategic Leverage",
+   "summary": "Amazon could have more leverage in e-commerce thanks to a new deal.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6569e77d6dd3075ecfb7278d023261649fd88a8ff26ebb1cc26c75d311531401",
+   "published_utc": "2026-12-30T21:48:07+00:00",
+   "sentiment_text": "Amazon could have more leverage in e-commerce thanks to a new deal.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5574,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.88,
+   "models_agree": 1,
+   "collected_at": "2026-12-31T05:11:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Why BlackBerry (BB) Just Hit a New High Ahead of 2027",
+   "summary": "BlackBerry Ltd. (NYSE:BB) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. BlackBerry saw its share price climb to an over-a-decade high on Wednesday, as optimism grew for cybersecurity names following the hacking incidents involving two of the largest AI operators. The stock jumped to a multi-year high of $14.67 […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d18802f2c163eda3bd2a6182d4aabdb06c7b81b901f23bbac8cd1d257babb946",
+   "published_utc": "2026-12-31T03:48:32+00:00",
+   "sentiment_text": "BlackBerry Ltd. (NYSE:BB) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. BlackBerry saw its share price climb to an over-a-decade high on Wednesday, as optimism grew for cybersecurity names following the hacking incidents involving two of the largest AI operators. The stock jumped to a multi-year high of $14.67 […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6908,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.895,
+   "models_agree": 1,
+   "collected_at": "2026-12-31T05:11:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "AvePoint (AVPT) Just Surged to All-Time High Ahead of 2027. Here’s Why",
+   "summary": "AvePoint Inc. (NASDAQ:AVPT) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. AvePoint rallied to a new all-time high on Wednesday, mirroring a rally across its sector bolstered by growing cybersecurity threats. The stock jumped to its highest price of $2.274 before trimming gains to finish the session just up […]",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=10b10ae0d94b4ce73486d9d23e0e82ef07b863894292b5adbbfe986ae3d70854",
+   "published_utc": "2026-12-31T03:46:29+00:00",
+   "sentiment_text": "AvePoint Inc. (NASDAQ:AVPT) is one of the 10 Stocks Wall Street Is Betting on Ahead of 2027. AvePoint rallied to a new all-time high on Wednesday, mirroring a rally across its sector bolstered by growing cybersecurity threats. The stock jumped to its highest price of $2.274 before trimming gains to finish the session just up […]",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0772,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.888,
+   "models_agree": 1,
+   "collected_at": "2026-12-31T05:11:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+   "summary": "The cybersecurity company has raised its financial outlook.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9ab7503feb8b34b7fb553be485327b62c5e8a9aa5b86faaf3a994944c7d4099e",
+   "published_utc": "2026-12-31T02:17:00+00:00",
+   "sentiment_text": "The cybersecurity company has raised its financial outlook.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.928,
+   "models_agree": 0,
+   "collected_at": "2026-12-31T05:11:50+00:00"
   }
  ]
 }
