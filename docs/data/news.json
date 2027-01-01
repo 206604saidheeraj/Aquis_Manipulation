@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T21:49:50+00:00",
+  "generated_at": "2027-01-01T22:50:56+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3168,
+  "total_articles": 3173,
   "runs": [
+   {
+    "collected_at": "2027-01-01T22:50:55+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2027-01-01T20:54:17+00:00",
     "count": 8
@@ -51945,6 +51949,86 @@
    "finbert_confidence": 0.951,
    "models_agree": 1,
    "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "1 Reason to Buy Amazon Stock for the New Year",
+   "summary": "Shoppers are starting to let AI agents buy for them, and Amazon is positioning itself to benefit.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=387376002d6363dbf94f63cb908434c3080e8e57e674320a0e05733fa2d6df94",
+   "published_utc": "2027-01-01T20:50:01+00:00",
+   "sentiment_text": "Shoppers are starting to let AI agents buy for them, and Amazon is positioning itself to benefit.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5719,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.787,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T22:50:55+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "How Much Risk is AI Market Concentration Posing?",
+   "summary": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=43d1332dd7fad304709fc140df610eba07588d993a3004f4153b213e0a966562",
+   "published_utc": "2027-01-01T18:00:00+00:00",
+   "sentiment_text": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.923,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T22:50:55+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+   "summary": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is expected to generate. Apple has returned 100.9% over the past 5 years, which puts a lot of long term optimism about its future cash flows into focus. Recent headlines around AI spending, memory costs and geopolitics all feed directly into expectations for Apple’s margins and...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=5c2df3b9dfc5cc29aa9d5016113625807a33770c664f8bb9819e5dd1a1f4d37c",
+   "published_utc": "2027-01-01T21:06:45+00:00",
+   "sentiment_text": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is expected to generate. Apple has returned 100.9% over the past 5 years, which puts a lot of long term optimism about its future cash flows into focus. Recent headlines around AI spending, memory costs and geopolitics all feed directly into expectations for Apple’s margins and...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.8402,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.877,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T22:50:55+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+   "summary": "Alphabet looked like the obvious winner the day it took Verizon's Dow seat, but six months later the scoreboard flipped. Price weighting hides why, and the real test is whether Verizon's turnaround can last.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=93e32a6120bff7c028e235d68453bcfaaf8d2575bf76f24cbc7f9571c853f399",
+   "published_utc": "2027-01-01T20:32:13+00:00",
+   "sentiment_text": "Alphabet looked like the obvious winner the day it took Verizon's Dow seat, but six months later the scoreboard flipped. Price weighting hides why, and the real test is whether Verizon's turnaround can last.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2732,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.877,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T22:50:55+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+   "summary": "Four giants poured billions into AI data centers, and only one kept investors smiling. A late-year reversal, a hidden Anthropic windfall, and the deepest cash burn of the group all shaped the outcome. Is the rally built to last?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=373019e2a125d8c188b49c53454c08cae26bd7744ff28adc4ce98389e3be9d31",
+   "published_utc": "2027-01-01T14:12:37+00:00",
+   "sentiment_text": "Four giants poured billions into AI data centers, and only one kept investors smiling. A late-year reversal, a hidden Anthropic windfall, and the deepest cash burn of the group all shaped the outcome. Is the rally built to last?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4588,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.802,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T22:50:55+00:00"
   }
  ]
 }
