@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T17:48:59+00:00",
+  "generated_at": "2027-01-01T19:01:54+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3151,
+  "total_articles": 3159,
   "runs": [
+   {
+    "collected_at": "2027-01-01T19:01:54+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2027-01-01T16:59:38+00:00",
     "count": 12
@@ -51661,6 +51665,134 @@
    "finbert_confidence": 0.712,
    "models_agree": 1,
    "collected_at": "2027-01-01T16:59:38+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+   "summary": "Walter Schramm bought Amazon in the late 1990s and never logged in again, as any devoted buy-and-hold investor would. When he finally checked, his account was empty, and the culprit was a rule most long-term holders have never heard of.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2875dd2a2e3539e08e379e93d442ec7fe1c29f202e47b1f592875ef8cfa37f7d",
+   "published_utc": "2027-01-01T17:11:12+00:00",
+   "sentiment_text": "Walter Schramm bought Amazon in the late 1990s and never logged in again, as any devoted buy-and-hold investor would. When he finally checked, his account was empty, and the culprit was a rule most long-term holders have never heard of.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.501,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T19:01:54+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+   "summary": "The upside potential from Alphabet’s AI investments could far outpace market share declines from Google Search.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3184208f298d654207fcc6a35bc5899ab12e9f245ebee37c7d4dfbfe7a7b2b30",
+   "published_utc": "2027-01-01T16:35:02+00:00",
+   "sentiment_text": "The upside potential from Alphabet’s AI investments could far outpace market share declines from Google Search.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.296,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.94,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T19:01:54+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+   "summary": "While investors pour money into AI rockets, one retirement-minded buyer keeps funneling cash into a stock with a 37 times earnings price tag and rising memory costs. The reason has less to do with chips than with who owns the door.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=39b1ebebfea240c6d1a14edfeaca811f10d914accae516d1b6ef827efc165892",
+   "published_utc": "2027-01-01T17:45:43+00:00",
+   "sentiment_text": "While investors pour money into AI rockets, one retirement-minded buyer keeps funneling cash into a stock with a 37 times earnings price tag and rising memory costs. The reason has less to do with chips than with who owns the door.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0258,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.881,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T19:01:54+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+   "summary": "Micron closed 2026 with record sales and a sold-out 2027 order book, yet its shares sit well below their autumn peak. What is the market sensing in the company's own commentary that the headline numbers hide?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=e334803ccc4db572d5fa9acb71b9d8db07b545b78d7f1ae73ebc76aa39c1860c",
+   "published_utc": "2027-01-01T16:07:44+00:00",
+   "sentiment_text": "Micron closed 2026 with record sales and a sold-out 2027 order book, yet its shares sit well below their autumn peak. What is the market sensing in the company's own commentary that the headline numbers hide?",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.77,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T19:01:54+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
+   "summary": "After a hacker lifted Gemini code from Alphabet, Bill Ackman demanded a DEFCON 1 response and a crowd-powered defense against agent swarms. Two cybersecurity giants already doubled this year, so the real question is whether they can keep delivering.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8ad1b0ead90cb079eaa36fcc0c6b744388dbcf8ed300613a638cfdda681fea7d",
+   "published_utc": "2027-01-01T17:07:13+00:00",
+   "sentiment_text": "After a hacker lifted Gemini code from Alphabet, Bill Ackman demanded a DEFCON 1 response and a crowd-powered defense against agent swarms. Two cybersecurity giants already doubled this year, so the real question is whether they can keep delivering.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1027,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.856,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T19:01:54+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
+   "summary": "The billionaire investor runs a concentrated portfolio that is ideal for long-term buy-and-hold investors to consider.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2e6004fe05278a8b7b863c1e2ce954862854306bbd7889d3c6631d5761557f64",
+   "published_utc": "2027-01-01T16:35:02+00:00",
+   "sentiment_text": "The billionaire investor runs a concentrated portfolio that is ideal for long-term buy-and-hold investors to consider.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5267,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.891,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T19:01:54+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Is Your Advisor Losing You Money, Or The Market?",
+   "summary": "Many people read a hard year in their account as proof their advisor is losing them money. Yet in 2022 every common mix of stocks and bonds lost money, so a fall on its own rarely shows bad advice. The fair test is whether your account fell about as much as your mix of stocks and bonds should have.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b0cdebad1f43f19efdd78676724407f9703588d1932c67ae1ac03df2ac529cee",
+   "published_utc": "2027-01-01T13:31:45+00:00",
+   "sentiment_text": "Many people read a hard year in their account as proof their advisor is losing them money. Yet in 2022 every common mix of stocks and bonds lost money, so a fall on its own rarely shows bad advice. The fair test is whether your account fell about as much as your mix of stocks and bonds should have.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0387,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.718,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T19:01:54+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks",
+   "summary": "The bull case for SPY: core CPI could fall to 2.08% in 2027, pricing out expected Fed hikes and supporting equities; shelter inflation stays sticky.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=1a01ad18a870c733db4f12c5c67f0dcb8ce91ac09250d700597ed807f74301ce",
+   "published_utc": "2027-01-01T13:22:22+00:00",
+   "sentiment_text": "The bull case for SPY: core CPI could fall to 2.08% in 2027, pricing out expected Fed hikes and supporting equities; shelter inflation stays sticky.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4404,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.972,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T19:01:54+00:00"
   }
  ]
 }
