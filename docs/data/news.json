@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T19:56:00+00:00",
+  "generated_at": "2027-01-01T20:54:17+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3160,
+  "total_articles": 3168,
   "runs": [
+   {
+    "collected_at": "2027-01-01T20:54:17+00:00",
+    "count": 8
+   },
    {
     "collected_at": "2027-01-01T19:56:00+00:00",
     "count": 1
@@ -51813,6 +51817,134 @@
    "finbert_confidence": 0.905,
    "models_agree": 1,
    "collected_at": "2027-01-01T19:56:00+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+   "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333",
+   "published_utc": "2027-01-01T19:15:01+00:00",
+   "sentiment_text": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.1779,
+   "vader_label": "negative",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.868,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year",
+   "summary": "Another year has wound its way to an end, and 2027 is getting started. The only question left to consider is, what will happen on Monday, January 4, when the markets reopen? That’s what investors want to know, and that’s really the only question worth asking. Wall Street’s analysts are asking the same question, and their answer is deceptively simple: some stocks will win and some will lose, and making the right picks is the only real trick to succeeding in the markets. That said, analysts spent",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=46ce6580d90d61a74790d6efda88ed9d835ee568b7b1dedbf0787a33edf55ad2",
+   "published_utc": "2027-01-01T19:00:00+00:00",
+   "sentiment_text": "Another year has wound its way to an end, and 2027 is getting started. The only question left to consider is, what will happen on Monday, January 4, when the markets reopen? That’s what investors want to know, and that’s really the only question worth asking. Wall Street’s analysts are asking the same question, and their answer is deceptively simple: some stocks will win and some will lose, and making the right picks is the only real trick to succeeding in the markets. That said, analysts spent",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.743,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.858,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Gemini Predicts Where Solana Could Be by the End of January",
+   "summary": "Solana has shed half its value in 90 days, yet Google's AI sees a modest rebound taking shape. A stubborn resistance zone, stalled ETF flows, and a fund closure stand between SOL and that January target.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=b909a20329b561c582a53283675a8ebd3faf8dd190a31a31fb603e7768e512b6",
+   "published_utc": "2027-01-01T19:46:16+00:00",
+   "sentiment_text": "Solana has shed half its value in 90 days, yet Google's AI sees a modest rebound taking shape. A stubborn resistance zone, stalled ETF flows, and a fund closure stand between SOL and that January target.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.96,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+   "summary": "Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c6d7d6ab3899cf361031e38bcdae3c4fa64f98fc9f84f7531b0e3eeae25e9e88",
+   "published_utc": "2027-01-01T19:20:03+00:00",
+   "sentiment_text": "Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6187,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.688,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+   "summary": "AppLovin's revenue grew nearly 47% in the trailing 12 months, while Reddit's rose over 62% during the same period.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=de8fc5514ad757a38f3e3168f876c88c2fc6746bc2574ada8735e5b364d9870d",
+   "published_utc": "2027-01-01T18:40:33+00:00",
+   "sentiment_text": "AppLovin's revenue grew nearly 47% in the trailing 12 months, while Reddit's rose over 62% during the same period.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.937,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Billionaire Chris Hohn Has $4.9 Billion Invested in These 2 Railroad Stocks, More Than His Entire Google Stake",
+   "summary": "TCI's Chris Hohn is quietly betting bigger on two Canadian railroads than on one of tech's biggest names. Hard-to-copy track, rising dividends and a looming tariff fight explain why retirement investors should watch his next move.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=46224bbfbf512e7dc57924cec98c5ba168306125f3d0be22f212fdc057cb6d00",
+   "published_utc": "2027-01-01T18:27:01+00:00",
+   "sentiment_text": "TCI's Chris Hohn is quietly betting bigger on two Canadian railroads than on one of tech's biggest names. Hard-to-copy track, rising dividends and a looming tariff fight explain why retirement investors should watch his next move.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.4767,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.808,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Is Alphabet (GOOGL) Facing A Turning Point After Its $1 Billion AI Settlement?",
+   "summary": "Alphabet (NasdaqGS: GOOGL) agreed to a US$1b settlement with the FTC over alleged AI consent violations involving children under 13. The FTC claims Google enabled certain AI features for minors without verified parental permission, citing breaches of the Children's Online Privacy Protection Act. Alphabet CEO Sundar Pichai is scheduled to testify before Congress on AI governance, safety, and accountability alongside other AI leaders. The US$1b FTC deal and upcoming AI testimony matter, but...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=059b5305f9011c589f4473cd8a40dd9eb72bc4491c4595503d7c2ddf5dcf53ec",
+   "published_utc": "2027-01-01T18:07:27+00:00",
+   "sentiment_text": "Alphabet (NasdaqGS: GOOGL) agreed to a US$1b settlement with the FTC over alleged AI consent violations involving children under 13. The FTC claims Google enabled certain AI features for minors without verified parental permission, citing breaches of the Children's Online Privacy Protection Act. Alphabet CEO Sundar Pichai is scheduled to testify before Congress on AI governance, safety, and accountability alongside other AI leaders. The US$1b FTC deal and upcoming AI testimony matter, but...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3182,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.774,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T20:54:17+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "How Should Your Child Empty A $2 Million IRA?",
+   "summary": "Say you have $2 million in a traditional IRA, a retirement account that has never been taxed. All of it is in VTI, a fund that owns nearly every US stock. You have named your daughter to inherit it.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3ad6d4e443404cbf088789096da9c363d3d8837aad73cf24c86b619192053507",
+   "published_utc": "2027-01-01T13:31:45+00:00",
+   "sentiment_text": "Say you have $2 million in a traditional IRA, a retirement account that has never been taxed. All of it is in VTI, a fund that owns nearly every US stock. You have named your daughter to inherit it.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.951,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T20:54:17+00:00"
   }
  ]
 }
