@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T01:26:50+00:00",
+  "generated_at": "2027-01-01T03:02:34+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3096,
+  "total_articles": 3099,
   "runs": [
+   {
+    "collected_at": "2027-01-01T03:02:34+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2027-01-01T01:26:50+00:00",
     "count": 14
@@ -50745,6 +50749,54 @@
    "finbert_confidence": 0.934,
    "models_agree": 1,
    "collected_at": "2027-01-01T01:26:50+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+   "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron Technology and Samsung Electronics, concentrating order exposure. Supply chain data signals a rising volume of DRAM and NAND components held by Apple relative to recent shipment trends. Apple's higher memory costs and stockpiling choices matter, but they sit alongside several...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4c1a0eefa0e0ba166e54b272858183a77254d15f0646754b6b316e16cf47145d",
+   "published_utc": "2027-01-01T00:11:11+00:00",
+   "sentiment_text": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron Technology and Samsung Electronics, concentrating order exposure. Supply chain data signals a rising volume of DRAM and NAND components held by Apple relative to recent shipment trends. Apple's higher memory costs and stockpiling choices matter, but they sit alongside several...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0129,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.455,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T03:02:34+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever.",
+   "summary": "The iPhone maker is giving customers a new reason to upgrade their iCloud+ subscriptions, and the timing couldn't be better.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9d31f5704155173ba95f337cf7e765caeffa0a0450ed349b62572cc58e68ded1",
+   "published_utc": "2026-12-31T19:27:18+00:00",
+   "sentiment_text": "The iPhone maker is giving customers a new reason to upgrade their iCloud+ subscriptions, and the timing couldn't be better.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.0015,
+   "vader_label": "neutral",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.724,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T03:02:34+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+   "summary": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=7cc87ba5694d61a10d511183307db62a508810dfc18faa9ffb281ba99ec974d3",
+   "published_utc": "2027-01-01T00:56:02+00:00",
+   "sentiment_text": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.533,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T03:02:34+00:00"
   }
  ]
 }
