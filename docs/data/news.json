@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T10:59:24+00:00",
+  "generated_at": "2027-01-01T11:55:14+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3107,
+  "total_articles": 3108,
   "runs": [
+   {
+    "collected_at": "2027-01-01T11:55:14+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2027-01-01T10:59:24+00:00",
     "count": 3
@@ -50937,6 +50941,22 @@
    "finbert_confidence": 0.883,
    "models_agree": 0,
    "collected_at": "2027-01-01T10:59:24+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft: My Top Pick For 2027",
+   "summary": "Microsoft remains my top pick for 2027 and a Strong Buy, with a $678 target implying 47% upside.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=637bc59e0800fe1f2d0034cbbc885f3cb3b07ffd173dfac7fffbb63de841d99d",
+   "published_utc": "2027-01-01T06:11:55+00:00",
+   "sentiment_text": "Microsoft remains my top pick for 2027 and a Strong Buy, with a $678 target implying 47% upside.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6249,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.927,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T11:55:14+00:00"
   }
  ]
 }
