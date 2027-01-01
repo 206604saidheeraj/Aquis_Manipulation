@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T04:10:50+00:00",
+  "generated_at": "2027-01-01T05:14:51+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3099,
+  "total_articles": 3102,
   "runs": [
+   {
+    "collected_at": "2027-01-01T05:14:50+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2027-01-01T03:02:34+00:00",
     "count": 3
@@ -50797,6 +50801,54 @@
    "finbert_confidence": 0.533,
    "models_agree": 0,
    "collected_at": "2027-01-01T03:02:34+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "ETY: Very Attractive Price, But Substantial Tech Exposure Poses Risks In 2027",
+   "summary": "Eaton Vance Tax-Managed Diversified Equity Income Fund's heavy technology exposure could pressure returns as rising rates and AI capital-spending concerns weigh on the sector.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=682af7a9bc3e110785a2e0f7dcfc890dcdf0a692d6523fc1e8616bdb9f2b0917",
+   "published_utc": "2026-12-31T23:44:00+00:00",
+   "sentiment_text": "Eaton Vance Tax-Managed Diversified Equity Income Fund's heavy technology exposure could pressure returns as rising rates and AI capital-spending concerns weigh on the sector.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.296,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.961,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T05:14:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+   "summary": "Quick Read Michael Burry compared Broadcom, Marvell Technology and Google as potential beneficiaries of growing demand for custom AI chips, highlighting the competition to supply the infrastructure behind artificial intelligence. The discussion reflects a shift toward custom silicon as major...",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a2bc1e48daa7a94eaaea20666704ced17c3090e871ec8e08cca6bdbb7d770aff",
+   "published_utc": "2027-01-01T02:30:05+00:00",
+   "sentiment_text": "Quick Read Michael Burry compared Broadcom, Marvell Technology and Google as potential beneficiaries of growing demand for custom AI chips, highlighting the competition to supply the infrastructure behind artificial intelligence. The discussion reflects a shift toward custom silicon as major...",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.7269,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.876,
+   "models_agree": 1,
+   "collected_at": "2027-01-01T05:14:50+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Anthropic's privacy problem just hit Wall Street",
+   "summary": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=439833691eb7c32c281dce63fd1f6368cef5b06f6bcbe0a5d312e488376de595",
+   "published_utc": "2026-12-31T22:07:29+00:00",
+   "sentiment_text": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1531,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.962,
+   "models_agree": 0,
+   "collected_at": "2027-01-01T05:14:50+00:00"
   }
  ]
 }
