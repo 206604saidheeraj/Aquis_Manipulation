@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T23:47:33+00:00",
+  "generated_at": "2027-01-02T01:18:00+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3173,
+  "total_articles": 3178,
   "runs": [
+   {
+    "collected_at": "2027-01-02T01:17:59+00:00",
+    "count": 5
+   },
    {
     "collected_at": "2027-01-01T22:50:55+00:00",
     "count": 5
@@ -52029,6 +52033,86 @@
    "finbert_confidence": 0.802,
    "models_agree": 0,
    "collected_at": "2027-01-01T22:50:55+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+   "summary": "In two prior Barchart articles, I discussed shorting out-of-the-money Apple puts, and specifically, vertical AAPL put credit spreads. It's worked out well—over 5% each time for 2 months. It's worth repeating.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c0d2c5a5f8700a7df4ebf03f2123f8ece6eaf0900c0c8021df5deff2931cf1ee",
+   "published_utc": "2027-01-01T17:29:44+00:00",
+   "sentiment_text": "In two prior Barchart articles, I discussed shorting out-of-the-money Apple puts, and specifically, vertical AAPL put credit spreads. It's worked out well—over 5% each time for 2 months. It's worth repeating.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5423,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.838,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T01:17:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+   "summary": "One preferred stock ETF holds a fraction of the assets of the category giant, yet it undercuts it on fees and pays more each month. Before you switch, learn what the price history and trading volume reveal about the tradeoff.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=da290224bb5857220908e5bf832b4c647cd1c387cf4864fd0378f607b9032e1d",
+   "published_utc": "2027-01-01T22:33:29+00:00",
+   "sentiment_text": "One preferred stock ETF holds a fraction of the assets of the category giant, yet it undercuts it on fees and pays more each month. Before you switch, learn what the price history and trading volume reveal about the tradeoff.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.1779,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.94,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T01:17:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+   "summary": "Steve Ballmer was 24 when he left Stanford's business school for a $50,000 job at Microsoft, then about 30 people. His parents did not know what software was. Here is the deal he took, the dinner that kept him there, what the stake is worth now, and a retiree's version of the same choice.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a36d5feea77a7fa938bd20d30773f446eac556f340ba0498c525e5acc4a9e439",
+   "published_utc": "2027-01-01T22:23:00+00:00",
+   "sentiment_text": "Steve Ballmer was 24 when he left Stanford's business school for a $50,000 job at Microsoft, then about 30 people. His parents did not know what software was. Here is the deal he took, the dinner that kept him there, what the stake is worth now, and a retiree's version of the same choice.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2263,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.931,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T01:17:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+   "summary": "Rep. Tom Suozzi says he dumped some of his chip stock so it wouldn't become a distraction. But a second account still holds shares, his own pledge slipped, and the committee he sits on has Jensen Huang in its sights.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=adfab93cae139cd26a3825fb2d97876ac49f8350b56ed8b83647d9e39d4a562f",
+   "published_utc": "2027-01-01T14:22:47+00:00",
+   "sentiment_text": "Rep. Tom Suozzi says he dumped some of his chip stock so it wouldn't become a distraction. But a second account still holds shares, his own pledge slipped, and the committee he sits on has Jensen Huang in its sights.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3699,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.938,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T01:17:59+00:00"
+  },
+  {
+   "ticker": "INTC",
+   "headline": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+   "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=54a7555163f1f1ddbd2f1a1db2be9a4fe95f438019d419f3d20632c11208be39",
+   "published_utc": "2027-01-01T23:07:49+00:00",
+   "sentiment_text": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.2732,
+   "vader_label": "negative",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.498,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T01:17:59+00:00"
   }
  ]
 }
