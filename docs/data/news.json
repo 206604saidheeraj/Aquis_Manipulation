@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T13:56:24+00:00",
+  "generated_at": "2027-01-02T14:50:22+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3193,
+  "total_articles": 3199,
   "runs": [
+   {
+    "collected_at": "2027-01-02T14:50:22+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2027-01-02T13:56:24+00:00",
     "count": 6
@@ -52373,6 +52377,102 @@
    "finbert_confidence": 0.964,
    "models_agree": 0,
    "collected_at": "2027-01-02T13:56:24+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Amazon Lets Its First Outside AI Shopping Agent in After Blocking Meta’s Muse. Its $78 Billion Ad Business Explains Why",
+   "summary": "Key TakeawaysAmazon has let Instinct, an outside AI assistant, recommend and link to its products. It’s Amazon’s first deal of this kind, and it follows a lawsuit against Perplexity and a block on Meta’s Muse.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ad1fdc72d6763eb2a60c98de2cbf5c18a55efef251f1b0b8c8c9c780eac5c20a",
+   "published_utc": "2027-01-02T13:06:42+00:00",
+   "sentiment_text": "Key TakeawaysAmazon has let Instinct, an outside AI assistant, recommend and link to its products. It’s Amazon’s first deal of this kind, and it follows a lawsuit against Perplexity and a block on Meta’s Muse.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4019,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.842,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T14:50:22+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Anthropic’s “Massive Legal Mess” Puts Alphabet’s $121.3 Billion Cloud Deal Under Scrutiny",
+   "summary": "Key TakeawaysAnthropic (ANT) closed at $144. 70 on December 31, down 5.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2965b0f86c44a45c8a5335ac4b079c5daf42d78e7e4c595b7f0d7f436eea38c9",
+   "published_utc": "2027-01-02T02:37:19+00:00",
+   "sentiment_text": "Key TakeawaysAnthropic (ANT) closed at $144. 70 on December 31, down 5.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.964,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T14:50:22+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Anthropic Has $900 Billion of Bills on the Books",
+   "summary": "Anthropic's contracts stretch to 2045, but the customers paying for them can walk away next month. One mismatch between long-term obligations and short-term revenue could decide whether this IPO rewards or punishes buyers.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0f99e9ffcf12476c35fd625b6b7a9c0fec7825d17edaea83b071a90797fbcec5",
+   "published_utc": "2027-01-02T13:52:59+00:00",
+   "sentiment_text": "Anthropic's contracts stretch to 2045, but the customers paying for them can walk away next month. One mismatch between long-term obligations and short-term revenue could decide whether this IPO rewards or punishes buyers.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.864,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T14:50:22+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Netlist Is Down 9% From Its October High. What Will It Take to Get Back to $7?",
+   "summary": "Key TakeawaysNetlist is down 9% from its Oct. 7 intraday high, set just after Micron agreed to a $600 million patent license.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=719bcc63b91158ec6657e37b757917fda2c7d801d7767c235c7c49ee895d379d",
+   "published_utc": "2027-01-02T13:20:33+00:00",
+   "sentiment_text": "Key TakeawaysNetlist is down 9% from its Oct. 7 intraday high, set just after Micron agreed to a $600 million patent license.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.2732,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.975,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T14:50:22+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Anthropic Is Standing Precariously Close To The Cliff (Rating Downgrade)",
+   "summary": "The bear case on Anthropic: its almost 30x FY2030 earnings multiple faces rivals, and free cash flow profitability is not expected until FY2029.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=20fec63e59e73bed4998171470f61485c0676e74a7bb30bbf40edac1e0fc3cbc",
+   "published_utc": "2027-01-02T09:00:00+00:00",
+   "sentiment_text": "The bear case on Anthropic: its almost 30x FY2030 earnings multiple faces rivals, and free cash flow profitability is not expected until FY2029.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6597,
+   "vader_label": "positive",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.904,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T14:50:22+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+   "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=47852046b8348aaa59bcd937b96c68a3eb1c4b3bd2b7eb38e798de54a2ccc0b8",
+   "published_utc": "2027-01-01T22:37:00+00:00",
+   "sentiment_text": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.864,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T14:50:22+00:00"
   }
  ]
 }
