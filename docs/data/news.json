@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T11:47:05+00:00",
+  "generated_at": "2027-01-02T13:02:59+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3183,
+  "total_articles": 3187,
   "runs": [
+   {
+    "collected_at": "2027-01-02T13:02:59+00:00",
+    "count": 4
+   },
    {
     "collected_at": "2027-01-02T08:57:19+00:00",
     "count": 1
@@ -52205,6 +52209,70 @@
    "finbert_confidence": 0.938,
    "models_agree": 1,
    "collected_at": "2027-01-02T08:57:19+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
+   "summary": "The tech giant's heavy spending on artificial intelligence could have quite a bit to do with how soon the stock gets there.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=51e1cb6133a6f40adc4dea1c2abeddbd18e6b44b2a0807b1806a14a58b1a6e81",
+   "published_utc": "2027-01-02T11:03:01+00:00",
+   "sentiment_text": "The tech giant's heavy spending on artificial intelligence could have quite a bit to do with how soon the stock gets there.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4767,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.93,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T13:02:59+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Alphabet: Buy The CapEx Fear For 40% Upside",
+   "summary": "Alphabet is a Strong Buy, as new AI models show it emerging as an AI leader, while higher CapEx could add computing capacity from its own TPUs in 2027.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=e684fb12e2a3a4148b11ae4b73b595f959a6efd9f500f5bc2ef7191e94277fc5",
+   "published_utc": "2027-01-02T07:42:52+00:00",
+   "sentiment_text": "Alphabet is a Strong Buy, as new AI models show it emerging as an AI leader, while higher CapEx could add computing capacity from its own TPUs in 2027.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.5106,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.939,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:02:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027?",
+   "summary": "Apple is the world's largest company due to its premium valuation.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=dee78f813e3756a83a2f92961a060eb845345b36b559513c94ea1ca48be8c9eb",
+   "published_utc": "2027-01-02T12:10:01+00:00",
+   "sentiment_text": "Apple is the world's largest company due to its premium valuation.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.5,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:02:59+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "$1 Million For Ten Years: VOO's Stocks Became $3.86 Million, Gold $3.08 Million",
+   "summary": "Say you own VOO, a fund of about 500 of the biggest US companies. Your neighbor owns GLD, a fund that holds gold bars. You both ask what $1 million put in ten years earlier has become.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=45f36197dcb6589b25d0098a2eb66d2a4818e9cc24f8d15186bcae76b417a6e2",
+   "published_utc": "2027-01-02T11:00:11+00:00",
+   "sentiment_text": "Say you own VOO, a fund of about 500 of the biggest US companies. Your neighbor owns GLD, a fund that holds gold bars. You both ask what $1 million put in ten years earlier has become.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.935,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:02:59+00:00"
   }
  ]
 }
