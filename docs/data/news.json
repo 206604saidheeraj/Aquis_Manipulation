@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T08:06:40+00:00",
+  "generated_at": "2027-01-02T08:57:19+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3182,
+  "total_articles": 3183,
   "runs": [
+   {
+    "collected_at": "2027-01-02T08:57:19+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2027-01-02T07:15:15+00:00",
     "count": 1
@@ -52185,6 +52189,22 @@
    "finbert_confidence": 0.885,
    "models_agree": 1,
    "collected_at": "2027-01-02T07:15:15+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Dan Ives Says Microsoft Is The ‘Most Underrated’ Big Tech Stock, Sees Shares Soaring Over 53% To $700",
+   "summary": "During an interview with CNBC, Ives said that Microsoft’s Azure cloud business is positioned to benefit as enterprises accelerate their AI adoption.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=42448348bc22caabe38befd14cc47e11d576bea81adfabc865ea3cefef2086f4",
+   "published_utc": "2027-01-02T06:33:33+00:00",
+   "sentiment_text": "During an interview with CNBC, Ives said that Microsoft’s Azure cloud business is positioned to benefit as enterprises accelerate their AI adoption.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.4588,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.938,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T08:57:19+00:00"
   }
  ]
 }
