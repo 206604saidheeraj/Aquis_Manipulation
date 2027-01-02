@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T01:18:00+00:00",
+  "generated_at": "2027-01-02T02:59:41+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3178,
+  "total_articles": 3181,
   "runs": [
+   {
+    "collected_at": "2027-01-02T02:59:41+00:00",
+    "count": 3
+   },
    {
     "collected_at": "2027-01-02T01:17:59+00:00",
     "count": 5
@@ -52113,6 +52117,54 @@
    "finbert_confidence": 0.498,
    "models_agree": 0,
    "collected_at": "2027-01-02T01:17:59+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+   "summary": "Key TakeawaysCorning (GLW) closed at $102. 44 on December 31.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=013ce0fabda438f68fcabe980389adaf5be4b784257d5d95324a1b02b081d3fb",
+   "published_utc": "2027-01-02T00:19:24+00:00",
+   "sentiment_text": "Key TakeawaysCorning (GLW) closed at $102. 44 on December 31.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.836,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T02:59:41+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+   "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=47852046b8348aaa59bcd937b96c68a3eb1c4b3bd2b7eb38e798de54a2ccc0b8",
+   "published_utc": "2027-01-01T22:37:00+00:00",
+   "sentiment_text": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.864,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T02:59:41+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+   "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8503154772fb31be8326410535d9d552022963867901f4bc51c4bb004d1083a7",
+   "published_utc": "2027-01-02T01:41:01+00:00",
+   "sentiment_text": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.6365,
+   "vader_label": "positive",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.912,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T02:59:41+00:00"
   }
  ]
 }
