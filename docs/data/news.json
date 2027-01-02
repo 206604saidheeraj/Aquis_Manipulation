@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T05:55:26+00:00",
+  "generated_at": "2027-01-02T07:15:15+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3181,
+  "total_articles": 3182,
   "runs": [
+   {
+    "collected_at": "2027-01-02T07:15:15+00:00",
+    "count": 1
+   },
    {
     "collected_at": "2027-01-02T02:59:41+00:00",
     "count": 3
@@ -52165,6 +52169,22 @@
    "finbert_confidence": 0.912,
    "models_agree": 0,
    "collected_at": "2027-01-02T02:59:41+00:00"
+  },
+  {
+   "ticker": "MSFT",
+   "headline": "Microsoft: Damned If It Spends, Damned If It Doesn't",
+   "summary": "The bull case for Microsoft: Azure grew 48% in fiscal Q1 2027; Copilot paid seats topped 30 million, while AI spending pressures free cash flow.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=588d981164840b1bc50cdf6b760f1a8df37902c937aed3fbb148e5cb9140cc3c",
+   "published_utc": "2027-01-02T01:23:00+00:00",
+   "sentiment_text": "The bull case for Microsoft: Azure grew 48% in fiscal Q1 2027; Copilot paid seats topped 30 million, while AI spending pressures free cash flow.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.25,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.885,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T07:15:15+00:00"
   }
  ]
 }
