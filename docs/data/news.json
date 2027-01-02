@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T13:02:59+00:00",
+  "generated_at": "2027-01-02T13:56:24+00:00",
   "source": "github-actions",
   "tickers": [
    "AMZN",
@@ -9,8 +9,12 @@
    "MSFT",
    "INTC"
   ],
-  "total_articles": 3187,
+  "total_articles": 3193,
   "runs": [
+   {
+    "collected_at": "2027-01-02T13:56:24+00:00",
+    "count": 6
+   },
    {
     "collected_at": "2027-01-02T13:02:59+00:00",
     "count": 4
@@ -52273,6 +52277,102 @@
    "finbert_confidence": 0.935,
    "models_agree": 1,
    "collected_at": "2027-01-02T13:02:59+00:00"
+  },
+  {
+   "ticker": "AMZN",
+   "headline": "Our Near-Perfect Portfolio Strategy For 2027: The Year Of Uncertainty",
+   "summary": "The bull case for this portfolio strategy: 60% DGI and 40% rotational hedging aim to limit drawdowns, provide reliable income and match market growth.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=6ff9d73b8654e66ecc0b8d076e221ae9e33f333e2d696b1af364cf3897a534f4",
+   "published_utc": "2027-01-02T08:30:00+00:00",
+   "sentiment_text": "The bull case for this portfolio strategy: 60% DGI and 40% rotational hedging aim to limit drawdowns, provide reliable income and match market growth.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3818,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.741,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:56:24+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Reportedly Swallowed a 30% Memory Price Hike From Samsung",
+   "summary": "Apple already told investors memory costs would hurt, but a new report suggests the bill just got bigger. With the stock sitting near a record, one question matters: how much room does its valuation leave for another supplier squeeze?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=4f8b786c19992d6a141ef739f40b2e407b31e0014c4dcd06c3b1bbce4ddc42e8",
+   "published_utc": "2027-01-02T13:18:41+00:00",
+   "sentiment_text": "Apple already told investors memory costs would hurt, but a new report suggests the bill just got bigger. With the stock sitting near a record, one question matters: how much room does its valuation leave for another supplier squeeze?",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.3291,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.707,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:56:24+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "Apple Is The World’s Largest Company By a Long Shot. Will It Stay That Way in 2027?",
+   "summary": "Apple is the world's largest company due to its premium valuation.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=dee78f813e3756a83a2f92961a060eb845345b36b559513c94ea1ca48be8c9eb",
+   "published_utc": "2027-01-02T12:10:01+00:00",
+   "sentiment_text": "Apple is the world's largest company due to its premium valuation.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "neutral",
+   "finbert_confidence": 0.5,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:56:24+00:00"
+  },
+  {
+   "ticker": "AAPL",
+   "headline": "December 2026 Jobs Report: What Investors Should Expect Beyond The Headline Numbers",
+   "summary": "The December 2026 jobs report may leave January Fed policy unchanged without a steep job decline, while healthy payrolls could modestly lift indexes.",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=a9b4a68fd9215f033a7f2744f6bc7a1e94407a53d269cce5c632420d20a9eb7b",
+   "published_utc": "2027-01-02T08:15:00+00:00",
+   "sentiment_text": "The December 2026 jobs report may leave January Fed policy unchanged without a steep job decline, while healthy payrolls could modestly lift indexes.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.3612,
+   "vader_label": "positive",
+   "finbert_label": "positive",
+   "finbert_confidence": 0.77,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:56:24+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Tesla’s Second-Worst Year Ever Came From “the Giant Iceberg” of Robotaxi Rivals, per Gary Black",
+   "summary": "Key TakeawaysTesla stock fell more than 13% in 2026, its second-worst year since going public in 2010, even as its robotaxi service expanded. Gary Black blames competition for the drop: Alphabet’s Waymo, Baidu and others are solving driverless driving too.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=411eb3daaf646d7ca2987b8742d522bf4e8ee5908137b179c90433f3bdfb3293",
+   "published_utc": "2027-01-02T09:39:52+00:00",
+   "sentiment_text": "Key TakeawaysTesla stock fell more than 13% in 2026, its second-worst year since going public in 2010, even as its robotaxi service expanded. Gary Black blames competition for the drop: Alphabet’s Waymo, Baidu and others are solving driverless driving too.",
+   "text_type": "finnhub_summary",
+   "vader_score": -0.34,
+   "vader_label": "negative",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.97,
+   "models_agree": 1,
+   "collected_at": "2027-01-02T13:56:24+00:00"
+  },
+  {
+   "ticker": "GOOGL",
+   "headline": "Anthropic’s “Massive Legal Mess” Puts Alphabet’s $121.3 Billion Cloud Deal Under Scrutiny",
+   "summary": "Key TakeawaysAnthropic (ANT) closed at $144. 70 on December 31, down 5.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2965b0f86c44a45c8a5335ac4b079c5daf42d78e7e4c595b7f0d7f436eea38c9",
+   "published_utc": "2027-01-02T02:37:19+00:00",
+   "sentiment_text": "Key TakeawaysAnthropic (ANT) closed at $144. 70 on December 31, down 5.",
+   "text_type": "finnhub_summary",
+   "vader_score": 0.0,
+   "vader_label": "neutral",
+   "finbert_label": "negative",
+   "finbert_confidence": 0.964,
+   "models_agree": 0,
+   "collected_at": "2027-01-02T13:56:24+00:00"
   }
  ]
 }
